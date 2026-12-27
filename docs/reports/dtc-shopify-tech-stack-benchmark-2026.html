@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DTC Shopify tech stack benchmark: apps, pixels, and pricing from 28 brands</title>
+  <meta name="description" content="Live benchmark from Shopify Store Intelligence on 28 public DTC brands, December 27, 2026. 23 confirmed Shopify. Klaviyo and Yotpo Reviews led app detection. Free CSV download.">
+  <link rel="canonical" href="https://sinkovitzlegacy.github.io/signalforge-data-kits/reports/dtc-shopify-tech-stack-benchmark-2026.html">
+  <meta property="og:title" content="DTC Shopify tech stack benchmark: apps, pixels, and pricing from 28 brands">
+  <meta property="og:description" content="Real output from one live run on December 27, 2026: 23 of 28 public DTC URLs confirmed Shopify, with app adoption, ad-pixel detection, catalog pricing, and opportunity flags.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://sinkovitzlegacy.github.io/signalforge-data-kits/reports/dtc-shopify-tech-stack-benchmark-2026.html">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site">
+    <div class="wrap">
+      <div class="nav">
+        <a class="brand" href="../index.html">SignalForge Data <span>starter kits</span></a>
+        <nav class="links" aria-label="Primary">
+          <a href="../index.html">Tools</a>
+          <a href="../shopify-tech-stack-n8n-clay.html">Shopify guide</a>
+          <a href="../podcast-sponsor-host-finder.html">Podcast guide</a>
+          <a href="../b2b-enrichment-mcp-claude-cursor.html">MCP guide</a>
+          <a href="dtc-shopify-tech-stack-benchmark-2026.html" aria-current="page">Benchmark</a>
+        </nav>
+      </div>
+      <section class="hero">
+        <p class="kicker">Live benchmark · December 27, 2026</p>
+        <h1>DTC Shopify tech stacks, ad pixels, and catalog pricing</h1>
+        <p class="lede">One live run of Shopify Store Intelligence on 28 well-known public DTC storefronts. 23 were confirmed Shopify. 5 homepage requests failed and are listed below, not dropped.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://apify.com/laden_sarinda/shopify-store-intelligence">Run this on your own Shopify list</a>
+          <a class="btn ghost" href="https://github.com/sinkovitzlegacy/signalforge-data-kits/raw/main/datasets/dtc-shopify-benchmark-2026-12/dtc-shopify-benchmark.csv">Download the free CSV</a>
+        </div>
+      </section>
+    </div>
+  </header>
+  <main id="content">
+    <div class="wrap">
+      <section class="section">
+        <h2>Summary</h2>
+        <div class="stats">
+          <div class="stat"><b>28</b><span>URLs submitted</span></div>
+          <div class="stat"><b>23</b><span>Confirmed Shopify</span></div>
+          <div class="stat"><b>5</b><span>Not confirmed (fetch failed or blocked)</span></div>
+          <div class="stat"><b>8 / 23</b><span>Shopify Plus among confirmed stores</span></div>
+        </div>
+        <p>Run <code>vw26pmda4o3a6yYhc</code> started December 27, 2026 at 1:39 AM ET and finished at 1:40 AM ET. Rates below use the 23 confirmed Shopify stores as the denominator.</p>
+        <div class="note">
+          <strong>What did not confirm.</strong> ridge.com returned HTTP 403, bombas.com returned HTTP 429, hexclad.com returned HTTP 403, olipop.com failed to fetch, and drinkag1.com returned HTTP 429. Each of those rows has <code>isShopify: false</code> because the homepage could not be analyzed. That is not evidence the brand is off Shopify.
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>What the run found</h2>
+        <ul class="clean">
+          <li><strong>Klaviyo and Yotpo Reviews were the most common detected apps</strong>, each on 9 of 23 confirmed Shopify stores (39.1%). OneTrust and Global-e were next, each on 8 of 23 (34.8%).</li>
+          <li><strong>Google Tag Manager was the most common detected tag</strong>, on 14 of 23 stores (60.9%). GA4 was detected on 11 of 23 (47.8%), and Google Ads on 7 of 23 (30.4%).</li>
+          <li><strong>Meta Pixel and TikTok Pixel were detected on 0 of 23 stores.</strong> Every confirmed Shopify store received the flag “No Meta or TikTok paid social pixel detected.” This is what the fetched HTML showed. It does not prove those brands run no Meta or TikTok ads.</li>
+          <li><strong>Common opportunity flags:</strong> large catalog without a dedicated search/merchandising app on 18 of 23 (78.3%), no subscription app on 17 of 23 (73.9%), and no loyalty/referral program on 16 of 23 (69.6%).</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>Detected apps</h2>
+        <p class="muted">Count of confirmed Shopify stores where the app name appeared in <code>appsDetected</code>. A store can have several apps.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>App</th><th>Stores</th><th>Share of 23</th></tr></thead>
+            <tbody>
+              <tr><td>Klaviyo</td><td>9</td><td>39.1%</td></tr>
+              <tr><td>Yotpo Reviews</td><td>9</td><td>39.1%</td></tr>
+              <tr><td>OneTrust</td><td>8</td><td>34.8%</td></tr>
+              <tr><td>Global-e</td><td>8</td><td>34.8%</td></tr>
+              <tr><td>Shop Pay</td><td>7</td><td>30.4%</td></tr>
+              <tr><td>Gorgias</td><td>6</td><td>26.1%</td></tr>
+              <tr><td>Klarna</td><td>6</td><td>26.1%</td></tr>
+              <tr><td>Attentive</td><td>5</td><td>21.7%</td></tr>
+              <tr><td>Judge.me</td><td>5</td><td>21.7%</td></tr>
+              <tr><td>Elevar</td><td>5</td><td>21.7%</td></tr>
+              <tr><td>Recharge</td><td>5</td><td>21.7%</td></tr>
+              <tr><td>Shopify Markets</td><td>5</td><td>21.7%</td></tr>
+              <tr><td>Okendo</td><td>4</td><td>17.4%</td></tr>
+              <tr><td>Triple Whale</td><td>4</td><td>17.4%</td></tr>
+              <tr><td>Rivo</td><td>4</td><td>17.4%</td></tr>
+              <tr><td>Bazaarvoice</td><td>4</td><td>17.4%</td></tr>
+              <tr><td>Rebuy</td><td>3</td><td>13.0%</td></tr>
+              <tr><td>Afterpay</td><td>3</td><td>13.0%</td></tr>
+              <tr><td>Microsoft Clarity</td><td>2</td><td>8.7%</td></tr>
+              <tr><td>Nosto</td><td>2</td><td>8.7%</td></tr>
+              <tr><td>Gladly</td><td>2</td><td>8.7%</td></tr>
+              <tr><td>Smile.io</td><td>2</td><td>8.7%</td></tr>
+              <tr><td>Narvar</td><td>2</td><td>8.7%</td></tr>
+              <tr><td>Postscript</td><td>2</td><td>8.7%</td></tr>
+              <tr><td>Klevu</td><td>1</td><td>4.3%</td></tr>
+              <tr><td>Loop Returns</td><td>1</td><td>4.3%</td></tr>
+              <tr><td>Richpanel</td><td>1</td><td>4.3%</td></tr>
+              <tr><td>Ordergroove</td><td>1</td><td>4.3%</td></tr>
+              <tr><td>AccessiBe</td><td>1</td><td>4.3%</td></tr>
+              <tr><td>Yotpo Loyalty</td><td>1</td><td>4.3%</td></tr>
+              <tr><td>FullStory</td><td>1</td><td>4.3%</td></tr>
+              <tr><td>Optimizely</td><td>1</td><td>4.3%</td></tr>
+              <tr><td>PayPal Express</td><td>1</td><td>4.3%</td></tr>
+              <tr><td>Zendesk</td><td>1</td><td>4.3%</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Detected ad pixels and tags</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Pixel or tag</th><th>Stores</th><th>Share of 23</th></tr></thead>
+            <tbody>
+              <tr><td>Meta Pixel</td><td>0 / 23</td><td>0.0%</td></tr>
+              <tr><td>TikTok Pixel</td><td>0 / 23</td><td>0.0%</td></tr>
+              <tr><td>Google Tag Manager</td><td>14 / 23</td><td>60.9%</td></tr>
+              <tr><td>Google Analytics 4</td><td>11 / 23</td><td>47.8%</td></tr>
+              <tr><td>Google Ads</td><td>7 / 23</td><td>30.4%</td></tr>
+              <tr><td>Pinterest Tag</td><td>0 / 23</td><td>0.0%</td></tr>
+              <tr><td>Snapchat Pixel</td><td>1 / 23</td><td>4.3%</td></tr>
+              <tr><td>Bing UET</td><td>1 / 23</td><td>4.3%</td></tr>
+              <tr><td>LinkedIn Insight</td><td>0 / 23</td><td>0.0%</td></tr>
+              <tr><td>Reddit Pixel</td><td>0 / 23</td><td>0.0%</td></tr>
+              <tr><td>X Pixel</td><td>0 / 23</td><td>0.0%</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Catalog and pricing</h2>
+        <p>14 of 23 confirmed Shopify stores returned price statistics, all in USD. The other confirmed stores used a sitemap fallback or homepage-only catalog path and returned no prices in this run.</p>
+        <div class="stats">
+          <div class="stat"><b>$35.50</b><span>Median of store median prices (14 stores)</span></div>
+          <div class="stat"><b>$66.09</b><span>Median of store average prices (14 stores)</span></div>
+          <div class="stat"><b>14</b><span>Stores with price statistics</span></div>
+          <div class="stat"><b>4</b><span>Confirmed stores flagged headless</span></div>
+        </div>
+        <p>Store median prices in that priced set ranged from $8 (Pura Vida Bracelets) to $101.40 (Brooklinen).</p>
+        <div class="note">
+          The mean of the 14 store average prices is $1,984.24, and it is not a typical price. Liquid Death returned an average price of $26,535.49 and a maximum price of $5,200,000, while its median price was $35. Kith’s average price was $487.46 against a median of $88, with a maximum of $23,950. Use the medians for a typical-price comparison.
+        </div>
+        <p class="muted">When <code>catalogSource</code> is <code>products_json</code> and 250 products were sampled, an estimated total of 250 is the sample cap from <code>maxProductsPerStore: 250</code>, not a claim that the store has only 250 products. Sitemap fallbacks can report a larger estimated catalog and, in this run, no prices. Manscaped was <code>homepage_only</code> with 0 products sampled.</p>
+      </section>
+
+      <section class="section">
+        <h2>Opportunity flags</h2>
+        <p class="muted">Flags are the Actor’s detection gaps, not a manual audit of each brand’s contracts or ad accounts.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Flag</th><th>Stores</th><th>Share of 23</th></tr></thead>
+            <tbody>
+              <tr><td>No Meta or TikTok paid social pixel detected</td><td>23 / 23</td><td>100.0%</td></tr>
+              <tr><td>Large catalog (100+ SKUs) without dedicated Search/Merchandising app</td><td>18 / 23</td><td>78.3%</td></tr>
+              <tr><td>No Subscription app detected</td><td>17 / 23</td><td>73.9%</td></tr>
+              <tr><td>No Loyalty/Referral program detected</td><td>16 / 23</td><td>69.6%</td></tr>
+              <tr><td>No Helpdesk or Live Chat app detected</td><td>13 / 23</td><td>56.5%</td></tr>
+              <tr><td>No Reviews/UGC app detected</td><td>7 / 23</td><td>30.4%</td></tr>
+              <tr><td>Running paid ad pixels without detected Email/SMS retention stack (Klaviyo/Attentive/Omnisend)</td><td>1 / 23</td><td>4.3%</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Store by store</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Domain</th>
+                <th>Store name</th>
+                <th>Result</th>
+                <th>Plus</th>
+                <th>Apps</th>
+                <th>Detected apps</th>
+                <th>Detected pixels</th>
+                <th>Products sampled</th>
+                <th>Catalog source</th>
+                <th>Median price</th>
+                <th>Average price</th>
+                <th>Tier</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>colourpop.com</td><td>ColourPop</td><td>Confirmed Shopify</td><td>no</td><td>11</td><td>Klaviyo, Attentive, Yotpo Reviews, Okendo, Gorgias, Triple Whale, Microsoft Clarity, Shop Pay, Nosto, Klevu, OneTrust</td><td>Google Tag Manager, Google Analytics 4, Google Ads</td><td>250</td><td>products_json</td><td>$14</td><td>$22.56</td><td>Mid-Market</td></tr>
+              <tr><td>chubbiesshorts.com</td><td>Chubbies Shorts</td><td>Confirmed Shopify</td><td>yes</td><td>3</td><td>Judge.me, Rivo, Global-e</td><td>Google Tag Manager</td><td>10</td><td>sitemap_xml</td><td>—</td><td>—</td><td>Mid-Market</td></tr>
+              <tr><td>gymshark.com</td><td>Gymshark</td><td>Confirmed Shopify</td><td>no</td><td>2</td><td>Loop Returns, OneTrust</td><td>—</td><td>10</td><td>sitemap_xml</td><td>—</td><td>—</td><td>Growth</td></tr>
+              <tr><td>allbirds.com</td><td>Allbirds</td><td>Confirmed Shopify</td><td>no</td><td>2</td><td>Attentive, Triple Whale</td><td>Google Tag Manager, Google Analytics 4, Google Ads</td><td>250</td><td>products_json</td><td>$84</td><td>$81.05</td><td>Growth</td></tr>
+              <tr><td>bombas.com</td><td>—</td><td>Not confirmed (HTTP 429 fetching homepage)</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+              <tr><td>ridge.com</td><td>—</td><td>Not confirmed (HTTP 403 fetching homepage)</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+              <tr><td>brooklinen.com</td><td>Brooklinen</td><td>Confirmed Shopify</td><td>no</td><td>5</td><td>Attentive, Yotpo Reviews, Gladly, Elevar, OneTrust</td><td>Google Analytics 4, Google Ads</td><td>250</td><td>products_json</td><td>$101.40</td><td>$146.75</td><td>Growth</td></tr>
+              <tr><td>ruggable.com</td><td>Ruggable</td><td>Confirmed Shopify</td><td>no</td><td>0</td><td>—</td><td>Google Tag Manager</td><td>10</td><td>sitemap_xml</td><td>—</td><td>—</td><td>Growth</td></tr>
+              <tr><td>beardbrand.com</td><td>Beardbrand</td><td>Confirmed Shopify</td><td>no</td><td>5</td><td>Klaviyo, Judge.me, Recharge, Richpanel, Shopify Markets</td><td>Google Ads</td><td>65</td><td>products_json</td><td>$36</td><td>$42.20</td><td>Starter</td></tr>
+              <tr><td>deathwishcoffee.com</td><td>Death Wish Coffee</td><td>Confirmed Shopify</td><td>no</td><td>7</td><td>Klaviyo, Bazaarvoice, Ordergroove, Gorgias, Shop Pay, Smile.io, Rebuy</td><td>Google Tag Manager, Google Analytics 4, Google Ads</td><td>146</td><td>products_json</td><td>$25</td><td>$26.30</td><td>Growth</td></tr>
+              <tr><td>puravidabracelets.com</td><td>Pura Vida Bracelets</td><td>Confirmed Shopify</td><td>no</td><td>10</td><td>Klaviyo, Judge.me, Recharge, Triple Whale, Elevar, Microsoft Clarity, Shop Pay, Rivo, AccessiBe, Shopify Markets</td><td>Google Tag Manager, Google Analytics 4</td><td>250</td><td>products_json</td><td>$8</td><td>$11.13</td><td>Mid-Market</td></tr>
+              <tr><td>cutsclothing.com</td><td>Cuts Clothing</td><td>Confirmed Shopify</td><td>no</td><td>2</td><td>Okendo, Narvar</td><td>Google Tag Manager, Google Analytics 4, Snapchat Pixel</td><td>8</td><td>sitemap_xml</td><td>—</td><td>—</td><td>Starter</td></tr>
+              <tr><td>kith.com</td><td>Kith</td><td>Confirmed Shopify</td><td>yes</td><td>5</td><td>Klaviyo, Gorgias, Afterpay, Klarna, Global-e</td><td>Google Analytics 4</td><td>250</td><td>products_json</td><td>$88</td><td>$487.46</td><td>Mid-Market</td></tr>
+              <tr><td>fashionnova.com</td><td>Fashion Nova</td><td>Confirmed Shopify</td><td>no</td><td>1</td><td>Klarna</td><td>—</td><td>10</td><td>sitemap_xml</td><td>—</td><td>—</td><td>Starter</td></tr>
+              <tr><td>kyliecosmetics.com</td><td>Kylie Cosmetics</td><td>Confirmed Shopify</td><td>yes</td><td>11</td><td>Klaviyo, Attentive, Yotpo Reviews, Bazaarvoice, Recharge, Afterpay, Klarna, Yotpo Loyalty, Nosto, OneTrust, Global-e</td><td>Google Tag Manager</td><td>210</td><td>products_json</td><td>$28</td><td>$51.14</td><td>Mid-Market</td></tr>
+              <tr><td>aloyoga.com</td><td>Alo Yoga</td><td>Confirmed Shopify</td><td>yes</td><td>3</td><td>Attentive, FullStory, Global-e</td><td>Google Tag Manager, Bing UET</td><td>250</td><td>products_json</td><td>$98</td><td>$142.20</td><td>Enterprise</td></tr>
+              <tr><td>mejuri.com</td><td>Fine Jewelry For Every Day</td><td>Confirmed Shopify</td><td>no</td><td>4</td><td>Postscript, Yotpo Reviews, Gorgias, Klarna</td><td>Google Tag Manager</td><td>10</td><td>sitemap_xml</td><td>—</td><td>—</td><td>Growth</td></tr>
+              <tr><td>glossier.com</td><td>Glossier</td><td>Confirmed Shopify</td><td>yes</td><td>9</td><td>Klaviyo, Yotpo Reviews, Recharge, Gorgias, Elevar, Optimizely, OneTrust, Global-e, Shopify Markets</td><td>—</td><td>118</td><td>products_json</td><td>$28</td><td>$31.12</td><td>Mid-Market</td></tr>
+              <tr><td>hexclad.com</td><td>—</td><td>Not confirmed (HTTP 403 fetching homepage)</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+              <tr><td>liquiddeath.com</td><td>Liquid Death</td><td>Confirmed Shopify</td><td>yes</td><td>12</td><td>Klaviyo, Yotpo Reviews, Bazaarvoice, Shop Pay, Afterpay, Klarna, PayPal Express, Smile.io, Rebuy, OneTrust, Global-e, Shopify Markets</td><td>Google Analytics 4</td><td>199</td><td>products_json</td><td>$35</td><td>$26,535.49</td><td>Mid-Market</td></tr>
+              <tr><td>vuoriclothing.com</td><td>Vuori</td><td>Confirmed Shopify</td><td>yes</td><td>6</td><td>Yotpo Reviews, Elevar, Klarna, Narvar, OneTrust, Global-e</td><td>Google Tag Manager</td><td>10</td><td>sitemap_xml</td><td>—</td><td>—</td><td>Enterprise</td></tr>
+              <tr><td>mvmt.com</td><td>MVMT</td><td>Confirmed Shopify</td><td>no</td><td>4</td><td>Yotpo Reviews, Gladly, Elevar, OneTrust</td><td>Google Tag Manager</td><td>250</td><td>products_json</td><td>$75</td><td>$92.41</td><td>Growth</td></tr>
+              <tr><td>nativecos.com</td><td>Native</td><td>Confirmed Shopify</td><td>no</td><td>5</td><td>Yotpo Reviews, Bazaarvoice, Recharge, Zendesk, Rebuy</td><td>Google Tag Manager, Google Analytics 4</td><td>106</td><td>products_json</td><td>$11</td><td>$14.57</td><td>Growth</td></tr>
+              <tr><td>manscaped.com</td><td>MANSCAPED®</td><td>Confirmed Shopify</td><td>no</td><td>1</td><td>Shop Pay</td><td>—</td><td>0</td><td>homepage_only</td><td>—</td><td>—</td><td>Growth</td></tr>
+              <tr><td>drsquatch.com</td><td>Men’s Soap &amp; Grooming Products</td><td>Confirmed Shopify</td><td>no</td><td>5</td><td>Judge.me, Okendo, Gorgias, Shop Pay, Rivo</td><td>Google Tag Manager, Google Analytics 4, Google Ads</td><td>10</td><td>sitemap_xml</td><td>—</td><td>—</td><td>Growth</td></tr>
+              <tr><td>trueclassictees.com</td><td>True Classic</td><td>Confirmed Shopify</td><td>yes</td><td>9</td><td>Klaviyo, Postscript, Judge.me, Okendo, Triple Whale, Shop Pay, Rivo, Global-e, Shopify Markets</td><td>Google Analytics 4, Google Ads</td><td>250</td><td>products_json</td><td>$74.99</td><td>$95.01</td><td>Enterprise</td></tr>
+              <tr><td>olipop.com</td><td>—</td><td>Not confirmed (fetch failed)</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+              <tr><td>drinkag1.com</td><td>—</td><td>Not confirmed (HTTP 429 fetching homepage)</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Download the free snapshot</h2>
+        <p>The CSV is a flat spreadsheet of all 28 rows. The JSON keeps the nested Actor output, including bestseller and sample-product arrays.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/sinkovitzlegacy/signalforge-data-kits/raw/main/datasets/dtc-shopify-benchmark-2026-12/dtc-shopify-benchmark.csv">Download dtc-shopify-benchmark.csv</a>
+          <a class="btn ghost" href="https://github.com/sinkovitzlegacy/signalforge-data-kits/blob/main/datasets/dtc-shopify-benchmark-2026-12/dtc-shopify-benchmark.json">Open the JSON snapshot</a>
+          <a class="btn ghost" href="https://github.com/sinkovitzlegacy/signalforge-data-kits/tree/main/datasets/dtc-shopify-benchmark-2026-12">Dataset folder and methodology</a>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Run the same analysis on your own list</h2>
+        <p>Shopify Store Intelligence &amp; Tech Stack Analyzer returns apps, theme, Shopify Plus, ad pixels, catalog pricing, contacts, and opportunity flags. It is pay-per-result on Apify Store.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://apify.com/laden_sarinda/shopify-store-intelligence">Run Shopify Store Intelligence on your own list</a>
+          <a class="btn ghost" href="../shopify-tech-stack-n8n-clay.html">See the n8n and Clay guide</a>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <p>SignalForge Data is a studio of Sinkovitz Legacy LLC. This report uses only the dataset returned by Apify run <code>vw26pmda4o3a6yYhc</code> on December 27, 2026, 1:39 AM ET.</p>
+      <p><a href="../index.html">SignalForge Data kits</a> · <a href="https://github.com/sinkovitzlegacy/signalforge-data-kits">GitHub repository</a> · <a href="https://apify.com/laden_sarinda">Apify Store profile</a></p>
+    </div>
+  </footer>
+</body>
+</html>

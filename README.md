@@ -16,6 +16,11 @@ Every sample file in this repo is **real output** from live Apify runs of these 
 
 Pricing is pay-per-event: you pay only for successfully analyzed results. Apify plan discounts lower the per-result price (for example, Shopify Store Intelligence is $4.05 on Bronze, $3.60 on Silver, and $3.15 on Gold per 1,000 stores). Skipped or failed URLs are not charged on the tools that document that behavior. Check each Store page for the current price.
 
+## Live benchmark report and free dataset
+
+- [DTC Shopify tech-stack benchmark, December 27, 2026](https://sinkovitzlegacy.github.io/signalforge-data-kits/reports/dtc-shopify-tech-stack-benchmark-2026.html) — real output from one live run of Shopify Store Intelligence on 28 public DTC storefronts (23 confirmed Shopify).
+- [Free snapshot dataset](datasets/dtc-shopify-benchmark-2026-12/) — CSV, JSON, and methodology for that run.
+
 ## What's in this repo
 
 | Folder | Contents |
