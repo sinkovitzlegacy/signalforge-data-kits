@@ -1,0 +1,171 @@
+{
+  "name": "SignalForge Data - Website SEO, Schema, AI-Readiness (GEO) & Conversion Auditor",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "0a331a71-2ca2-56eb-b1c0-743c9be9530d",
+      "name": "Run manually",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "signalforge-b2b-seo-conversion-auditor",
+        "responseMode": "lastNode",
+        "options": {}
+      },
+      "id": "a3067b4c-7090-51d6-9619-883edb6ec3c7",
+      "name": "Webhook (optional)",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        220
+      ],
+      "webhookId": "1d411a01-55f4-5ab6-a77d-5cb4de0dc87f"
+    },
+    {
+      "parameters": {
+        "mode": "raw",
+        "jsonOutput": "{\n  \"websiteUrls\": [\n    \"https://stripe.com\",\n    \"https://linear.app\",\n    \"https://www.klaviyo.com\",\n    \"https://www.brooklinen.com\"\n  ],\n  \"checkRobotsAndSitemap\": true,\n  \"checkLlmsTxt\": true,\n  \"includeFailedUrls\": false,\n  \"maxConcurrency\": 5,\n  \"requestTimeoutSecs\": 20,\n  \"proxyConfiguration\": {\n    \"useApifyProxy\": false\n  }\n}",
+        "options": {}
+      },
+      "id": "9cfb5239-bb8f-535a-9134-73bb7126b235",
+      "name": "Actor input (edit me)",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        260,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/laden_sarinda~b2b-seo-conversion-auditor/run-sync-get-dataset-items",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "timeout",
+              "value": "300"
+            },
+            {
+              "name": "format",
+              "value": "json"
+            }
+          ]
+        },
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "Bearer YOUR_APIFY_TOKEN"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json) }}",
+        "options": {
+          "timeout": 320000
+        }
+      },
+      "id": "529550ed-bf32-55d7-a470-0581b58bd453",
+      "name": "Run SignalForge Actor",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        520,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Turns the Actor's dataset rows into flat, spreadsheet-friendly items.\n// Edit the mapping below to keep only the columns you need.\nconst rows = $input.all().flatMap((item) => (Array.isArray(item.json) ? item.json : [item.json]));\nconst pick = (obj, path) => path.split('.').reduce((o, k) => (o && typeof o === 'object' ? o[k] : undefined), obj);\nconst show = (v) => {\n  if (v === undefined || v === null) return '';\n  if (Array.isArray(v)) return v.every((x) => x === null || typeof x !== 'object') ? v.join(', ') : JSON.stringify(v);\n  if (typeof v === 'object') return JSON.stringify(v);\n  return v;\n};\nconst mapping = {\n  domain: 'domain',\n  title: 'title',\n  overall_score: 'overallScore',\n  grade: 'grade',\n  seo_score: 'seoScore',\n  geo_ai_score: 'geoAiScore',\n  conversion_score: 'conversionScore',\n  has_schema_markup: 'hasSchemaMarkup',\n  schema_types: 'schemaTypes',\n  has_llms_txt: 'hasLlmsTxt',\n  ai_crawlers_blocked: 'aiCrawlersBlocked',\n  has_lead_form: 'hasLeadForm',\n  has_booking_widget: 'hasBookingWidget',\n  has_live_chat: 'hasLiveChat',\n  response_time_ms: 'responseTimeMs',\n  issues: 'issues',\n  pitch_hooks: 'pitchHooks',\n  emails: 'emails',\n  phones: 'phones',\n};\nreturn rows.map((row) => ({\n  json: Object.fromEntries(Object.entries(mapping).map(([out, src]) => [out, show(pick(row, src))])),\n}));"
+      },
+      "id": "b5cab16d-1526-54d2-9035-9b1012ad54f2",
+      "name": "Map clean output columns",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        780,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Website SEO, Schema, AI-Readiness (GEO) & Conversion Auditor\n\nSignalForge Data on Apify Store:\nhttps://apify.com/laden_sarinda/b2b-seo-conversion-auditor\n\n1. Replace `YOUR_APIFY_TOKEN` in **Run SignalForge Actor** with your Apify API token (or switch that header to an n8n credential).\n2. Edit the JSON in **Actor input (edit me)**. To pull values from a Google Sheets row or a webhook body, use expressions such as `{{ $json.website }}`, or replace this node with your Google Sheets / Webhook data.\n3. Click **Execute workflow**. Results come back as one flat item per row, ready for Google Sheets, a CRM, or CSV.\n\nThe **Webhook (optional)** trigger lets another app start the same run. Pay-per-result pricing is on the Store page.",
+        "height": 440,
+        "width": 440
+      },
+      "id": "758762ae-3c3e-5e20-801a-4aa091070d12",
+      "name": "Setup notes",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -40,
+        -500
+      ]
+    }
+  ],
+  "connections": {
+    "Run manually": {
+      "main": [
+        [
+          {
+            "node": "Actor input (edit me)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Webhook (optional)": {
+      "main": [
+        [
+          {
+            "node": "Actor input (edit me)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Actor input (edit me)": {
+      "main": [
+        [
+          {
+            "node": "Run SignalForge Actor",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run SignalForge Actor": {
+      "main": [
+        [
+          {
+            "node": "Map clean output columns",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "meta": {
+    "templateCredsSetupCompleted": false
+  }
+}

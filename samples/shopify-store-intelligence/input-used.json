@@ -1,0 +1,17 @@
+{
+  "storeUrls": [
+    "https://www.brooklinen.com",
+    "https://colourpop.com",
+    "https://www.chubbiesshorts.com"
+  ],
+  "extractProducts": true,
+  "maxProductsPerStore": 250,
+  "extractBestsellers": true,
+  "extractContacts": true,
+  "includeNonShopify": false,
+  "maxConcurrency": 5,
+  "requestTimeoutSecs": 20,
+  "proxyConfiguration": {
+    "useApifyProxy": false
+  }
+}

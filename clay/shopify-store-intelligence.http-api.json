@@ -1,0 +1,50 @@
+{
+  "name": "SignalForge Data - Shopify Store Intelligence & Tech Stack Analyzer",
+  "method": "POST",
+  "endpoint": "https://api.apify.com/v2/acts/laden_sarinda~shopify-store-intelligence/run-sync-get-dataset-items?timeout=300",
+  "headers": {
+    "Authorization": "Bearer YOUR_APIFY_TOKEN",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "storeUrls": [
+      "https://www.brooklinen.com",
+      "https://colourpop.com",
+      "https://www.chubbiesshorts.com"
+    ],
+    "extractProducts": true,
+    "maxProductsPerStore": 250,
+    "extractBestsellers": true,
+    "extractContacts": true,
+    "includeNonShopify": false,
+    "maxConcurrency": 5,
+    "requestTimeoutSecs": 20,
+    "proxyConfiguration": {
+      "useApifyProxy": false
+    }
+  },
+  "responseIsArray": true,
+  "suggestedColumnsToExtract": [
+    "domain",
+    "storeName",
+    "isShopify",
+    "shopifyPlus",
+    "themeName",
+    "appCount",
+    "appsDetected",
+    "appsByCategory.emailSms",
+    "appsByCategory.reviews",
+    "pixels.metaPixel",
+    "pixels.tiktokPixel",
+    "pixels.googleTagManager",
+    "pixels.googleAnalytics4",
+    "estimatedTotalProducts",
+    "priceStats.avgPrice",
+    "priceStats.medianPrice",
+    "estimatedStoreTier",
+    "adReadinessScore",
+    "emails",
+    "phones",
+    "opportunityFlags"
+  ]
+}

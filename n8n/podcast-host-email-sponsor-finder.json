@@ -1,0 +1,171 @@
+{
+  "name": "SignalForge Data - Podcast Directory, RSS, Host Email & Sponsor Finder",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "ad3523f7-6ae2-57f2-ab63-8a7614bcb86b",
+      "name": "Run manually",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "signalforge-podcast-sponsor-contact-finder",
+        "responseMode": "lastNode",
+        "options": {}
+      },
+      "id": "e43e376b-9970-5e56-ab1c-f1c143369125",
+      "name": "Webhook (optional)",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        220
+      ],
+      "webhookId": "3f838340-df85-50d3-a164-c79c7acc2245"
+    },
+    {
+      "parameters": {
+        "mode": "raw",
+        "jsonOutput": "{\n  \"searchQueries\": [\n    \"ecommerce marketing\"\n  ],\n  \"country\": \"US\",\n  \"maxPodcastsPerQuery\": 5,\n  \"onlyWithEmail\": false,\n  \"onlyActiveShows\": false,\n  \"maxConcurrency\": 5,\n  \"requestTimeoutSecs\": 20,\n  \"proxyConfiguration\": {\n    \"useApifyProxy\": false\n  }\n}",
+        "options": {}
+      },
+      "id": "670135e7-3e0d-5b10-9a53-8b9b434ae822",
+      "name": "Actor input (edit me)",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        260,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/laden_sarinda~podcast-sponsor-contact-finder/run-sync-get-dataset-items",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "timeout",
+              "value": "300"
+            },
+            {
+              "name": "format",
+              "value": "json"
+            }
+          ]
+        },
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "Bearer YOUR_APIFY_TOKEN"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json) }}",
+        "options": {
+          "timeout": 320000
+        }
+      },
+      "id": "e7449df6-5a05-5cf1-a664-c0d3c8b4c7ff",
+      "name": "Run SignalForge Actor",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        520,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Turns the Actor's dataset rows into flat, spreadsheet-friendly items.\n// Edit the mapping below to keep only the columns you need.\nconst rows = $input.all().flatMap((item) => (Array.isArray(item.json) ? item.json : [item.json]));\nconst pick = (obj, path) => path.split('.').reduce((o, k) => (o && typeof o === 'object' ? o[k] : undefined), obj);\nconst show = (v) => {\n  if (v === undefined || v === null) return '';\n  if (Array.isArray(v)) return v.every((x) => x === null || typeof x !== 'object') ? v.join(', ') : JSON.stringify(v);\n  if (typeof v === 'object') return JSON.stringify(v);\n  return v;\n};\nconst mapping = {\n  title: 'title',\n  author: 'author',\n  owner_name: 'ownerName',\n  owner_email: 'ownerEmail',\n  emails: 'emails',\n  website: 'websiteUrl',\n  apple_podcast_url: 'applePodcastUrl',\n  rss_feed_url: 'rssFeedUrl',\n  episode_count: 'episodeCount',\n  latest_episode_date: 'latestEpisodeDate',\n  days_since_last_episode: 'daysSinceLastEpisode',\n  is_active: 'isActive',\n  has_sponsors_detected: 'hasSponsorsDetected',\n  sponsor_signals: 'sponsorSignals',\n  promo_codes: 'promoCodesDetected',\n  outreach_score: 'outreachScore',\n  linkedin: 'socialLinks.linkedin',\n  instagram: 'socialLinks.instagram',\n};\nreturn rows.map((row) => ({\n  json: Object.fromEntries(Object.entries(mapping).map(([out, src]) => [out, show(pick(row, src))])),\n}));"
+      },
+      "id": "a588b92a-8bfc-569d-9def-b89565c4536a",
+      "name": "Map clean output columns",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        780,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Podcast Directory, RSS, Host Email & Sponsor Finder\n\nSignalForge Data on Apify Store:\nhttps://apify.com/laden_sarinda/podcast-sponsor-contact-finder\n\n1. Replace `YOUR_APIFY_TOKEN` in **Run SignalForge Actor** with your Apify API token (or switch that header to an n8n credential).\n2. Edit the JSON in **Actor input (edit me)**. To pull values from a Google Sheets row or a webhook body, use expressions such as `{{ $json.website }}`, or replace this node with your Google Sheets / Webhook data.\n3. Click **Execute workflow**. Results come back as one flat item per row, ready for Google Sheets, a CRM, or CSV.\n\nThe **Webhook (optional)** trigger lets another app start the same run. Pay-per-result pricing is on the Store page.",
+        "height": 440,
+        "width": 440
+      },
+      "id": "0d8e3e73-a68b-5994-83ee-e54624208141",
+      "name": "Setup notes",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -40,
+        -500
+      ]
+    }
+  ],
+  "connections": {
+    "Run manually": {
+      "main": [
+        [
+          {
+            "node": "Actor input (edit me)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Webhook (optional)": {
+      "main": [
+        [
+          {
+            "node": "Actor input (edit me)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Actor input (edit me)": {
+      "main": [
+        [
+          {
+            "node": "Run SignalForge Actor",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run SignalForge Actor": {
+      "main": [
+        [
+          {
+            "node": "Map clean output columns",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "meta": {
+    "templateCredsSetupCompleted": false
+  }
+}

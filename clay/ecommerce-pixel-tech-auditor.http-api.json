@@ -1,0 +1,49 @@
+{
+  "name": "SignalForge Data - Ecommerce Tech Stack & Ad Pixel Auditor (Any Platform)",
+  "method": "POST",
+  "endpoint": "https://api.apify.com/v2/acts/laden_sarinda~ecommerce-pixel-tech-auditor/run-sync-get-dataset-items?timeout=300",
+  "headers": {
+    "Authorization": "Bearer YOUR_APIFY_TOKEN",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "websiteUrls": [
+      "https://www.brooklinen.com",
+      "https://www.nutribullet.com",
+      "https://www.rockler.com"
+    ],
+    "extractCatalog": true,
+    "maxProductsPerStore": 100,
+    "extractContacts": true,
+    "includeNonEcommerce": false,
+    "includeFailedUrls": false,
+    "maxConcurrency": 5,
+    "requestTimeoutSecs": 20,
+    "proxyConfiguration": {
+      "useApifyProxy": false
+    }
+  },
+  "responseIsArray": true,
+  "suggestedColumnsToExtract": [
+    "domain",
+    "siteName",
+    "isEcommerce",
+    "platform",
+    "cms",
+    "appCount",
+    "appsDetected",
+    "wordpressPlugins",
+    "pixels.metaPixel",
+    "pixels.metaPixelIds",
+    "pixels.tiktokPixel",
+    "pixels.googleTagManager",
+    "pixels.googleAnalytics4",
+    "pixels.googleAds",
+    "pixels.activePixelCount",
+    "estimatedStoreTier",
+    "adReadinessScore",
+    "emails",
+    "phones",
+    "opportunityFlags"
+  ]
+}

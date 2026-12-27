@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "signalforge-data": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.apify.com?tools=laden_sarinda/shopify-store-intelligence,laden_sarinda/ecommerce-pixel-tech-auditor,laden_sarinda/company-hiring-signals,laden_sarinda/b2b-seo-conversion-auditor,laden_sarinda/podcast-sponsor-contact-finder",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}

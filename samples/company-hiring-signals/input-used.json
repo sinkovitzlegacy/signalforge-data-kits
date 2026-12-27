@@ -1,0 +1,17 @@
+{
+  "companyUrls": [
+    "https://www.klaviyo.com",
+    "https://www.gorgias.com",
+    "https://linear.app",
+    "https://jobs.lever.co/palantir"
+  ],
+  "includeJobs": true,
+  "maxJobsPerCompany": 25,
+  "includeCompaniesWithoutAts": false,
+  "includeFailedUrls": false,
+  "maxConcurrency": 5,
+  "requestTimeoutSecs": 20,
+  "proxyConfiguration": {
+    "useApifyProxy": false
+  }
+}

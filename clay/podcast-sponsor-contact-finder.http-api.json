@@ -1,0 +1,44 @@
+{
+  "name": "SignalForge Data - Podcast Directory, RSS, Host Email & Sponsor Finder",
+  "method": "POST",
+  "endpoint": "https://api.apify.com/v2/acts/laden_sarinda~podcast-sponsor-contact-finder/run-sync-get-dataset-items?timeout=300",
+  "headers": {
+    "Authorization": "Bearer YOUR_APIFY_TOKEN",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "searchQueries": [
+      "ecommerce marketing"
+    ],
+    "country": "US",
+    "maxPodcastsPerQuery": 5,
+    "onlyWithEmail": false,
+    "onlyActiveShows": false,
+    "maxConcurrency": 5,
+    "requestTimeoutSecs": 20,
+    "proxyConfiguration": {
+      "useApifyProxy": false
+    }
+  },
+  "responseIsArray": true,
+  "suggestedColumnsToExtract": [
+    "title",
+    "author",
+    "ownerName",
+    "ownerEmail",
+    "emails",
+    "websiteUrl",
+    "applePodcastUrl",
+    "rssFeedUrl",
+    "episodeCount",
+    "latestEpisodeDate",
+    "daysSinceLastEpisode",
+    "isActive",
+    "hasSponsorsDetected",
+    "sponsorSignals",
+    "promoCodesDetected",
+    "outreachScore",
+    "socialLinks.linkedin",
+    "socialLinks.instagram"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "websiteUrls": [
+    "https://stripe.com",
+    "https://linear.app",
+    "https://www.klaviyo.com",
+    "https://www.brooklinen.com"
+  ],
+  "checkRobotsAndSitemap": true,
+  "checkLlmsTxt": true,
+  "includeFailedUrls": false,
+  "maxConcurrency": 5,
+  "requestTimeoutSecs": 20,
+  "proxyConfiguration": {
+    "useApifyProxy": false
+  }
+}

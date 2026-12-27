@@ -1,0 +1,17 @@
+{
+  "websiteUrls": [
+    "https://www.brooklinen.com",
+    "https://www.nutribullet.com",
+    "https://www.rockler.com"
+  ],
+  "extractCatalog": true,
+  "maxProductsPerStore": 100,
+  "extractContacts": true,
+  "includeNonEcommerce": false,
+  "includeFailedUrls": false,
+  "maxConcurrency": 5,
+  "requestTimeoutSecs": 20,
+  "proxyConfiguration": {
+    "useApifyProxy": false
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "signalforge-data": {
+      "type": "http",
+      "url": "https://mcp.apify.com?tools=laden_sarinda/shopify-store-intelligence,laden_sarinda/ecommerce-pixel-tech-auditor,laden_sarinda/company-hiring-signals,laden_sarinda/b2b-seo-conversion-auditor,laden_sarinda/podcast-sponsor-contact-finder",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

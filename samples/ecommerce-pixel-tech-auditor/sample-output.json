@@ -1,0 +1,522 @@
+[
+  {
+    "inputUrl": "https://www.rockler.com",
+    "domain": "rockler.com",
+    "finalUrl": "https://www.rockler.com/",
+    "httpStatus": 200,
+    "isEcommerce": true,
+    "platform": "Magento",
+    "platformSignals": [
+      "Magento: Magento static assets",
+      "Magento: x-magento-init",
+      "Magento: Magento_Ui"
+    ],
+    "cms": null,
+    "siteName": "https://www.rockler.com/",
+    "description": "Your best source for high quality & innovative woodworking tools, finishing supplies, hardware, lumber & know-how. Find everything you need to make your next project a success. Family-owned since 1954.",
+    "currency": null,
+    "language": "en",
+    "appsDetected": [
+      "PayPal Express",
+      "Searchspring"
+    ],
+    "appCount": 2,
+    "appsByCategory": {
+      "emailSms": [],
+      "reviews": [],
+      "subscriptions": [],
+      "helpdesk": [],
+      "analytics": [],
+      "paymentsBnpl": [
+        "PayPal Express"
+      ],
+      "loyaltyReferral": [],
+      "upsellConversion": [],
+      "shippingReturns": [],
+      "pageBuilder": [],
+      "searchMerchandising": [
+        "Searchspring"
+      ],
+      "other": []
+    },
+    "wordpressPlugins": [],
+    "pixels": {
+      "metaPixel": false,
+      "metaPixelIds": [],
+      "tiktokPixel": false,
+      "tiktokPixelIds": [],
+      "googleTagManager": true,
+      "gtmIds": [
+        "GTM-K5NQFFK"
+      ],
+      "googleAnalytics4": false,
+      "ga4Ids": [],
+      "googleAds": false,
+      "pinterestTag": false,
+      "snapchatPixel": false,
+      "bingUet": false,
+      "linkedinInsight": false,
+      "redditPixel": false,
+      "xPixel": false,
+      "activePixelCount": 1
+    },
+    "catalogSource": "none",
+    "productCountSampled": 0,
+    "priceStats": null,
+    "topCategories": [],
+    "avgProductRating": null,
+    "totalProductReviews": null,
+    "sampleProducts": [],
+    "emails": [
+      "store57@rockler.com",
+      "store52@rockler.com"
+    ],
+    "phones": [
+      "1-800-279-4441",
+      "(602) 996-3488",
+      "(925) 521-1800",
+      "(714) 282-1157",
+      "(916) 259-7403"
+    ],
+    "socialLinks": {
+      "instagram": "https://instagram.com/rockler_woodworking",
+      "tiktok": null,
+      "facebook": "https://facebook.com/Rockler",
+      "twitter": null,
+      "youtube": "https://www.youtube.com/user/RocklerWoodworking",
+      "pinterest": "https://pinterest.com/Rockler",
+      "linkedin": null
+    },
+    "estimatedStoreTier": "Starter",
+    "adReadinessScore": 20,
+    "opportunityFlags": [
+      "No Reviews/UGC app detected",
+      "No Helpdesk or Live Chat app detected",
+      "No Subscription app detected",
+      "No Loyalty/Referral program detected",
+      "No Meta or TikTok paid social pixel detected"
+    ],
+    "error": null,
+    "scrapedAt": "2026-12-27T02:03:43.924Z"
+  },
+  {
+    "inputUrl": "https://www.brooklinen.com",
+    "domain": "brooklinen.com",
+    "finalUrl": "https://www.brooklinen.com/",
+    "httpStatus": 200,
+    "isEcommerce": true,
+    "platform": "Shopify",
+    "platformSignals": [
+      "Shopify: cdn.shopify.com",
+      "Shopify: Shopify.theme",
+      "Shopify: myshopify.com"
+    ],
+    "cms": "Shopify",
+    "siteName": "Brooklinen",
+    "description": "Discover Brooklinen’s premium bedding collection. Shop soft sheets, cozy comforters, and soft & firm supportive pillows designed for the best night’s sleep.",
+    "currency": "USD",
+    "language": "en",
+    "appsDetected": [
+      "Attentive",
+      "Yotpo Reviews",
+      "Gladly",
+      "Elevar",
+      "OneTrust"
+    ],
+    "appCount": 5,
+    "appsByCategory": {
+      "emailSms": [
+        "Attentive"
+      ],
+      "reviews": [
+        "Yotpo Reviews"
+      ],
+      "subscriptions": [],
+      "helpdesk": [
+        "Gladly"
+      ],
+      "analytics": [
+        "Elevar"
+      ],
+      "paymentsBnpl": [],
+      "loyaltyReferral": [],
+      "upsellConversion": [],
+      "shippingReturns": [],
+      "pageBuilder": [],
+      "searchMerchandising": [],
+      "other": [
+        "OneTrust"
+      ]
+    },
+    "wordpressPlugins": [],
+    "pixels": {
+      "metaPixel": false,
+      "metaPixelIds": [],
+      "tiktokPixel": false,
+      "tiktokPixelIds": [],
+      "googleTagManager": false,
+      "gtmIds": [],
+      "googleAnalytics4": true,
+      "ga4Ids": [
+        "G-DIFCDL14",
+        "G-80JGCF4NMJ"
+      ],
+      "googleAds": true,
+      "pinterestTag": false,
+      "snapchatPixel": false,
+      "bingUet": false,
+      "linkedinInsight": false,
+      "redditPixel": false,
+      "xPixel": false,
+      "activePixelCount": 2
+    },
+    "catalogSource": "shopify_products_json",
+    "productCountSampled": 100,
+    "priceStats": {
+      "currency": "USD",
+      "minPrice": 11.6,
+      "maxPrice": 278,
+      "avgPrice": 103.31,
+      "medianPrice": 69,
+      "onSaleCount": 41,
+      "onSalePercent": 41,
+      "inStockCount": 98,
+      "inStockPercent": 98
+    },
+    "topCategories": [
+      "Content",
+      "Sheets",
+      "Towels",
+      "Robes",
+      "Shams"
+    ],
+    "avgProductRating": null,
+    "totalProductReviews": null,
+    "sampleProducts": [
+      {
+        "id": "15624312291418",
+        "title": "Pride Stripe Beach Towel - Last Call",
+        "url": "https://www.brooklinen.com/products/pride-stripe-beach-towel-last-call",
+        "price": 41.4,
+        "regularPrice": 69,
+        "onSale": true,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "BCH-32",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Towels"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0951/7126/files/BKL_24-02_Bath_BeachTowels_LE_Pride_Flatlay_1_V2x_WOgrey_bd7a3665-2315-4796-a1af-0f47648645d6.jpg?v=1797372709"
+      },
+      {
+        "id": "15624312258650",
+        "title": "Multi Stripe Knit Throw - Last Call",
+        "url": "https://www.brooklinen.com/products/multi-stripe-knit-throw-last-call",
+        "price": 113.4,
+        "regularPrice": 189,
+        "onSale": true,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "THRW-4SK",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Blankets"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0951/7126/files/BKL_26-06_Bedding_Blanket_MultiStripeKnit_CreamStripe_1x_PDP_WOgrey_aa147600-77c5-4c49-b473-ed2c3dee4fa2.jpg?v=1797372711"
+      },
+      {
+        "id": "15624312225882",
+        "title": "Dandelion Lumbar Pillow Cover - Last Call",
+        "url": "https://www.brooklinen.com/products/dandelion-lumbar-pillow-cover-last-call",
+        "price": 53.4,
+        "regularPrice": 89,
+        "onSale": true,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "PC-DL1",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Pillow Covers"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0951/7126/files/BKL_24-05_Bedding_Dandelion_Cream_Lumbar_1x_PDP_WOgrey_8dd9e8d3-6071-4fb5-87f4-f22df7675b53.jpg?v=1797372713"
+      },
+      {
+        "id": "15603663011930",
+        "title": "Pop Check Sham Set - Last Call",
+        "url": "https://www.brooklinen.com/products/pop-check-sham-set-last-call",
+        "price": 22.25,
+        "regularPrice": 99,
+        "onSale": true,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "SH-S4PC",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Shams"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0951/7126/files/BKL_26-07_Bedding_PopCheck_Umber_PC_2x_PDP_WOgrey_e2be35c1-773e-4d4b-997f-4b71acc7e06a.jpg?v=1796842853"
+      },
+      {
+        "id": "15603662979162",
+        "title": "Pop Check Duvet Cover - Last Call",
+        "url": "https://www.brooklinen.com/products/pop-check-duvet-cover-last-call",
+        "price": 149.4,
+        "regularPrice": 279,
+        "onSale": true,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "DUV-F4PC",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Bedding"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0951/7126/files/BKL_26-07_Bedding_PopCheck_Umber_Duv_1x_PDP_WOgrey_bfbd5175-3254-43aa-8f02-aaa74581120e.jpg?v=1796842854"
+      }
+    ],
+    "emails": [
+      "hello@brooklinen.com"
+    ],
+    "phones": [],
+    "socialLinks": {
+      "instagram": "https://www.instagram.com/brooklinen",
+      "tiktok": null,
+      "facebook": "https://www.facebook.com/Brooklinen",
+      "twitter": "https://x.com/brooklinen",
+      "youtube": null,
+      "pinterest": "https://www.pinterest.com/brooklinen",
+      "linkedin": null
+    },
+    "estimatedStoreTier": "Mid-Market",
+    "adReadinessScore": 50,
+    "opportunityFlags": [
+      "No Subscription app detected",
+      "No Loyalty/Referral program detected",
+      "No Meta or TikTok paid social pixel detected"
+    ],
+    "error": null,
+    "scrapedAt": "2026-12-27T02:03:43.911Z"
+  },
+  {
+    "inputUrl": "https://www.nutribullet.com",
+    "domain": "nutribullet.com",
+    "finalUrl": "https://www.nutribullet.com/",
+    "httpStatus": 200,
+    "isEcommerce": true,
+    "platform": "WooCommerce",
+    "platformSignals": [
+      "WooCommerce: woocommerce plugin assets",
+      "WooCommerce: woocommerce body class",
+      "WooCommerce: wc-blocks"
+    ],
+    "cms": "WordPress",
+    "siteName": "nutribullet",
+    "description": "Shop nutribullet personal and Full-Sized blenders, discover new smoothie recipes and read the latest health blogs.",
+    "currency": "USD",
+    "language": "en-US",
+    "appsDetected": [
+      "Hotjar",
+      "WooCommerce Payments",
+      "Facebook for WooCommerce",
+      "Jetpack"
+    ],
+    "appCount": 4,
+    "appsByCategory": {
+      "emailSms": [],
+      "reviews": [],
+      "subscriptions": [],
+      "helpdesk": [],
+      "analytics": [
+        "Hotjar",
+        "Facebook for WooCommerce"
+      ],
+      "paymentsBnpl": [
+        "WooCommerce Payments"
+      ],
+      "loyaltyReferral": [],
+      "upsellConversion": [],
+      "shippingReturns": [],
+      "pageBuilder": [],
+      "searchMerchandising": [],
+      "other": [
+        "Jetpack"
+      ]
+    },
+    "wordpressPlugins": [
+      "duracelltomi-google-tag-manager",
+      "elasticpress",
+      "facebook-for-woocommerce",
+      "jetpack",
+      "post-views-counter",
+      "woocommerce",
+      "woocommerce-avatax",
+      "woocommerce-gateway-paypal-express-checkout",
+      "woocommerce-payments"
+    ],
+    "pixels": {
+      "metaPixel": true,
+      "metaPixelIds": [
+        "726898530764642"
+      ],
+      "tiktokPixel": true,
+      "tiktokPixelIds": [
+        "C74VDH1F70C5QR0RQ9S0"
+      ],
+      "googleTagManager": true,
+      "gtmIds": [
+        "GTM-TPGHSHF"
+      ],
+      "googleAnalytics4": true,
+      "ga4Ids": [
+        "G-4HZ3DDJW60"
+      ],
+      "googleAds": true,
+      "pinterestTag": false,
+      "snapchatPixel": false,
+      "bingUet": false,
+      "linkedinInsight": false,
+      "redditPixel": false,
+      "xPixel": false,
+      "activePixelCount": 5
+    },
+    "catalogSource": "woocommerce_store_api",
+    "productCountSampled": 100,
+    "priceStats": {
+      "currency": "USD",
+      "minPrice": 5.99,
+      "maxPrice": 224.99,
+      "avgPrice": 45.17,
+      "medianPrice": 24.99,
+      "onSaleCount": 2,
+      "onSalePercent": 2,
+      "inStockCount": 91,
+      "inStockPercent": 91
+    },
+    "topCategories": [
+      "Accessories",
+      "Warranty",
+      "Blenders",
+      "Kitchen Systems",
+      "Bundles"
+    ],
+    "avgProductRating": null,
+    "totalProductReviews": 0,
+    "sampleProducts": [
+      {
+        "id": "1041360",
+        "title": "nutribullet Power Core Blender Combo – Extended warranty",
+        "url": "https://www.nutribullet.com/shop/warranty/nutribullet-power-core-blender-combo-extended-warranty/",
+        "price": 29.99,
+        "regularPrice": 29.99,
+        "onSale": false,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "ECOM01736",
+        "averageRating": null,
+        "reviewCount": 0,
+        "categories": [
+          "Warranty"
+        ],
+        "imageUrl": "https://nbmedia.imgix.net/nb-extended-warranty-icon-rgb-382x382-1.png?auto=compress%2Cformat&ixlib=php-3.3.0"
+      },
+      {
+        "id": "1039545",
+        "title": "nutribullet Cold Press Juicer – Extended warranty",
+        "url": "https://www.nutribullet.com/shop/warranty/nutribullet-cold-press-juicer-extended-warranty/",
+        "price": 35.99,
+        "regularPrice": 35.99,
+        "onSale": false,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "ECOM01732",
+        "averageRating": null,
+        "reviewCount": 0,
+        "categories": [
+          "Warranty"
+        ],
+        "imageUrl": "https://nbmedia.imgix.net/nb-extended-warranty-icon-rgb-382x382-1.png?auto=compress%2Cformat&ixlib=php-3.3.0"
+      },
+      {
+        "id": "1038957",
+        "title": "nutribullet Cold Press Juicer",
+        "url": "https://www.nutribullet.com/shop/juicers/cold-press-juicer/",
+        "price": 149.99,
+        "regularPrice": 149.99,
+        "onSale": false,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "ECOM01731",
+        "averageRating": null,
+        "reviewCount": 0,
+        "categories": [
+          "Juicers"
+        ],
+        "imageUrl": "https://nbmedia.imgix.net/NBJ50500AK_NB-Cold-Press-Juicer_Ecomm_PDP-1_Config_1500x1201.jpg?auto=compress%2Cformat&ixlib=php-3.3.0"
+      },
+      {
+        "id": "1037584",
+        "title": "Turbo & Chill Bundle",
+        "url": "https://www.nutribullet.com/shop/bundles/nutribullet-turbo-chill-bundle/",
+        "price": 224.99,
+        "regularPrice": 299.98,
+        "onSale": true,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "ECOM01684-PDP",
+        "averageRating": null,
+        "reviewCount": 0,
+        "categories": [
+          "Bundles"
+        ],
+        "imageUrl": "https://nbmedia.imgix.net/FwKE4J1f-NBA30350AMZ_CrispLite-Vision-Air-Fryer_Black_Ecomm_PDP-1_Config_1500x1201.jpg?auto=compress%2Cformat&ixlib=php-3.3.0"
+      },
+      {
+        "id": "1032067",
+        "title": "nutribullet Personal Blender – Extended warranty",
+        "url": "https://www.nutribullet.com/shop/warranty/nutribullet-700w-blender-extended-warranty/",
+        "price": 14.99,
+        "regularPrice": 14.99,
+        "onSale": false,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "ECOM01657",
+        "averageRating": null,
+        "reviewCount": 0,
+        "categories": [
+          "Warranty"
+        ],
+        "imageUrl": "https://nbmedia.imgix.net/nb-extended-warranty-icon-rgb-382x382-1.png?auto=compress%2Cformat&ixlib=php-3.3.0"
+      }
+    ],
+    "emails": [],
+    "phones": [
+      "800-523-5993"
+    ],
+    "socialLinks": {
+      "instagram": "https://www.instagram.com/nutribullet",
+      "tiktok": "https://www.tiktok.com/@nutribullet",
+      "facebook": "https://www.facebook.com/nutribullet",
+      "twitter": "https://x.com/nutribullet",
+      "youtube": "https://www.youtube.com/channel/UCMgVCjF3vO3AmtrbdF1tHaA",
+      "pinterest": "https://www.pinterest.com/nutribullet",
+      "linkedin": null
+    },
+    "estimatedStoreTier": "Mid-Market",
+    "adReadinessScore": 90,
+    "opportunityFlags": [
+      "Running paid ad pixels without a detected Email/SMS retention tool",
+      "No Reviews/UGC app detected",
+      "No Helpdesk or Live Chat app detected",
+      "No Subscription app detected",
+      "No Loyalty/Referral program detected",
+      "WooCommerce store without a detected caching/performance plugin"
+    ],
+    "error": null,
+    "scrapedAt": "2026-12-27T02:03:43.923Z"
+  }
+]

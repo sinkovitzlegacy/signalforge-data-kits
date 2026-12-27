@@ -1,0 +1,888 @@
+[
+  {
+    "inputUrl": "https://colourpop.com",
+    "domain": "colourpop.com",
+    "finalUrl": "https://colourpop.com/",
+    "httpStatus": 200,
+    "isShopify": true,
+    "shopifyPlus": false,
+    "myshopifyDomain": "colourpop-prd.myshopify.com",
+    "themeName": "Colourpop/Main",
+    "themeId": "131494182994",
+    "currency": "USD",
+    "country": "US",
+    "language": "en",
+    "isHeadless": false,
+    "headlessFramework": null,
+    "storeName": "ColourPop",
+    "description": "Shop ColourPop® top-rated makeup for eyes, lips & face. From Super Shock Shadow to glossy balms & liners, plus iconic collabs. Find your match - shop now!",
+    "appsDetected": [
+      "Klaviyo",
+      "Attentive",
+      "Yotpo Reviews",
+      "Okendo",
+      "Gorgias",
+      "Triple Whale",
+      "Microsoft Clarity",
+      "Shop Pay",
+      "Nosto",
+      "Klevu",
+      "OneTrust"
+    ],
+    "appCount": 11,
+    "appsByCategory": {
+      "emailSms": [
+        "Klaviyo",
+        "Attentive"
+      ],
+      "reviews": [
+        "Yotpo Reviews",
+        "Okendo"
+      ],
+      "subscriptions": [],
+      "helpdesk": [
+        "Gorgias"
+      ],
+      "analytics": [
+        "Triple Whale",
+        "Microsoft Clarity"
+      ],
+      "paymentsBnpl": [
+        "Shop Pay"
+      ],
+      "loyaltyReferral": [],
+      "upsellConversion": [
+        "Nosto"
+      ],
+      "shippingReturns": [],
+      "pageBuilder": [],
+      "searchMerchandising": [
+        "Klevu"
+      ],
+      "other": [
+        "OneTrust"
+      ]
+    },
+    "pixels": {
+      "metaPixel": false,
+      "metaPixelIds": [],
+      "tiktokPixel": false,
+      "tiktokPixelIds": [],
+      "googleTagManager": true,
+      "gtmIds": [
+        "GTM-WQKQL2VQ"
+      ],
+      "googleAnalytics4": true,
+      "ga4Ids": [
+        "G-WSYJCRME4P"
+      ],
+      "googleAds": true,
+      "pinterestTag": false,
+      "snapchatPixel": false,
+      "bingUet": false,
+      "linkedinInsight": false,
+      "redditPixel": false,
+      "xPixel": false,
+      "activePixelCount": 3
+    },
+    "productCountSampled": 250,
+    "estimatedTotalProducts": 250,
+    "catalogSource": "products_json",
+    "collectionCount": 209,
+    "priceStats": {
+      "currency": "USD",
+      "minPrice": 1,
+      "maxPrice": 159,
+      "avgPrice": 22.56,
+      "medianPrice": 14,
+      "onSaleCount": 2,
+      "onSalePercent": 0.8,
+      "inStockCount": 217,
+      "inStockPercent": 86.8
+    },
+    "topVendors": [
+      "ColourPop"
+    ],
+    "topProductTypes": [
+      "Lippie Gloss",
+      "Hyper Shine Gloss Stick",
+      "Cloud Whip Blurring Lip Liner",
+      "Full Collection Set",
+      "Ultra Glossy Lip"
+    ],
+    "newestProductDate": "2026-12-26T10:06:00-08:00",
+    "bestsellers": [
+      {
+        "id": "7397673730130",
+        "title": "100% Juicy",
+        "handle": "100-juicy-so-juicy-lip-oil",
+        "url": "https://colourpop.com/products/100-juicy-so-juicy-lip-oil",
+        "price": 70,
+        "compareAtPrice": null,
+        "currency": "USD",
+        "available": false,
+        "vendor": "ColourPop",
+        "productType": "So Juicy Lip Oil Set",
+        "variantCount": 1,
+        "publishedAt": "2024-10-30T14:31:23-07:00",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/1338/0845/files/Untitled_design_1a685205-80b0-49d2-a3c2-e5f7de0a3243.png?v=1788905376"
+      },
+      {
+        "id": "7569521115218",
+        "title": "11 Scoops",
+        "handle": "11-scoops-super-shock-shadow",
+        "url": "https://colourpop.com/products/11-scoops-super-shock-shadow",
+        "price": 7,
+        "compareAtPrice": null,
+        "currency": "USD",
+        "available": true,
+        "vendor": "ColourPop",
+        "productType": "Super Shock Shadow",
+        "variantCount": 1,
+        "publishedAt": "2026-05-07T00:00:08-07:00",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/1338/0845/files/SSS_11ScoopsCapOff.jpg?v=1786236123"
+      },
+      {
+        "id": "7150047821906",
+        "title": "11:11",
+        "handle": "1111-shadow-palette",
+        "url": "https://colourpop.com/products/1111-shadow-palette",
+        "price": 9,
+        "compareAtPrice": 18,
+        "currency": "USD",
+        "available": true,
+        "vendor": "ColourPop",
+        "productType": "Shadow Palette",
+        "variantCount": 1,
+        "publishedAt": "2023-09-21T10:00:00-07:00",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/1338/0845/files/11-11-Palette-Into-Stylized.jpg?v=1695152799"
+      },
+      {
+        "id": "7494887800914",
+        "title": "2 Die 4",
+        "handle": "2-die-4-ultra-glossy-lip",
+        "url": "https://colourpop.com/products/2-die-4-ultra-glossy-lip",
+        "price": 4.5,
+        "compareAtPrice": 9,
+        "currency": "USD",
+        "available": true,
+        "vendor": "ColourPop",
+        "productType": "Ultra Glossy Lip",
+        "variantCount": 1,
+        "publishedAt": "2026-01-15T09:59:45-08:00",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/1338/0845/files/HeartToGet_UGL_2Die4_ProductStylized.jpg?v=1768422988"
+      },
+      {
+        "id": "7125160722514",
+        "title": "20 Carats",
+        "handle": "20-carats-ultra-glossy-lip",
+        "url": "https://colourpop.com/products/20-carats-ultra-glossy-lip",
+        "price": 4.5,
+        "compareAtPrice": 9,
+        "currency": "USD",
+        "available": true,
+        "vendor": "ColourPop",
+        "productType": "Ultra Glossy Lip",
+        "variantCount": 1,
+        "publishedAt": "2023-06-15T10:00:00-07:00",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/1338/0845/files/20-Carats-Ultra-Glossy-Lip-With-Cap.jpg?v=1686767762"
+      },
+      {
+        "id": "6966113009746",
+        "title": "25/8",
+        "handle": "258-blush-stix",
+        "url": "https://colourpop.com/products/258-blush-stix",
+        "price": 10,
+        "compareAtPrice": null,
+        "currency": "USD",
+        "available": true,
+        "vendor": "ColourPop",
+        "productType": "Blush Stix",
+        "variantCount": 1,
+        "publishedAt": "2026-03-19T09:59:03-07:00",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/1338/0845/files/BlushStix_25-8_ECOM_50bc3c7c-a070-4638-b403-6825672eb38a.jpg?v=1786235137"
+      },
+      {
+        "id": "7449950453842",
+        "title": "90s Babe",
+        "handle": "90s-babe-lip-stain",
+        "url": "https://colourpop.com/products/90s-babe-lip-stain",
+        "price": 9,
+        "compareAtPrice": null,
+        "currency": "USD",
+        "available": true,
+        "vendor": "ColourPop",
+        "productType": "Lip Stain",
+        "variantCount": 1,
+        "publishedAt": "2025-06-12T09:55:06-07:00",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/1338/0845/files/LipStain_90sBabe-PDP-With-Cap-and-swatch.jpg?v=1749301682"
+      },
+      {
+        "id": "7587818569810",
+        "title": "A Girl Like Me",
+        "handle": "a-girl-like-me-miley-collection",
+        "url": "https://colourpop.com/products/a-girl-like-me-miley-collection",
+        "price": 26,
+        "compareAtPrice": null,
+        "currency": "USD",
+        "available": true,
+        "vendor": "ColourPop",
+        "productType": "Gloss Keychain + Lip Kit",
+        "variantCount": 1,
+        "publishedAt": "2026-06-25T09:58:40-07:00",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/1338/0845/files/HannahMontanaxColourpop_Bundle_AGirlLikeMe_ProductStylized_7db492d3-6740-4b61-97e3-a76b79e0bfa0.jpg?v=1782407868"
+      },
+      {
+        "id": "7449950224466",
+        "title": "A Little Dramatic",
+        "handle": "a-little-dramatic-lip-stain",
+        "url": "https://colourpop.com/products/a-little-dramatic-lip-stain",
+        "price": 9,
+        "compareAtPrice": null,
+        "currency": "USD",
+        "available": true,
+        "vendor": "ColourPop",
+        "productType": "Lip Stain",
+        "variantCount": 1,
+        "publishedAt": "2025-06-12T09:55:08-07:00",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/1338/0845/files/LipStain_ALittleDramatic-PDP-With-Capand-swatch.jpg?v=1749301655"
+      },
+      {
+        "id": "133824249881",
+        "title": "A Little Quarky",
+        "handle": "a-little-quarky-eyeshadow",
+        "url": "https://colourpop.com/products/a-little-quarky-eyeshadow",
+        "price": 3.5,
+        "compareAtPrice": 7,
+        "currency": "USD",
+        "available": true,
+        "vendor": "ColourPop",
+        "productType": "Super Shock Shadow",
+        "variantCount": 1,
+        "publishedAt": "2022-01-06T09:59:36-08:00",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/1338/0845/files/A-Little-Quarky-Sparkle.jpg?v=1715357615"
+      }
+    ],
+    "sampleProducts": [
+      {
+        "id": "7675147583570",
+        "title": "Rose Latte",
+        "handle": "rose-latte",
+        "url": "https://colourpop.com/products/rose-latte",
+        "price": 35,
+        "compareAtPrice": null,
+        "currency": "USD",
+        "available": true,
+        "vendor": "ColourPop",
+        "productType": "Shadow Palette",
+        "variantCount": 1,
+        "publishedAt": "2026-12-26T10:06:00-08:00",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/1338/0845/files/01RoseLatte-Main-Stylized.jpg?v=1796940499"
+      },
+      {
+        "id": "7707480752210",
+        "title": "New Years 2027 Mystery Box",
+        "handle": "new-years-2027-mystery-box",
+        "url": "https://colourpop.com/products/new-years-2027-mystery-box",
+        "price": 49,
+        "compareAtPrice": null,
+        "currency": "USD",
+        "available": true,
+        "vendor": "ColourPop",
+        "productType": "Mystery Box",
+        "variantCount": 1,
+        "publishedAt": "2026-12-14T16:40:42-08:00",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/1338/0845/files/NY-Mystery-Box_PDP.png?v=1796338335"
+      },
+      {
+        "id": "7716253761618",
+        "title": "Cry Baby",
+        "handle": "cry-baby-liner-copy",
+        "url": "https://colourpop.com/products/cry-baby-liner-copy",
+        "price": 8,
+        "compareAtPrice": null,
+        "currency": "USD",
+        "available": true,
+        "vendor": "ColourPop",
+        "productType": "Crème Gel Liner",
+        "variantCount": 1,
+        "publishedAt": "2026-12-08T14:57:26-08:00",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/1338/0845/files/CremeGelLiner_Crybaby_MacroTip.jpg?v=1796770428"
+      },
+      {
+        "id": "7709006299218",
+        "title": "Metal to the Max",
+        "handle": "metal-to-the-max-1",
+        "url": "https://colourpop.com/products/metal-to-the-max-1",
+        "price": 74,
+        "compareAtPrice": null,
+        "currency": "USD",
+        "available": false,
+        "vendor": "ColourPop",
+        "productType": null,
+        "variantCount": 1,
+        "publishedAt": "2026-12-02T16:31:27-08:00",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/1338/0845/files/Bundle-PreciousMetalsBrushRoll_3a378cf8-3ec7-4378-842b-3d85a2e7a2f8.jpg?v=1796257849"
+      },
+      {
+        "id": "7505764581458",
+        "title": "Shine Like a Princess",
+        "handle": "shine-like-a-princess-ultra-glossy-lip-liquid-hi-lite-set",
+        "url": "https://colourpop.com/products/shine-like-a-princess-ultra-glossy-lip-liquid-hi-lite-set",
+        "price": 21,
+        "compareAtPrice": null,
+        "currency": "USD",
+        "available": true,
+        "vendor": "ColourPop",
+        "productType": "Rapunzel HiLite & UGL",
+        "variantCount": 1,
+        "publishedAt": "2026-11-29T22:06:12-08:00",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/1338/0845/files/DisneyPrincessUltraGlossyLip_ShineLikeaPrincessBundle_Product.jpg?v=1764803017"
+      }
+    ],
+    "emails": [
+      "colourpop@colourpop.com"
+    ],
+    "phones": [],
+    "socialLinks": {
+      "instagram": "https://instagram.com/colourpopcosmetics",
+      "tiktok": "https://www.tiktok.com/@colourpopco",
+      "facebook": null,
+      "twitter": "https://x.com/colourpopco",
+      "youtube": "https://www.youtube.com/colourpopcosmetics",
+      "pinterest": null,
+      "linkedin": null
+    },
+    "estimatedStoreTier": "Mid-Market",
+    "adReadinessScore": 50,
+    "opportunityFlags": [
+      "No Subscription app detected",
+      "No Loyalty/Referral program detected",
+      "No Meta or TikTok paid social pixel detected"
+    ],
+    "error": null,
+    "scrapedAt": "2026-12-27T02:03:44.013Z"
+  },
+  {
+    "inputUrl": "https://www.brooklinen.com",
+    "domain": "brooklinen.com",
+    "finalUrl": "https://www.brooklinen.com/",
+    "httpStatus": 200,
+    "isShopify": true,
+    "shopifyPlus": false,
+    "myshopifyDomain": "brooklinen2.myshopify.com",
+    "themeName": "Site Ops Release: End of Season Sale",
+    "themeId": "192084344922",
+    "currency": "USD",
+    "country": "US",
+    "language": "en",
+    "isHeadless": false,
+    "headlessFramework": null,
+    "storeName": "Brooklinen",
+    "description": "Discover Brooklinen’s premium bedding collection. Shop soft sheets, cozy comforters, and soft & firm supportive pillows designed for the best night’s sleep.",
+    "appsDetected": [
+      "Attentive",
+      "Yotpo Reviews",
+      "Gladly",
+      "Elevar",
+      "OneTrust"
+    ],
+    "appCount": 5,
+    "appsByCategory": {
+      "emailSms": [
+        "Attentive"
+      ],
+      "reviews": [
+        "Yotpo Reviews"
+      ],
+      "subscriptions": [],
+      "helpdesk": [
+        "Gladly"
+      ],
+      "analytics": [
+        "Elevar"
+      ],
+      "paymentsBnpl": [],
+      "loyaltyReferral": [],
+      "upsellConversion": [],
+      "shippingReturns": [],
+      "pageBuilder": [],
+      "searchMerchandising": [],
+      "other": [
+        "OneTrust"
+      ]
+    },
+    "pixels": {
+      "metaPixel": false,
+      "metaPixelIds": [],
+      "tiktokPixel": false,
+      "tiktokPixelIds": [],
+      "googleTagManager": false,
+      "gtmIds": [],
+      "googleAnalytics4": true,
+      "ga4Ids": [
+        "G-DIFCDL14",
+        "G-80JGCF4NMJ"
+      ],
+      "googleAds": true,
+      "pinterestTag": false,
+      "snapchatPixel": false,
+      "bingUet": false,
+      "linkedinInsight": false,
+      "redditPixel": false,
+      "xPixel": false,
+      "activePixelCount": 2
+    },
+    "productCountSampled": 250,
+    "estimatedTotalProducts": 250,
+    "catalogSource": "products_json",
+    "collectionCount": 250,
+    "priceStats": {
+      "currency": "USD",
+      "minPrice": 11.6,
+      "maxPrice": 738,
+      "avgPrice": 146.75,
+      "medianPrice": 101.4,
+      "onSaleCount": 65,
+      "onSalePercent": 26,
+      "inStockCount": 246,
+      "inStockPercent": 98.4
+    },
+    "topVendors": [
+      "Brooklinen"
+    ],
+    "topProductTypes": [
+      "Content",
+      "Sheets",
+      "Towels",
+      "Blankets",
+      "Shams"
+    ],
+    "newestProductDate": "2026-12-18T06:05:15-05:00",
+    "bestsellers": [
+      {
+        "id": "7095189799002",
+        "title": "Anniversary Tote",
+        "handle": "free-tote-anniversary",
+        "url": "https://www.brooklinen.com/products/free-tote-anniversary",
+        "price": null,
+        "compareAtPrice": null,
+        "currency": "USD",
+        "available": true,
+        "vendor": "Brooklinen",
+        "productType": "Tote Bags",
+        "variantCount": 1,
+        "publishedAt": "2025-04-14T14:06:57-04:00",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0951/7126/files/BKL_24_04_Accesories_ToteBag_ThankYou-2x_WOgrey_1.jpg?v=1759292493"
+      },
+      {
+        "id": "1481389146202",
+        "title": "Baby Quilted Sham",
+        "handle": "baby-quilted-sham",
+        "url": "https://www.brooklinen.com/products/baby-quilted-sham",
+        "price": 88,
+        "compareAtPrice": null,
+        "currency": "USD",
+        "available": false,
+        "vendor": "Brooklinen",
+        "productType": "Shams",
+        "variantCount": 1,
+        "publishedAt": "2018-10-30T16:17:24-04:00",
+        "imageUrl": null
+      },
+      {
+        "id": "7757635879002",
+        "title": "Beach Towel",
+        "handle": "beach-towel",
+        "url": "https://www.brooklinen.com/products/beach-towel",
+        "price": 69,
+        "compareAtPrice": null,
+        "currency": "USD",
+        "available": true,
+        "vendor": "Brooklinen",
+        "productType": "Towels",
+        "variantCount": 7,
+        "publishedAt": "2026-02-19T15:18:24-05:00",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0951/7126/files/BKL_25-12_Bath_BeachTowels_DriftingBlooms_MelonPop_Flatlay_5_x_PDP_WO.jpg?v=1770400833"
+      },
+      {
+        "id": "7795825868890",
+        "title": "Beach Towel & Tote Bundle Checkout",
+        "handle": "beach-towel-tote-bundle-checkout",
+        "url": "https://www.brooklinen.com/products/beach-towel-tote-bundle-checkout",
+        "price": null,
+        "compareAtPrice": null,
+        "currency": "USD",
+        "available": true,
+        "vendor": "Brooklinen",
+        "productType": "Towels",
+        "variantCount": 1,
+        "publishedAt": "2026-02-25T10:35:51-05:00",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0951/7126/files/BKL_24-04_Bedding_Ecomm_White_HCB_2x_WOgrey_ca59babe-a62b-48dd-a23f-aafc23203e67.jpg?v=1760111953"
+      },
+      {
+        "id": "7721757048922",
+        "title": "Bedding Insert Bundle",
+        "handle": "bedding-insert-bundle",
+        "url": "https://www.brooklinen.com/products/bedding-insert-bundle",
+        "price": 287,
+        "compareAtPrice": null,
+        "currency": "USD",
+        "available": true,
+        "vendor": "Brooklinen",
+        "productType": "Sheets",
+        "variantCount": 2,
+        "publishedAt": "2026-01-07T10:39:52-05:00",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0951/7126/files/BKL_23-06_Bedding_NO-PC_InsertsBundle_1x_PDP_WOgrey_09b169d4-1c31-4201-9586-8729cb480d33.jpg?v=1796335792"
+      },
+      {
+        "id": "7229489381466",
+        "title": "Bedding Insert Bundle Checkout",
+        "handle": "bedding-insert-bundle-checkout",
+        "url": "https://www.brooklinen.com/products/bedding-insert-bundle-checkout",
+        "price": null,
+        "compareAtPrice": null,
+        "currency": "USD",
+        "available": true,
+        "vendor": "Brooklinen",
+        "productType": "Sheets",
+        "variantCount": 1,
+        "publishedAt": "2024-09-10T11:02:46-04:00",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0951/7126/files/BKL_24-04_Bedding_Ecomm_White_HCB_2x_WOgrey_fdf10ee1-86b7-42ba-aac9-146657ad030e.jpg?v=1762285672"
+      },
+      {
+        "id": "15507330728026",
+        "title": "Bigtime Robe - Last Call",
+        "handle": "bigtime-robe-last-call",
+        "url": "https://www.brooklinen.com/products/bigtime-robe-last-call",
+        "price": 89.4,
+        "compareAtPrice": 149,
+        "currency": "USD",
+        "available": true,
+        "vendor": "Brooklinen",
+        "productType": "Robes",
+        "variantCount": 16,
+        "publishedAt": "2026-11-16T06:04:09-05:00",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0951/7126/files/BKL_26-08_Bath_Bigtime_Robe_TandemStripeInAbyss_Flat_1x_PDP_WO.jpg?v=1789509111"
+      },
+      {
+        "id": "7773051486298",
+        "title": "Bigtime Throw Blanket",
+        "handle": "bigtime-throw-blanket",
+        "url": "https://www.brooklinen.com/products/bigtime-throw-blanket",
+        "price": 149,
+        "compareAtPrice": null,
+        "currency": "USD",
+        "available": true,
+        "vendor": "Brooklinen",
+        "productType": "Blankets",
+        "variantCount": 5,
+        "publishedAt": "2026-02-19T16:41:22-05:00",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0951/7126/files/BKL_26-01_Bedding_Throws_Bigtime_DriftingBloomslnVetiver_1_x_PDP_WOgrey.jpg?v=1772211933"
+      },
+      {
+        "id": "8021966848090",
+        "title": "Bigtime Throw Blanket - Last Call",
+        "handle": "bigtime-throw-blanket-last-call",
+        "url": "https://www.brooklinen.com/products/bigtime-throw-blanket-last-call",
+        "price": 89.4,
+        "compareAtPrice": 149,
+        "currency": "USD",
+        "available": true,
+        "vendor": "Brooklinen",
+        "productType": "Blankets",
+        "variantCount": 2,
+        "publishedAt": "2026-07-16T10:16:31-04:00",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0951/7126/files/BKL_26-01_Bedding_Throws_Bigtime_DriftingBloomslnSunflower_1_x_PDP_WOgrey.jpg?v=1772211933"
+      },
+      {
+        "id": "8144100589658",
+        "title": "Breezeweave Crinkle Cotton Bed Blanket - Last Call",
+        "handle": "breezeweave-crinkle-cotton-bed-blanket-last-call",
+        "url": "https://www.brooklinen.com/products/breezeweave-crinkle-cotton-bed-blanket-last-call",
+        "price": 114.5,
+        "compareAtPrice": 259,
+        "currency": "USD",
+        "available": true,
+        "vendor": "Brooklinen",
+        "productType": "Blankets",
+        "variantCount": 8,
+        "publishedAt": "2026-09-14T16:03:12-04:00",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0951/7126/files/BKL_25-03_Bedding_Airweave_Stone_BedBlanket_1x_WOgrey.jpg?v=1762286836"
+      }
+    ],
+    "sampleProducts": [
+      {
+        "id": "15624312291418",
+        "title": "Pride Stripe Beach Towel - Last Call",
+        "handle": "pride-stripe-beach-towel-last-call",
+        "url": "https://www.brooklinen.com/products/pride-stripe-beach-towel-last-call",
+        "price": 41.4,
+        "compareAtPrice": 69,
+        "currency": "USD",
+        "available": true,
+        "vendor": "Brooklinen",
+        "productType": "Towels",
+        "variantCount": 1,
+        "publishedAt": "2026-12-18T06:05:15-05:00",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0951/7126/files/BKL_24-02_Bath_BeachTowels_LE_Pride_Flatlay_1_V2x_WOgrey_bd7a3665-2315-4796-a1af-0f47648645d6.jpg?v=1797372709"
+      },
+      {
+        "id": "15624312258650",
+        "title": "Multi Stripe Knit Throw - Last Call",
+        "handle": "multi-stripe-knit-throw-last-call",
+        "url": "https://www.brooklinen.com/products/multi-stripe-knit-throw-last-call",
+        "price": 113.4,
+        "compareAtPrice": 189,
+        "currency": "USD",
+        "available": true,
+        "vendor": "Brooklinen",
+        "productType": "Blankets",
+        "variantCount": 2,
+        "publishedAt": "2026-12-18T06:05:15-05:00",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0951/7126/files/BKL_26-06_Bedding_Blanket_MultiStripeKnit_CreamStripe_1x_PDP_WOgrey_aa147600-77c5-4c49-b473-ed2c3dee4fa2.jpg?v=1797372711"
+      },
+      {
+        "id": "15624312225882",
+        "title": "Dandelion Lumbar Pillow Cover - Last Call",
+        "handle": "dandelion-lumbar-pillow-cover-last-call",
+        "url": "https://www.brooklinen.com/products/dandelion-lumbar-pillow-cover-last-call",
+        "price": 53.4,
+        "compareAtPrice": 89,
+        "currency": "USD",
+        "available": true,
+        "vendor": "Brooklinen",
+        "productType": "Pillow Covers",
+        "variantCount": 3,
+        "publishedAt": "2026-12-18T06:05:15-05:00",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0951/7126/files/BKL_24-05_Bedding_Dandelion_Cream_Lumbar_1x_PDP_WOgrey_8dd9e8d3-6071-4fb5-87f4-f22df7675b53.jpg?v=1797372713"
+      },
+      {
+        "id": "15603663011930",
+        "title": "Pop Check Sham Set - Last Call",
+        "handle": "pop-check-sham-set-last-call",
+        "url": "https://www.brooklinen.com/products/pop-check-sham-set-last-call",
+        "price": 22.25,
+        "compareAtPrice": 99,
+        "currency": "USD",
+        "available": true,
+        "vendor": "Brooklinen",
+        "productType": "Shams",
+        "variantCount": 4,
+        "publishedAt": "2026-12-18T06:05:15-05:00",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0951/7126/files/BKL_26-07_Bedding_PopCheck_Umber_PC_2x_PDP_WOgrey_e2be35c1-773e-4d4b-997f-4b71acc7e06a.jpg?v=1796842853"
+      },
+      {
+        "id": "15603662979162",
+        "title": "Pop Check Duvet Cover - Last Call",
+        "handle": "pop-check-duvet-cover-last-call",
+        "url": "https://www.brooklinen.com/products/pop-check-duvet-cover-last-call",
+        "price": 149.4,
+        "compareAtPrice": 279,
+        "currency": "USD",
+        "available": true,
+        "vendor": "Brooklinen",
+        "productType": "Bedding",
+        "variantCount": 4,
+        "publishedAt": "2026-12-18T06:05:15-05:00",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0951/7126/files/BKL_26-07_Bedding_PopCheck_Umber_Duv_1x_PDP_WOgrey_bfbd5175-3254-43aa-8f02-aaa74581120e.jpg?v=1796842854"
+      }
+    ],
+    "emails": [
+      "hello@brooklinen.com"
+    ],
+    "phones": [],
+    "socialLinks": {
+      "instagram": "https://www.instagram.com/brooklinen",
+      "tiktok": null,
+      "facebook": "https://www.facebook.com/Brooklinen",
+      "twitter": "https://x.com/brooklinen",
+      "youtube": null,
+      "pinterest": "https://www.pinterest.com/brooklinen",
+      "linkedin": null
+    },
+    "estimatedStoreTier": "Growth",
+    "adReadinessScore": 50,
+    "opportunityFlags": [
+      "No Subscription app detected",
+      "No Loyalty/Referral program detected",
+      "Large catalog (100+ SKUs) without dedicated Search/Merchandising app",
+      "No Meta or TikTok paid social pixel detected"
+    ],
+    "error": null,
+    "scrapedAt": "2026-12-27T02:03:43.996Z"
+  },
+  {
+    "inputUrl": "https://www.chubbiesshorts.com",
+    "domain": "chubbiesshorts.com",
+    "finalUrl": "https://www.chubbiesshorts.com/",
+    "httpStatus": 200,
+    "isShopify": true,
+    "shopifyPlus": true,
+    "myshopifyDomain": "chubbies.myshopify.com",
+    "themeName": null,
+    "themeId": null,
+    "currency": null,
+    "country": null,
+    "language": "en",
+    "isHeadless": false,
+    "headlessFramework": null,
+    "storeName": "Chubbies Shorts",
+    "description": "The weekend has arrived. Get the good times fired up. Shop our raddest weekend-built gear, and get free shipping & free returns.",
+    "appsDetected": [
+      "Judge.me",
+      "Rivo",
+      "Global-e"
+    ],
+    "appCount": 3,
+    "appsByCategory": {
+      "emailSms": [],
+      "reviews": [
+        "Judge.me"
+      ],
+      "subscriptions": [],
+      "helpdesk": [],
+      "analytics": [],
+      "paymentsBnpl": [],
+      "loyaltyReferral": [
+        "Rivo"
+      ],
+      "upsellConversion": [],
+      "shippingReturns": [],
+      "pageBuilder": [],
+      "searchMerchandising": [],
+      "other": [
+        "Global-e"
+      ]
+    },
+    "pixels": {
+      "metaPixel": false,
+      "metaPixelIds": [],
+      "tiktokPixel": false,
+      "tiktokPixelIds": [],
+      "googleTagManager": true,
+      "gtmIds": [
+        "GTM-WTGZ5XZ"
+      ],
+      "googleAnalytics4": false,
+      "ga4Ids": [],
+      "googleAds": false,
+      "pinterestTag": false,
+      "snapchatPixel": false,
+      "bingUet": false,
+      "linkedinInsight": false,
+      "redditPixel": false,
+      "xPixel": false,
+      "activePixelCount": 1
+    },
+    "productCountSampled": 10,
+    "estimatedTotalProducts": 1592,
+    "catalogSource": "sitemap_xml",
+    "collectionCount": null,
+    "priceStats": null,
+    "topVendors": [],
+    "topProductTypes": [],
+    "newestProductDate": null,
+    "bestsellers": [],
+    "sampleProducts": [
+      {
+        "id": null,
+        "title": "Gift Card",
+        "handle": "gift-card",
+        "url": "https://www.chubbiesshorts.com/products/gift-card",
+        "price": null,
+        "compareAtPrice": null,
+        "currency": null,
+        "available": null,
+        "vendor": null,
+        "productType": null,
+        "variantCount": null,
+        "publishedAt": null,
+        "imageUrl": null
+      },
+      {
+        "id": null,
+        "title": "Mens Santa Claus Shorts Ol St Nicks",
+        "handle": "mens-santa-claus-shorts-ol-st-nicks",
+        "url": "https://www.chubbiesshorts.com/products/mens-santa-claus-shorts-ol-st-nicks",
+        "price": null,
+        "compareAtPrice": null,
+        "currency": null,
+        "available": null,
+        "vendor": null,
+        "productType": null,
+        "variantCount": null,
+        "publishedAt": null,
+        "imageUrl": null
+      },
+      {
+        "id": null,
+        "title": "The Ol St Nicks 7 Inseam",
+        "handle": "the-ol-st-nicks-7-inseam",
+        "url": "https://www.chubbiesshorts.com/products/the-ol-st-nicks-7-inseam",
+        "price": null,
+        "compareAtPrice": null,
+        "currency": null,
+        "available": null,
+        "vendor": null,
+        "productType": null,
+        "variantCount": null,
+        "publishedAt": null,
+        "imageUrl": null
+      },
+      {
+        "id": null,
+        "title": "The Khakinators Classic",
+        "handle": "the-khakinators-classic",
+        "url": "https://www.chubbiesshorts.com/products/the-khakinators-classic",
+        "price": null,
+        "compareAtPrice": null,
+        "currency": null,
+        "available": null,
+        "vendor": null,
+        "productType": null,
+        "variantCount": null,
+        "publishedAt": null,
+        "imageUrl": null
+      },
+      {
+        "id": null,
+        "title": "The Khakinators 7 Classic",
+        "handle": "the-khakinators-7-classic",
+        "url": "https://www.chubbiesshorts.com/products/the-khakinators-7-classic",
+        "price": null,
+        "compareAtPrice": null,
+        "currency": null,
+        "available": null,
+        "vendor": null,
+        "productType": null,
+        "variantCount": null,
+        "publishedAt": null,
+        "imageUrl": null
+      }
+    ],
+    "emails": [],
+    "phones": [
+      "(512) 357-7845"
+    ],
+    "socialLinks": {
+      "instagram": "https://www.instagram.com/chubbies",
+      "tiktok": "https://www.tiktok.com/@chubbiesshorts",
+      "facebook": "https://www.facebook.com/chubbies",
+      "twitter": "https://twitter.com/chubbiesshorts",
+      "youtube": "https://www.youtube.com/chubbies",
+      "pinterest": null,
+      "linkedin": null
+    },
+    "estimatedStoreTier": "Mid-Market",
+    "adReadinessScore": 20,
+    "opportunityFlags": [
+      "No Helpdesk or Live Chat app detected",
+      "No Subscription app detected",
+      "Large catalog (100+ SKUs) without dedicated Search/Merchandising app",
+      "No Meta or TikTok paid social pixel detected"
+    ],
+    "error": null,
+    "scrapedAt": "2026-12-27T02:03:44.021Z"
+  }
+]

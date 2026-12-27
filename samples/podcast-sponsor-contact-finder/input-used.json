@@ -1,0 +1,14 @@
+{
+  "searchQueries": [
+    "ecommerce marketing"
+  ],
+  "country": "US",
+  "maxPodcastsPerQuery": 5,
+  "onlyWithEmail": false,
+  "onlyActiveShows": false,
+  "maxConcurrency": 5,
+  "requestTimeoutSecs": 20,
+  "proxyConfiguration": {
+    "useApifyProxy": false
+  }
+}

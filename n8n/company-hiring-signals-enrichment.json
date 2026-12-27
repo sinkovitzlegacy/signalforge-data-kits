@@ -1,0 +1,171 @@
+{
+  "name": "SignalForge Data - Company Hiring Signals Detector: ATS Jobs & Sales Triggers",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "0c71c3b1-ba32-5d83-a5db-ff01fa06db84",
+      "name": "Run manually",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "signalforge-company-hiring-signals",
+        "responseMode": "lastNode",
+        "options": {}
+      },
+      "id": "70f74de8-95d1-5404-b28c-eae61aa3cd56",
+      "name": "Webhook (optional)",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        220
+      ],
+      "webhookId": "3642e49d-0b38-5b4e-89ab-f9fdeceee0ff"
+    },
+    {
+      "parameters": {
+        "mode": "raw",
+        "jsonOutput": "{\n  \"companyUrls\": [\n    \"https://www.klaviyo.com\",\n    \"https://www.gorgias.com\",\n    \"https://linear.app\",\n    \"https://jobs.lever.co/palantir\"\n  ],\n  \"includeJobs\": true,\n  \"maxJobsPerCompany\": 25,\n  \"includeCompaniesWithoutAts\": false,\n  \"includeFailedUrls\": false,\n  \"maxConcurrency\": 5,\n  \"requestTimeoutSecs\": 20,\n  \"proxyConfiguration\": {\n    \"useApifyProxy\": false\n  }\n}",
+        "options": {}
+      },
+      "id": "40425cec-2e10-571f-b616-2af804220319",
+      "name": "Actor input (edit me)",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        260,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/laden_sarinda~company-hiring-signals/run-sync-get-dataset-items",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "timeout",
+              "value": "300"
+            },
+            {
+              "name": "format",
+              "value": "json"
+            }
+          ]
+        },
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "Bearer YOUR_APIFY_TOKEN"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json) }}",
+        "options": {
+          "timeout": 320000
+        }
+      },
+      "id": "dbdee0b9-2a81-5438-b216-71aa95209fe9",
+      "name": "Run SignalForge Actor",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        520,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Turns the Actor's dataset rows into flat, spreadsheet-friendly items.\n// Edit the mapping below to keep only the columns you need.\nconst rows = $input.all().flatMap((item) => (Array.isArray(item.json) ? item.json : [item.json]));\nconst pick = (obj, path) => path.split('.').reduce((o, k) => (o && typeof o === 'object' ? o[k] : undefined), obj);\nconst show = (v) => {\n  if (v === undefined || v === null) return '';\n  if (Array.isArray(v)) return v.every((x) => x === null || typeof x !== 'object') ? v.join(', ') : JSON.stringify(v);\n  if (typeof v === 'object') return JSON.stringify(v);\n  return v;\n};\nconst mapping = {\n  domain: 'domain',\n  company_name: 'companyName',\n  ats_provider: 'atsProvider',\n  ats_board_url: 'atsBoardUrl',\n  has_open_roles: 'hasOpenRoles',\n  open_roles: 'openRoles',\n  department_count: 'departmentCount',\n  sales_roles: 'salesRoles',\n  marketing_roles: 'marketingRoles',\n  customer_success_support_roles: 'customerSuccessSupportRoles',\n  engineering_roles: 'engineeringRoles',\n  leadership_roles: 'leadershipRoles',\n  remote_percent: 'remotePercent',\n  roles_posted_last_30_days: 'rolesPostedLast30Days',\n  roles_posted_last_90_days: 'rolesPostedLast90Days',\n  hiring_velocity: 'hiringVelocity',\n  sales_triggers: 'salesTriggers',\n};\nreturn rows.map((row) => ({\n  json: Object.fromEntries(Object.entries(mapping).map(([out, src]) => [out, show(pick(row, src))])),\n}));"
+      },
+      "id": "5702045c-e77c-5420-be8e-b1774bd1c7b8",
+      "name": "Map clean output columns",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        780,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Company Hiring Signals Detector: ATS Jobs & Sales Triggers\n\nSignalForge Data on Apify Store:\nhttps://apify.com/laden_sarinda/company-hiring-signals\n\n1. Replace `YOUR_APIFY_TOKEN` in **Run SignalForge Actor** with your Apify API token (or switch that header to an n8n credential).\n2. Edit the JSON in **Actor input (edit me)**. To pull values from a Google Sheets row or a webhook body, use expressions such as `{{ $json.website }}`, or replace this node with your Google Sheets / Webhook data.\n3. Click **Execute workflow**. Results come back as one flat item per row, ready for Google Sheets, a CRM, or CSV.\n\nThe **Webhook (optional)** trigger lets another app start the same run. Pay-per-result pricing is on the Store page.",
+        "height": 440,
+        "width": 440
+      },
+      "id": "25ac982c-d413-5c4b-9bdd-c17c609ce06e",
+      "name": "Setup notes",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -40,
+        -500
+      ]
+    }
+  ],
+  "connections": {
+    "Run manually": {
+      "main": [
+        [
+          {
+            "node": "Actor input (edit me)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Webhook (optional)": {
+      "main": [
+        [
+          {
+            "node": "Actor input (edit me)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Actor input (edit me)": {
+      "main": [
+        [
+          {
+            "node": "Run SignalForge Actor",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run SignalForge Actor": {
+      "main": [
+        [
+          {
+            "node": "Map clean output columns",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "meta": {
+    "templateCredsSetupCompleted": false
+  }
+}

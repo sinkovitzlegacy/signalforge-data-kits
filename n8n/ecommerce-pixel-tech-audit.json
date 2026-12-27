@@ -1,0 +1,171 @@
+{
+  "name": "SignalForge Data - Ecommerce Tech Stack & Ad Pixel Auditor (Any Platform)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "ab9084d0-654d-5884-9307-e7ff8627c38d",
+      "name": "Run manually",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "signalforge-ecommerce-pixel-tech-auditor",
+        "responseMode": "lastNode",
+        "options": {}
+      },
+      "id": "df54799b-9360-5f96-b26f-047be6b3ca60",
+      "name": "Webhook (optional)",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        220
+      ],
+      "webhookId": "9b9c24ec-3dec-5ca9-bca5-3c41047f3abc"
+    },
+    {
+      "parameters": {
+        "mode": "raw",
+        "jsonOutput": "{\n  \"websiteUrls\": [\n    \"https://www.brooklinen.com\",\n    \"https://www.nutribullet.com\",\n    \"https://www.rockler.com\"\n  ],\n  \"extractCatalog\": true,\n  \"maxProductsPerStore\": 100,\n  \"extractContacts\": true,\n  \"includeNonEcommerce\": false,\n  \"includeFailedUrls\": false,\n  \"maxConcurrency\": 5,\n  \"requestTimeoutSecs\": 20,\n  \"proxyConfiguration\": {\n    \"useApifyProxy\": false\n  }\n}",
+        "options": {}
+      },
+      "id": "97a2cfeb-a460-5a44-b1f6-0e0536deecd9",
+      "name": "Actor input (edit me)",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        260,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/laden_sarinda~ecommerce-pixel-tech-auditor/run-sync-get-dataset-items",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "timeout",
+              "value": "300"
+            },
+            {
+              "name": "format",
+              "value": "json"
+            }
+          ]
+        },
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "Bearer YOUR_APIFY_TOKEN"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json) }}",
+        "options": {
+          "timeout": 320000
+        }
+      },
+      "id": "4c7b4c62-4660-5d7b-8b6d-6add8afdafd8",
+      "name": "Run SignalForge Actor",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        520,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Turns the Actor's dataset rows into flat, spreadsheet-friendly items.\n// Edit the mapping below to keep only the columns you need.\nconst rows = $input.all().flatMap((item) => (Array.isArray(item.json) ? item.json : [item.json]));\nconst pick = (obj, path) => path.split('.').reduce((o, k) => (o && typeof o === 'object' ? o[k] : undefined), obj);\nconst show = (v) => {\n  if (v === undefined || v === null) return '';\n  if (Array.isArray(v)) return v.every((x) => x === null || typeof x !== 'object') ? v.join(', ') : JSON.stringify(v);\n  if (typeof v === 'object') return JSON.stringify(v);\n  return v;\n};\nconst mapping = {\n  domain: 'domain',\n  site_name: 'siteName',\n  is_ecommerce: 'isEcommerce',\n  platform: 'platform',\n  cms: 'cms',\n  app_count: 'appCount',\n  apps_detected: 'appsDetected',\n  wordpress_plugins: 'wordpressPlugins',\n  meta_pixel: 'pixels.metaPixel',\n  meta_pixel_ids: 'pixels.metaPixelIds',\n  tiktok_pixel: 'pixels.tiktokPixel',\n  google_tag_manager: 'pixels.googleTagManager',\n  ga4: 'pixels.googleAnalytics4',\n  google_ads: 'pixels.googleAds',\n  active_pixel_count: 'pixels.activePixelCount',\n  store_tier: 'estimatedStoreTier',\n  ad_readiness_score: 'adReadinessScore',\n  emails: 'emails',\n  phones: 'phones',\n  opportunity_flags: 'opportunityFlags',\n};\nreturn rows.map((row) => ({\n  json: Object.fromEntries(Object.entries(mapping).map(([out, src]) => [out, show(pick(row, src))])),\n}));"
+      },
+      "id": "1048ec3c-ed28-5f41-81d1-181c05931eca",
+      "name": "Map clean output columns",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        780,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Ecommerce Tech Stack & Ad Pixel Auditor (Any Platform)\n\nSignalForge Data on Apify Store:\nhttps://apify.com/laden_sarinda/ecommerce-pixel-tech-auditor\n\n1. Replace `YOUR_APIFY_TOKEN` in **Run SignalForge Actor** with your Apify API token (or switch that header to an n8n credential).\n2. Edit the JSON in **Actor input (edit me)**. To pull values from a Google Sheets row or a webhook body, use expressions such as `{{ $json.website }}`, or replace this node with your Google Sheets / Webhook data.\n3. Click **Execute workflow**. Results come back as one flat item per row, ready for Google Sheets, a CRM, or CSV.\n\nThe **Webhook (optional)** trigger lets another app start the same run. Pay-per-result pricing is on the Store page.",
+        "height": 440,
+        "width": 440
+      },
+      "id": "710fc200-b87e-547d-a3e0-2e0db1557aa9",
+      "name": "Setup notes",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -40,
+        -500
+      ]
+    }
+  ],
+  "connections": {
+    "Run manually": {
+      "main": [
+        [
+          {
+            "node": "Actor input (edit me)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Webhook (optional)": {
+      "main": [
+        [
+          {
+            "node": "Actor input (edit me)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Actor input (edit me)": {
+      "main": [
+        [
+          {
+            "node": "Run SignalForge Actor",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run SignalForge Actor": {
+      "main": [
+        [
+          {
+            "node": "Map clean output columns",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "meta": {
+    "templateCredsSetupCompleted": false
+  }
+}

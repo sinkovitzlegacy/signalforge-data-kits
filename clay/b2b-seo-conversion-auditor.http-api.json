@@ -1,0 +1,47 @@
+{
+  "name": "SignalForge Data - Website SEO, Schema, AI-Readiness (GEO) & Conversion Auditor",
+  "method": "POST",
+  "endpoint": "https://api.apify.com/v2/acts/laden_sarinda~b2b-seo-conversion-auditor/run-sync-get-dataset-items?timeout=300",
+  "headers": {
+    "Authorization": "Bearer YOUR_APIFY_TOKEN",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "websiteUrls": [
+      "https://stripe.com",
+      "https://linear.app",
+      "https://www.klaviyo.com",
+      "https://www.brooklinen.com"
+    ],
+    "checkRobotsAndSitemap": true,
+    "checkLlmsTxt": true,
+    "includeFailedUrls": false,
+    "maxConcurrency": 5,
+    "requestTimeoutSecs": 20,
+    "proxyConfiguration": {
+      "useApifyProxy": false
+    }
+  },
+  "responseIsArray": true,
+  "suggestedColumnsToExtract": [
+    "domain",
+    "title",
+    "overallScore",
+    "grade",
+    "seoScore",
+    "geoAiScore",
+    "conversionScore",
+    "hasSchemaMarkup",
+    "schemaTypes",
+    "hasLlmsTxt",
+    "aiCrawlersBlocked",
+    "hasLeadForm",
+    "hasBookingWidget",
+    "hasLiveChat",
+    "responseTimeMs",
+    "issues",
+    "pitchHooks",
+    "emails",
+    "phones"
+  ]
+}
