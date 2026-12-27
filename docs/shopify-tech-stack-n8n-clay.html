@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Audit Shopify Store Tech Stacks, Apps & Ad Pixels in n8n or Clay</title>
+  <meta name="description" content="Use the SignalForge Data Shopify Store Intelligence Actor from n8n or Clay. Walkthrough uses real ColourPop sample output: 11 apps, 3 pixels, and catalog pricing.">
+  <link rel="canonical" href="https://sinkovitzlegacy.github.io/signalforge-data-kits/shopify-tech-stack-n8n-clay.html">
+  <meta property="og:title" content="How to Audit Shopify Store Tech Stacks, Apps & Ad Pixels in n8n or Clay">
+  <meta property="og:description" content="Use the SignalForge Data Shopify Store Intelligence Actor from n8n or Clay. Walkthrough uses real ColourPop sample output: 11 apps, 3 pixels, and catalog pricing.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sinkovitzlegacy.github.io/signalforge-data-kits/shopify-tech-stack-n8n-clay.html">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site">
+    <div class="wrap">
+      <div class="nav">
+        <a class="brand" href="index.html">SignalForge Data <span>starter kits</span></a>
+        <nav class="links" aria-label="Primary">
+        <a href="index.html">Tools</a>
+        <a href="shopify-tech-stack-n8n-clay.html" aria-current="page">Shopify guide</a>
+        <a href="podcast-sponsor-host-finder.html">Podcast guide</a>
+        <a href="b2b-enrichment-mcp-claude-cursor.html">MCP guide</a>
+        </nav>
+      </div>
+      <section class="hero">
+        <p class="kicker">Shopify guide</p>
+        <h1>How to audit Shopify store tech stacks, apps, and ad pixels in n8n or Clay</h1>
+        <p class="lede">Give the tool a list of store URLs and get apps, pixels, theme, catalog pricing, and gap flags back as spreadsheet columns. The numbers below are from the real ColourPop sample in the starter kit.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://apify.com/laden_sarinda/shopify-store-intelligence">Open the Shopify Actor</a>
+          <a class="btn ghost" href="https://github.com/sinkovitzlegacy/signalforge-data-kits/blob/main/n8n/shopify-store-intelligence-enrichment.json">Download the n8n workflow</a>
+        </div>
+      </section>
+    </div>
+  </header>
+  <main id="content">
+    <div class="wrap">
+      <section class="section">
+        <h2>What the ColourPop run returned</h2>
+        <p>The sample input was <code>brooklinen.com</code>, <code>colourpop.com</code>, and <code>chubbiesshorts.com</code>, with product extraction capped at 250 products per store. ColourPop was confirmed as Shopify, on theme <code>Colourpop/Main</code>, and not Shopify Plus. Estimated tier: Mid-Market. Ad-readiness score: 50.</p>
+        <div class="stats">
+          <div class="stat"><b>11</b><span>apps detected</span></div>
+          <div class="stat"><b>3</b><span>active pixels</span></div>
+          <div class="stat"><b>250</b><span>products sampled</span></div>
+          <div class="stat"><b>$22.56</b><span>average price</span></div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Field</th><th>ColourPop result</th></tr></thead>
+            <tbody>
+              <tr><td>Apps</td><td>Klaviyo, Attentive, Yotpo Reviews, Okendo, Gorgias, Triple Whale, Microsoft Clarity, Shop Pay, Nosto, Klevu, OneTrust</td></tr>
+              <tr><td>By category</td><td>Email/SMS: Klaviyo, Attentive. Reviews: Yotpo Reviews, Okendo. Helpdesk: Gorgias. Analytics: Triple Whale, Microsoft Clarity. Upsell: Nosto. Search: Klevu. Subscriptions and loyalty: none detected.</td></tr>
+              <tr><td>Pixels</td><td>Google Tag Manager (<code>GTM-WQKQL2VQ</code>), GA4 (<code>G-WSYJCRME4P</code>), and Google Ads. Meta pixel and TikTok pixel were not detected. Active pixel count: 3.</td></tr>
+              <tr><td>Catalog</td><td>209 collections. Price range $1 to $159. Median price $14. 2 of 250 sampled products on sale (0.8%). 217 in stock (86.8%).</td></tr>
+              <tr><td>Contact</td><td>colourpop@colourpop.com</td></tr>
+              <tr><td>Opportunity flags</td><td>No subscription app detected. No loyalty/referral program detected. No Meta or TikTok paid social pixel detected.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="muted">Full records: <a href="https://github.com/sinkovitzlegacy/signalforge-data-kits/blob/main/samples/shopify-store-intelligence/sample-output.json">sample-output.json</a> and <a href="https://github.com/sinkovitzlegacy/signalforge-data-kits/blob/main/samples/shopify-store-intelligence/sample-output.csv">sample-output.csv</a>.</p>
+      </section>
+
+      <section class="section">
+        <h2>The other two stores in the same run</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Store</th><th>Apps</th><th>Notes from the sample</th></tr></thead>
+            <tbody>
+              <tr><td>Brooklinen</td><td>5: Attentive, Yotpo Reviews, Gladly, Elevar, OneTrust</td><td>Growth tier. Average price $146.75. Flags included no subscription app, no loyalty program, a large catalog without a search app, and no Meta or TikTok pixel.</td></tr>
+              <tr><td>Chubbies Shorts</td><td>3: Judge.me, Rivo, Global-e</td><td>Shopify Plus. Estimated 1,592 products, 10 sampled. Ad-readiness score 20. Flags included no helpdesk app and no subscription app.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Run it in n8n</h2>
+        <ol class="steps">
+          <li>Download <a href="https://github.com/sinkovitzlegacy/signalforge-data-kits/blob/main/n8n/shopify-store-intelligence-enrichment.json">shopify-store-intelligence-enrichment.json</a>.</li>
+          <li>In n8n, open <strong>Workflows → Import from File</strong> and choose that file.</li>
+          <li>In <strong>Run SignalForge Actor</strong>, replace <code>YOUR_APIFY_TOKEN</code> in the Authorization header with your Apify API token, or switch the header to an n8n credential.</li>
+          <li>Edit the store list in <strong>Actor input (edit me)</strong>. The shipped input is the same list that produced the sample.</li>
+          <li>Run the workflow. <strong>Map clean output columns</strong> returns one flat row per store, with columns such as <code>apps_detected</code>, <code>meta_pixel</code>, <code>avg_price</code>, and <code>opportunity_flags</code>.</li>
+        </ol>
+        <p>The HTTP Request node calls:</p>
+        <pre><code>POST https://api.apify.com/v2/acts/laden_sarinda~shopify-store-intelligence/run-sync-get-dataset-items?timeout=300&amp;format=json</code></pre>
+        <p>That endpoint waits for the run and returns the dataset items in the same response, so the workflow does not poll.</p>
+      </section>
+
+      <section class="section">
+        <h2>Run it in Clay</h2>
+        <p>Clay can use its native <strong>Run Apify Actor</strong> enrichment, or an HTTP API enrichment. The ready-to-paste config is <a href="https://github.com/sinkovitzlegacy/signalforge-data-kits/blob/main/clay/shopify-store-intelligence.http-api.json">clay/shopify-store-intelligence.http-api.json</a>.</p>
+        <ol class="steps">
+          <li>In a Clay table, add the HTTP API enrichment.</li>
+          <li>Method: POST. Endpoint: <code>https://api.apify.com/v2/acts/laden_sarinda~shopify-store-intelligence/run-sync-get-dataset-items?timeout=300</code>.</li>
+          <li>Headers: <code>Authorization: Bearer YOUR_APIFY_TOKEN</code> and <code>Content-Type: application/json</code>.</li>
+          <li>Body: use <code>storeUrls</code>. For one store per row, pass the website column, for example <code>{"storeUrls": ["{{Website}}"]}</code>.</li>
+          <li>Map columns such as <code>appsDetected</code>, <code>pixels.metaPixel</code>, <code>priceStats.avgPrice</code>, and <code>opportunityFlags</code>.</li>
+        </ol>
+        <div class="note">Price on the Free plan is $4.50 per 1,000 successfully analyzed stores. The run is billed to the Apify account that owns the token. Failed or skipped URLs are not charged where the Store page says so.</div>
+      </section>
+
+      <section class="section">
+        <h2>If the stores are not all Shopify</h2>
+        <p>Use the <a href="https://apify.com/laden_sarinda/ecommerce-pixel-tech-auditor">Ecommerce Tech Stack &amp; Ad Pixel Auditor</a> ($4.00 per 1,000 stores). In its sample, rockler.com was Magento, brooklinen.com was Shopify, and nutribullet.com was WooCommerce.</p>
+        <p><a href="index.html">Back to all five tools</a> · <a href="b2b-enrichment-mcp-claude-cursor.html">Use the same tools from Claude or Cursor</a></p>
+      </section>
+    </div>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <p>SignalForge Data is a studio of Sinkovitz Legacy LLC. Sample files are real output from live Apify runs on December 26, 2026, 9:03 PM ET. The starter kits are MIT licensed.</p>
+      <p><a href="https://github.com/sinkovitzlegacy/signalforge-data-kits">GitHub repository</a> · <a href="https://apify.com/laden_sarinda">Apify Store profile</a></p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sinkovitzlegacy.github.io/signalforge-data-kits/sitemap.xml

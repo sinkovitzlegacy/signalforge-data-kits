@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Connect B2B Data Enrichment Tools to Claude & Cursor via Apify MCP</title>
+  <meta name="description" content="Connect SignalForge Data B2B enrichment Actors to Claude and Cursor through the hosted Apify MCP server, with the exact mcp.apify.com tools URL.">
+  <link rel="canonical" href="https://sinkovitzlegacy.github.io/signalforge-data-kits/b2b-enrichment-mcp-claude-cursor.html">
+  <meta property="og:title" content="How to Connect B2B Data Enrichment Tools to Claude & Cursor via Apify MCP">
+  <meta property="og:description" content="Connect SignalForge Data B2B enrichment Actors to Claude and Cursor through the hosted Apify MCP server, with the exact mcp.apify.com tools URL.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sinkovitzlegacy.github.io/signalforge-data-kits/b2b-enrichment-mcp-claude-cursor.html">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site">
+    <div class="wrap">
+      <div class="nav">
+        <a class="brand" href="index.html">SignalForge Data <span>starter kits</span></a>
+        <nav class="links" aria-label="Primary">
+        <a href="index.html">Tools</a>
+        <a href="shopify-tech-stack-n8n-clay.html">Shopify guide</a>
+        <a href="podcast-sponsor-host-finder.html">Podcast guide</a>
+        <a href="b2b-enrichment-mcp-claude-cursor.html" aria-current="page">MCP guide</a>
+        </nav>
+      </div>
+      <section class="hero">
+        <p class="kicker">MCP guide</p>
+        <h1>How to connect B2B data enrichment tools to Claude and Cursor via Apify MCP</h1>
+        <p class="lede">The five SignalForge Data Actors can be called from an MCP client through Apify’s hosted server. You do not install a separate MCP server. You point the client at mcp.apify.com with the five tools selected.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/sinkovitzlegacy/signalforge-data-kits/tree/main/mcp">Open the MCP configs</a>
+          <a class="btn ghost" href="index.html">See the five tools</a>
+        </div>
+      </section>
+    </div>
+  </header>
+  <main id="content">
+    <div class="wrap">
+      <section class="section">
+        <h2>The server URL</h2>
+        <p>Use this hosted endpoint, which preselects all five tools:</p>
+        <pre><code>https://mcp.apify.com?tools=laden_sarinda/shopify-store-intelligence,laden_sarinda/ecommerce-pixel-tech-auditor,laden_sarinda/company-hiring-signals,laden_sarinda/b2b-seo-conversion-auditor,laden_sarinda/podcast-sponsor-contact-finder</code></pre>
+        <p>After the config is loaded, the assistant gets one tool per Actor:</p>
+        <ul class="clean">
+          <li><code>laden_sarinda--shopify-store-intelligence</code></li>
+          <li><code>laden_sarinda--ecommerce-pixel-tech-auditor</code></li>
+          <li><code>laden_sarinda--company-hiring-signals</code></li>
+          <li><code>laden_sarinda--b2b-seo-conversion-auditor</code></li>
+          <li><code>laden_sarinda--podcast-sponsor-contact-finder</code></li>
+        </ul>
+        <p>Apify also exposes helper tools for reading results, including <code>get-actor-run</code> and <code>get-dataset-items</code>. The starter-kit notes say this tool list was confirmed against the live MCP server on December 27, 2026.</p>
+      </section>
+
+      <section class="section">
+        <h2>Cursor</h2>
+        <p>Merge <a href="https://github.com/sinkovitzlegacy/signalforge-data-kits/blob/main/mcp/cursor.mcp.json">mcp/cursor.mcp.json</a> into <code>~/.cursor/mcp.json</code> or a project <code>.cursor/mcp.json</code>, then reload Cursor. Replace <code>YOUR_APIFY_TOKEN</code> with your Apify API token.</p>
+        <pre><code>{
+  "mcpServers": {
+    "signalforge-data": {
+      "url": "https://mcp.apify.com?tools=laden_sarinda/shopify-store-intelligence,laden_sarinda/ecommerce-pixel-tech-auditor,laden_sarinda/company-hiring-signals,laden_sarinda/b2b-seo-conversion-auditor,laden_sarinda/podcast-sponsor-contact-finder",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}</code></pre>
+      </section>
+
+      <section class="section">
+        <h2>Claude Desktop</h2>
+        <p>Claude Desktop launches local servers, so <a href="https://github.com/sinkovitzlegacy/signalforge-data-kits/blob/main/mcp/claude-desktop.mcp.json">mcp/claude-desktop.mcp.json</a> uses the <code>mcp-remote</code> bridge, which needs Node.js.</p>
+        <pre><code>{
+  "mcpServers": {
+    "signalforge-data": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.apify.com?tools=laden_sarinda/shopify-store-intelligence,laden_sarinda/ecommerce-pixel-tech-auditor,laden_sarinda/company-hiring-signals,laden_sarinda/b2b-seo-conversion-auditor,laden_sarinda/podcast-sponsor-contact-finder",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}</code></pre>
+        <p>Add it to <code>claude_desktop_config.json</code>:</p>
+        <ul class="clean">
+          <li>macOS: <code>~/Library/Application Support/Claude/claude_desktop_config.json</code></li>
+          <li>Windows: <code>%APPDATA%\Claude\claude_desktop_config.json</code></li>
+        </ul>
+        <p>Then restart Claude Desktop. You can also add <code>https://mcp.apify.com</code> as a custom connector in Claude’s settings and sign in with Apify instead of pasting a token. In that case, ask Claude for the SignalForge Data tools by name.</p>
+      </section>
+
+      <section class="section">
+        <h2>Claude Code</h2>
+        <p><a href="https://github.com/sinkovitzlegacy/signalforge-data-kits/blob/main/mcp/claude-code.mcp.json">mcp/claude-code.mcp.json</a> is a project <code>.mcp.json</code> using remote HTTP. Or run:</p>
+        <pre><code>claude mcp add --transport http signalforge-data "https://mcp.apify.com?tools=laden_sarinda/shopify-store-intelligence,laden_sarinda/ecommerce-pixel-tech-auditor,laden_sarinda/company-hiring-signals,laden_sarinda/b2b-seo-conversion-auditor,laden_sarinda/podcast-sponsor-contact-finder" --header "Authorization: Bearer YOUR_APIFY_TOKEN"</code></pre>
+      </section>
+
+      <section class="section">
+        <h2>Example prompts</h2>
+        <ul class="clean">
+          <li>“Analyze these Shopify stores and tell me which ones have no subscription or loyalty app: brooklinen.com, colourpop.com”</li>
+          <li>“Which of these companies are hiring sales roles right now: klaviyo.com, gorgias.com, linear.app?”</li>
+          <li>“Audit stripe.com and linear.app for SEO and AI-search readiness and list pitch hooks.”</li>
+          <li>“Find ecommerce marketing podcasts with a host email and sponsor signals.”</li>
+        </ul>
+        <div class="note">Each run is billed to the Apify account that owns the token, at the Actor’s pay-per-event price. Free-plan prices per 1,000 results: Shopify $4.50, ecommerce pixel audit $4.00, hiring signals $4.50, SEO/GEO audit $4.50, podcast finder $6.00.</div>
+        <p><a href="https://github.com/sinkovitzlegacy/signalforge-data-kits/blob/main/mcp/README.md">MCP README in the starter kit</a> · <a href="shopify-tech-stack-n8n-clay.html">Shopify guide</a> · <a href="podcast-sponsor-host-finder.html">Podcast guide</a></p>
+      </section>
+    </div>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <p>SignalForge Data is a studio of Sinkovitz Legacy LLC. Sample files are real output from live Apify runs on December 26, 2026, 9:03 PM ET. The starter kits are MIT licensed.</p>
+      <p><a href="https://github.com/sinkovitzlegacy/signalforge-data-kits">GitHub repository</a> · <a href="https://apify.com/laden_sarinda">Apify Store profile</a></p>
+    </div>
+  </footer>
+</body>
+</html>

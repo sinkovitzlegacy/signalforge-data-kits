@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Find Podcast Host Emails & Active Sponsors Automatically from RSS Feeds</title>
+  <meta name="description" content="Find podcast host emails and sponsor signals from Apple Podcasts search or RSS feeds. Real sample for ecommerce marketing shows, with outreach scores and activity flags.">
+  <link rel="canonical" href="https://sinkovitzlegacy.github.io/signalforge-data-kits/podcast-sponsor-host-finder.html">
+  <meta property="og:title" content="How to Find Podcast Host Emails & Active Sponsors Automatically from RSS Feeds">
+  <meta property="og:description" content="Find podcast host emails and sponsor signals from Apple Podcasts search or RSS feeds. Real sample for ecommerce marketing shows, with outreach scores and activity flags.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sinkovitzlegacy.github.io/signalforge-data-kits/podcast-sponsor-host-finder.html">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site">
+    <div class="wrap">
+      <div class="nav">
+        <a class="brand" href="index.html">SignalForge Data <span>starter kits</span></a>
+        <nav class="links" aria-label="Primary">
+        <a href="index.html">Tools</a>
+        <a href="shopify-tech-stack-n8n-clay.html">Shopify guide</a>
+        <a href="podcast-sponsor-host-finder.html" aria-current="page">Podcast guide</a>
+        <a href="b2b-enrichment-mcp-claude-cursor.html">MCP guide</a>
+        </nav>
+      </div>
+      <section class="hero">
+        <p class="kicker">Podcast guide</p>
+        <h1>How to find podcast host emails and sponsor signals automatically from RSS feeds</h1>
+        <p class="lede">Search a topic or pass RSS feed URLs, then read host emails, episode cadence, sponsor signals, and an outreach score. This guide uses the real sample for the search “ecommerce marketing”.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://apify.com/laden_sarinda/podcast-sponsor-contact-finder">Open the podcast Actor</a>
+          <a class="btn ghost" href="https://github.com/sinkovitzlegacy/signalforge-data-kits/blob/main/n8n/podcast-host-email-sponsor-finder.json">Download the n8n workflow</a>
+        </div>
+      </section>
+    </div>
+  </header>
+  <main id="content">
+    <div class="wrap">
+      <section class="section">
+        <h2>What the sample run returned</h2>
+        <p>Input: Apple Podcasts search <code>ecommerce marketing</code>, country US, up to 5 shows. <code>onlyWithEmail</code> and <code>onlyActiveShows</code> were both false, so the run kept shows even when an email or recent activity was missing.</p>
+        <div class="note">In this sample, all five shows have <code>isActive: false</code>. Two shows have an owner email, and two have sponsor signals. No promo codes were detected. The activity flag is part of the output, so you can filter inactive shows before outreach. To drop inactive shows at collection time, set <code>onlyActiveShows</code> to true.</div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Show</th><th>Host / owner</th><th>Owner email</th><th>Episodes</th><th>Sponsor signals</th><th>Outreach score</th><th>Days since last episode</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>eCommerce Marketing Podcast</td>
+                <td>Arlen Robinson</td>
+                <td>arobinson@osiaffiliate.com</td>
+                <td>421</td>
+                <td>Sponsor inquiry / advertise CTA</td>
+                <td>75</td>
+                <td>537</td>
+              </tr>
+              <tr>
+                <td>Ecommerce Marketing School</td>
+                <td>Privy</td>
+                <td>None in ownerEmail. Other emails field: selom@madrabbit.com</td>
+                <td>715</td>
+                <td>Affiliate / partner links in show notes</td>
+                <td>65</td>
+                <td>1,132</td>
+              </tr>
+              <tr>
+                <td>Cart Overflow</td>
+                <td>Gen Furukawa</td>
+                <td>gen@prehook.com</td>
+                <td>95</td>
+                <td>None</td>
+                <td>60</td>
+                <td>1,410</td>
+              </tr>
+              <tr>
+                <td>Marketing for eCommerce Mompreneurs</td>
+                <td>Jessica Howard</td>
+                <td>None</td>
+                <td>47</td>
+                <td>None</td>
+                <td>20</td>
+                <td>290</td>
+              </tr>
+              <tr>
+                <td>Ad Spend Secrets</td>
+                <td>Luke Smith</td>
+                <td>None</td>
+                <td>28</td>
+                <td>None</td>
+                <td>20</td>
+                <td>557</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="muted">RSS feeds in the sample include Buzzsprout, Simplecast, Libsyn, and Transistor. Full records: <a href="https://github.com/sinkovitzlegacy/signalforge-data-kits/blob/main/samples/podcast-sponsor-contact-finder/sample-output.json">sample-output.json</a> and <a href="https://github.com/sinkovitzlegacy/signalforge-data-kits/blob/main/samples/podcast-sponsor-contact-finder/sample-output.csv">sample-output.csv</a>.</p>
+      </section>
+
+      <section class="section">
+        <h2>How to read the useful fields</h2>
+        <ul class="clean">
+          <li><code>ownerEmail</code> is the owner contact when the feed publishes one. <code>emails</code> can include other addresses found in the feed, which is why Ecommerce Marketing School has an email in <code>emails</code> but not in <code>ownerEmail</code>.</li>
+          <li><code>hasSponsorsDetected</code> and <code>sponsorSignals</code> describe sponsor or advertising language, not a guarantee that a show is currently selling ads.</li>
+          <li><code>isActive</code>, <code>latestEpisodeDate</code>, and <code>daysSinceLastEpisode</code> tell you whether the show is still publishing.</li>
+          <li><code>outreachScore</code> ranks the row. In this sample it ranged from 20 to 75.</li>
+          <li><code>rssFeedUrl</code> is the feed that was parsed, so you can check the source.</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>Run it in n8n</h2>
+        <ol class="steps">
+          <li>Import <a href="https://github.com/sinkovitzlegacy/signalforge-data-kits/blob/main/n8n/podcast-host-email-sponsor-finder.json">n8n/podcast-host-email-sponsor-finder.json</a>.</li>
+          <li>Replace <code>YOUR_APIFY_TOKEN</code> in the <strong>Run SignalForge Actor</strong> Authorization header.</li>
+          <li>Edit <strong>Actor input (edit me)</strong>. Use <code>searchQueries</code> for a topic search, or <code>rssFeedUrls</code> if you already have feeds.</li>
+          <li>Run it. The Code node flattens each podcast into one spreadsheet row.</li>
+        </ol>
+        <pre><code>POST https://api.apify.com/v2/acts/laden_sarinda~podcast-sponsor-contact-finder/run-sync-get-dataset-items</code></pre>
+      </section>
+
+      <section class="section">
+        <h2>Run it in Clay</h2>
+        <p>Use <a href="https://github.com/sinkovitzlegacy/signalforge-data-kits/blob/main/clay/podcast-sponsor-contact-finder.http-api.json">clay/podcast-sponsor-contact-finder.http-api.json</a>.</p>
+        <ol class="steps">
+          <li>Add an HTTP API enrichment. Method POST.</li>
+          <li>Endpoint: <code>https://api.apify.com/v2/acts/laden_sarinda~podcast-sponsor-contact-finder/run-sync-get-dataset-items?timeout=300</code>.</li>
+          <li>Send the Apify token as a Bearer header.</li>
+          <li>Body can use <code>searchQueries</code> or <code>rssFeedUrls</code>.</li>
+          <li>Suggested columns include <code>ownerEmail</code>, <code>emails</code>, <code>isActive</code>, <code>hasSponsorsDetected</code>, <code>sponsorSignals</code>, and <code>outreachScore</code>.</li>
+        </ol>
+        <div class="note">Free-plan price: $6.00 per 1,000 successfully analyzed podcasts.</div>
+        <p><a href="index.html">Back to all five tools</a> · <a href="shopify-tech-stack-n8n-clay.html">Shopify n8n and Clay guide</a></p>
+      </section>
+    </div>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <p>SignalForge Data is a studio of Sinkovitz Legacy LLC. Sample files are real output from live Apify runs on December 26, 2026, 9:03 PM ET. The starter kits are MIT licensed.</p>
+      <p><a href="https://github.com/sinkovitzlegacy/signalforge-data-kits">GitHub repository</a> · <a href="https://apify.com/laden_sarinda">Apify Store profile</a></p>
+    </div>
+  </footer>
+</body>
+</html>
