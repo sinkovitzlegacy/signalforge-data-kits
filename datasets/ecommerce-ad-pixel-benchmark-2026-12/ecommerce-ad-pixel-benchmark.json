@@ -1,0 +1,3285 @@
+[
+  {
+    "inputUrl": "https://www.gymshark.com",
+    "domain": "gymshark.com",
+    "finalUrl": "https://www.gymshark.com/",
+    "httpStatus": 200,
+    "isEcommerce": true,
+    "platform": "Shopify",
+    "platformSignals": [
+      "Shopify: cdn.shopify.com",
+      "Shopify: myshopify.com"
+    ],
+    "cms": "Shopify",
+    "siteName": "Gymshark",
+    "description": "Unlock your full potential with our game-changing workout clothes. Shop gym clothing for the gym, running & everything in-between. Free delivery on orders over $75.",
+    "currency": null,
+    "language": "en-US",
+    "appsDetected": [
+      "Loop Returns",
+      "OneTrust"
+    ],
+    "appCount": 2,
+    "appsByCategory": {
+      "emailSms": [],
+      "reviews": [],
+      "subscriptions": [],
+      "helpdesk": [],
+      "analytics": [],
+      "paymentsBnpl": [],
+      "loyaltyReferral": [],
+      "upsellConversion": [],
+      "shippingReturns": [
+        "Loop Returns"
+      ],
+      "pageBuilder": [],
+      "searchMerchandising": [],
+      "other": [
+        "OneTrust"
+      ]
+    },
+    "wordpressPlugins": [],
+    "pixels": {
+      "metaPixel": false,
+      "metaPixelIds": [],
+      "tiktokPixel": false,
+      "tiktokPixelIds": [],
+      "googleTagManager": false,
+      "gtmIds": [],
+      "googleAnalytics4": false,
+      "ga4Ids": [],
+      "googleAds": false,
+      "pinterestTag": false,
+      "snapchatPixel": false,
+      "bingUet": false,
+      "linkedinInsight": false,
+      "redditPixel": false,
+      "xPixel": false,
+      "activePixelCount": 0
+    },
+    "catalogSource": "none",
+    "productCountSampled": 0,
+    "priceStats": null,
+    "topCategories": [],
+    "avgProductRating": null,
+    "totalProductReviews": null,
+    "sampleProducts": [],
+    "emails": [],
+    "phones": [],
+    "socialLinks": {
+      "instagram": "https://www.instagram.com/gymshark",
+      "tiktok": "https://www.tiktok.com/@gymshark",
+      "facebook": "https://www.facebook.com/GymShark",
+      "twitter": "https://auth.govx.com/shopify/verify",
+      "youtube": "https://www.youtube.com/user/GymSharkTV",
+      "pinterest": "https://www.pinterest.com/gymshark",
+      "linkedin": "https://uk.linkedin.com/company/gymshark"
+    },
+    "estimatedStoreTier": "Starter",
+    "adReadinessScore": 0,
+    "opportunityFlags": [
+      "No Reviews/UGC app detected",
+      "No Helpdesk or Live Chat app detected",
+      "No Subscription app detected",
+      "No Loyalty/Referral program detected",
+      "No Meta or TikTok paid social pixel detected",
+      "No Google Tag Manager or GA4 detected"
+    ],
+    "error": null,
+    "scrapedAt": "2026-12-30T15:09:51.544Z"
+  },
+  {
+    "inputUrl": "https://www.allbirds.com",
+    "domain": "allbirds.com",
+    "finalUrl": "https://www.allbirds.com/",
+    "httpStatus": 200,
+    "isEcommerce": true,
+    "platform": "Shopify",
+    "platformSignals": [
+      "Shopify: cdn.shopify.com",
+      "Shopify: Shopify.theme",
+      "Shopify: myshopify.com"
+    ],
+    "cms": "Shopify",
+    "siteName": "Allbirds",
+    "description": "Allbirds: The world’s most comfortable shoes, flats, and clothing made with natural materials like merino wool and eucalyptus. FREE shipping & returns.",
+    "currency": "USD",
+    "language": "en-US",
+    "appsDetected": [
+      "Attentive",
+      "Triple Whale"
+    ],
+    "appCount": 2,
+    "appsByCategory": {
+      "emailSms": [
+        "Attentive"
+      ],
+      "reviews": [],
+      "subscriptions": [],
+      "helpdesk": [],
+      "analytics": [
+        "Triple Whale"
+      ],
+      "paymentsBnpl": [],
+      "loyaltyReferral": [],
+      "upsellConversion": [],
+      "shippingReturns": [],
+      "pageBuilder": [],
+      "searchMerchandising": [],
+      "other": []
+    },
+    "wordpressPlugins": [],
+    "pixels": {
+      "metaPixel": false,
+      "metaPixelIds": [],
+      "tiktokPixel": false,
+      "tiktokPixelIds": [],
+      "googleTagManager": true,
+      "gtmIds": [
+        "GTM-TH8KRSBJ",
+        "GTM-TDW39XPS"
+      ],
+      "googleAnalytics4": true,
+      "ga4Ids": [
+        "G-KB1068K0E6",
+        "G-KJL05B1DJZ"
+      ],
+      "googleAds": true,
+      "pinterestTag": false,
+      "snapchatPixel": false,
+      "bingUet": false,
+      "linkedinInsight": false,
+      "redditPixel": false,
+      "xPixel": false,
+      "activePixelCount": 3
+    },
+    "catalogSource": "shopify_products_json",
+    "productCountSampled": 100,
+    "priceStats": {
+      "currency": "USD",
+      "minPrice": 14,
+      "maxPrice": 145,
+      "avgPrice": 74.92,
+      "medianPrice": 84,
+      "onSaleCount": 21,
+      "onSalePercent": 21,
+      "inStockCount": 98,
+      "inStockPercent": 98
+    },
+    "topCategories": [
+      "Shoes",
+      "Apparel",
+      "Socks",
+      "Gift Cards"
+    ],
+    "avgProductRating": null,
+    "totalProductReviews": null,
+    "sampleProducts": [
+      {
+        "id": "7541732573264",
+        "title": "Men's Wool Cruiser - Port (Port Sole)",
+        "url": "https://www.allbirds.com/products/mens-wool-cruiser-port-port-sole",
+        "price": 120,
+        "regularPrice": 120,
+        "onSale": false,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "A12850M080",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Shoes"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12858W090-PORT_SIDE_TRANSPARENT.png?v=1793836076"
+      },
+      {
+        "id": "7215691726928",
+        "title": "Men's Wool Cruiser - Soft Eucalyptus (Burnt Olive Sole)",
+        "url": "https://www.allbirds.com/products/mens-wool-cruiser-soft-eucalyptus-burnt-olive-sole",
+        "price": 84,
+        "regularPrice": 120,
+        "onSale": true,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "A12857M080",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Shoes"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12857M085-SOFTEUCALYPTUS_SIDE_TRANSPARENT.png?v=1793753487"
+      },
+      {
+        "id": "7292465545296",
+        "title": "Women's Cruiser - Shadow Blue (Natural White Sole)",
+        "url": "https://www.allbirds.com/products/womens-cruiser-shadow-blue-natural-white-sole",
+        "price": 105,
+        "regularPrice": 105,
+        "onSale": false,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "A12855W050",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Shoes"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/All-birds_0010_42828fc9-66c4-4843-be8f-7f66e51f6a6b.png?v=1798609926"
+      },
+      {
+        "id": "7205180276816",
+        "title": "Women's Lounger Lift - Mushroom (Mushroom Sole)",
+        "url": "https://www.allbirds.com/products/womens-lounger-lift-mushroom",
+        "price": 110,
+        "regularPrice": 110,
+        "onSale": false,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "A12618W050",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Shoes"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12618_26Q1_Lounger-Lift-Mushroom-Mushroom-Sole_PDP_LEFT.png?v=1766430291"
+      },
+      {
+        "id": "7258388856912",
+        "title": "Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole)",
+        "url": "https://www.allbirds.com/products/mens-runner-nz-jersey-light-grey-syrah",
+        "price": 77,
+        "regularPrice": 110,
+        "onSale": true,
+        "currency": "USD",
+        "inStock": false,
+        "sku": "A12547M080",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Shoes"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12548_26Q1_Runner-NZ-Jersey-Light-Grey-Syrah-Bizzard-Sole_PDP_LEFT.png?v=1774551568"
+      }
+    ],
+    "emails": [
+      "help@allbirds.com"
+    ],
+    "phones": [
+      "+1 (424) 363-8064"
+    ],
+    "socialLinks": {
+      "instagram": "https://www.instagram.com/allbirds",
+      "tiktok": "https://www.tiktok.com/@weareallbirds",
+      "facebook": "https://www.facebook.com/weareallbirds",
+      "twitter": "https://twitter.com/allbirds",
+      "youtube": "https://www.youtube.com/channel/UCnGErLCau5qNJ0Xwe6uEyTw",
+      "pinterest": "http://pinterest.com/weareallbirds",
+      "linkedin": null
+    },
+    "estimatedStoreTier": "Growth",
+    "adReadinessScore": 50,
+    "opportunityFlags": [
+      "No Reviews/UGC app detected",
+      "No Helpdesk or Live Chat app detected",
+      "No Subscription app detected",
+      "No Loyalty/Referral program detected",
+      "No Meta or TikTok paid social pixel detected"
+    ],
+    "error": null,
+    "scrapedAt": "2026-12-30T15:09:51.534Z"
+  },
+  {
+    "inputUrl": "https://www.glossier.com",
+    "domain": "glossier.com",
+    "finalUrl": "https://www.glossier.com/",
+    "httpStatus": 200,
+    "isEcommerce": true,
+    "platform": "Shopify",
+    "platformSignals": [
+      "Shopify: cdn.shopify.com",
+      "Shopify: Shopify.theme",
+      "Shopify: myshopify.com"
+    ],
+    "cms": "Shopify",
+    "siteName": "Glossier",
+    "description": "Glossier",
+    "currency": "USD",
+    "language": "en",
+    "appsDetected": [
+      "Klaviyo",
+      "Yotpo Reviews",
+      "Recharge",
+      "Gorgias",
+      "Elevar",
+      "Optimizely",
+      "OneTrust",
+      "Global-e",
+      "Shopify Markets"
+    ],
+    "appCount": 9,
+    "appsByCategory": {
+      "emailSms": [
+        "Klaviyo"
+      ],
+      "reviews": [
+        "Yotpo Reviews"
+      ],
+      "subscriptions": [
+        "Recharge"
+      ],
+      "helpdesk": [
+        "Gorgias"
+      ],
+      "analytics": [
+        "Elevar",
+        "Optimizely"
+      ],
+      "paymentsBnpl": [],
+      "loyaltyReferral": [],
+      "upsellConversion": [],
+      "shippingReturns": [],
+      "pageBuilder": [],
+      "searchMerchandising": [],
+      "other": [
+        "OneTrust",
+        "Global-e",
+        "Shopify Markets"
+      ]
+    },
+    "wordpressPlugins": [],
+    "pixels": {
+      "metaPixel": false,
+      "metaPixelIds": [],
+      "tiktokPixel": false,
+      "tiktokPixelIds": [],
+      "googleTagManager": false,
+      "gtmIds": [],
+      "googleAnalytics4": false,
+      "ga4Ids": [],
+      "googleAds": false,
+      "pinterestTag": false,
+      "snapchatPixel": false,
+      "bingUet": false,
+      "linkedinInsight": false,
+      "redditPixel": false,
+      "xPixel": false,
+      "activePixelCount": 0
+    },
+    "catalogSource": "shopify_products_json",
+    "productCountSampled": 98,
+    "priceStats": {
+      "currency": "USD",
+      "minPrice": 5,
+      "maxPrice": 134,
+      "avgPrice": 30.46,
+      "medianPrice": 25.5,
+      "onSaleCount": 33,
+      "onSalePercent": 33.7,
+      "inStockCount": 98,
+      "inStockPercent": 100
+    },
+    "topCategories": [
+      "Makeup",
+      "Merch",
+      "Fragrance",
+      "Collateral",
+      "Body"
+    ],
+    "avgProductRating": null,
+    "totalProductReviews": null,
+    "sampleProducts": [
+      {
+        "id": "16038158237941",
+        "title": "Your Gift with Purchase",
+        "url": "https://www.glossier.com/products/draft-eos-gwp",
+        "price": 20,
+        "regularPrice": 20,
+        "onSale": false,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "CLP-421-42-00",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Makeup"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0627/9164/7477/files/glossier-1221-gwp-carousel-01.png?v=1797888004"
+      },
+      {
+        "id": "9973541273845",
+        "title": "Odds + Ends Trinket Tray",
+        "url": "https://www.glossier.com/products/odds-ends-trinket-tray",
+        "price": 24,
+        "regularPrice": 24,
+        "onSale": false,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "TTR-600-00-00",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Merch"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0627/9164/7477/files/glossier-holiday26-trinket-tray-pdp-carousel-1.png?v=1795966354"
+      },
+      {
+        "id": "9724045820149",
+        "title": "Applebaby Keychain",
+        "url": "https://www.glossier.com/products/applebaby-keychain",
+        "price": 5,
+        "regularPrice": 5,
+        "onSale": false,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "KCN-568-00-00",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Merch"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0627/9164/7477/files/glossier-iheartny-balm-applebaby-keychain-carousel-01.png?v=1783968639"
+      },
+      {
+        "id": "15505386275061",
+        "title": "Pink Zipper Pouch",
+        "url": "https://www.glossier.com/products/pink-zipper-pouch",
+        "price": 5,
+        "regularPrice": 5,
+        "onSale": false,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "SPM-145-00-01",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Merch"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0627/9164/7477/files/holiday-1104-the-zipper-pouch-front-0065-Square-FINAL-01.jpg?v=1794269337"
+      },
+      {
+        "id": "9736683290869",
+        "title": "Balm Dotcom Trio",
+        "url": "https://www.glossier.com/products/balm-dotcom-trio",
+        "price": 38,
+        "regularPrice": 48,
+        "onSale": true,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "BDCTRIO",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Balms"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0627/9164/7477/files/glossier-1117-holiday-26-bdc-holiday-trio-pdp-carousel-1.png?v=1794956244"
+      }
+    ],
+    "emails": [],
+    "phones": [],
+    "socialLinks": {
+      "instagram": "https://www.instagram.com/glossier",
+      "tiktok": "https://www.tiktok.com/@glossier",
+      "facebook": "https://www.facebook.com/glossier",
+      "twitter": null,
+      "youtube": null,
+      "pinterest": "https://www.pinterest.com/glossiernyc",
+      "linkedin": null
+    },
+    "estimatedStoreTier": "Growth",
+    "adReadinessScore": 15,
+    "opportunityFlags": [
+      "No Loyalty/Referral program detected",
+      "No Meta or TikTok paid social pixel detected",
+      "No Google Tag Manager or GA4 detected"
+    ],
+    "error": null,
+    "scrapedAt": "2026-12-30T15:09:51.547Z"
+  },
+  {
+    "inputUrl": "https://colourpop.com",
+    "domain": "colourpop.com",
+    "finalUrl": "https://colourpop.com/",
+    "httpStatus": 200,
+    "isEcommerce": true,
+    "platform": "Shopify",
+    "platformSignals": [
+      "Shopify: cdn.shopify.com",
+      "Shopify: Shopify.theme",
+      "Shopify: myshopify.com"
+    ],
+    "cms": "Shopify",
+    "siteName": "ColourPop",
+    "description": "Shop ColourPop® top-rated makeup for eyes, lips & face. From Super Shock Shadow to glossy balms & liners, plus iconic collabs. Find your match - shop now!",
+    "currency": "USD",
+    "language": "en",
+    "appsDetected": [
+      "Klaviyo",
+      "Attentive",
+      "Yotpo Reviews",
+      "Okendo",
+      "Gorgias",
+      "Triple Whale",
+      "Microsoft Clarity",
+      "Shop Pay",
+      "Nosto",
+      "Klevu",
+      "OneTrust"
+    ],
+    "appCount": 11,
+    "appsByCategory": {
+      "emailSms": [
+        "Klaviyo",
+        "Attentive"
+      ],
+      "reviews": [
+        "Yotpo Reviews",
+        "Okendo"
+      ],
+      "subscriptions": [],
+      "helpdesk": [
+        "Gorgias"
+      ],
+      "analytics": [
+        "Triple Whale",
+        "Microsoft Clarity"
+      ],
+      "paymentsBnpl": [
+        "Shop Pay"
+      ],
+      "loyaltyReferral": [],
+      "upsellConversion": [
+        "Nosto"
+      ],
+      "shippingReturns": [],
+      "pageBuilder": [],
+      "searchMerchandising": [
+        "Klevu"
+      ],
+      "other": [
+        "OneTrust"
+      ]
+    },
+    "wordpressPlugins": [],
+    "pixels": {
+      "metaPixel": false,
+      "metaPixelIds": [],
+      "tiktokPixel": false,
+      "tiktokPixelIds": [],
+      "googleTagManager": true,
+      "gtmIds": [
+        "GTM-WQKQL2VQ"
+      ],
+      "googleAnalytics4": true,
+      "ga4Ids": [
+        "G-WSYJCRME4P"
+      ],
+      "googleAds": true,
+      "pinterestTag": false,
+      "snapchatPixel": false,
+      "bingUet": false,
+      "linkedinInsight": false,
+      "redditPixel": false,
+      "xPixel": false,
+      "activePixelCount": 3
+    },
+    "catalogSource": "shopify_products_json",
+    "productCountSampled": 100,
+    "priceStats": {
+      "currency": "USD",
+      "minPrice": 1,
+      "maxPrice": 125,
+      "avgPrice": 22.09,
+      "medianPrice": 14,
+      "onSaleCount": 0,
+      "onSalePercent": 0,
+      "inStockCount": 76,
+      "inStockPercent": 76
+    },
+    "topCategories": [
+      "Lippie Gloss",
+      "Shadow Palette",
+      "Ultra Glossy Lip",
+      "Blush Pop",
+      "Full Collection Set"
+    ],
+    "avgProductRating": null,
+    "totalProductReviews": null,
+    "sampleProducts": [
+      {
+        "id": "7704173805650",
+        "title": "Extra Dirty",
+        "url": "https://colourpop.com/products/extra-dirty",
+        "price": 14,
+        "regularPrice": 14,
+        "onSale": false,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "EyePalette-ExtraDirty",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Shadow Palette"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/1338/0845/files/01ExtraDirty-Main-Stylized.jpg?v=1797879700"
+      },
+      {
+        "id": "7704173772882",
+        "title": "Girls Night",
+        "url": "https://colourpop.com/products/girls-night",
+        "price": 14,
+        "regularPrice": 14,
+        "onSale": false,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "EyePalette-GirlsNight",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Shadow Palette"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/1338/0845/files/01GirlsNight-Main-Stylized.jpg?v=1797880073"
+      },
+      {
+        "id": "7704173740114",
+        "title": "Too Cool",
+        "url": "https://colourpop.com/products/too-cool",
+        "price": 14,
+        "regularPrice": 14,
+        "onSale": false,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "EyePalette-TooCool",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Shadow Palette"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/1338/0845/files/01TooCool-Main-Stylized.jpg?v=1797881494"
+      },
+      {
+        "id": "7704173707346",
+        "title": "Lilac That",
+        "url": "https://colourpop.com/products/lilac-that",
+        "price": 14,
+        "regularPrice": 14,
+        "onSale": false,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "EyePalette-LilacThat",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Shadow Palette"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/1338/0845/files/01LilacThat-Main-Stylized_32873a16-8d34-401d-a84c-da9909513f6e.jpg?v=1797882096"
+      },
+      {
+        "id": "7704173576274",
+        "title": "Warm and Fuzzy",
+        "url": "https://colourpop.com/products/warm-and-fuzzy",
+        "price": 14,
+        "regularPrice": 14,
+        "onSale": false,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "EyePalette-WarmandFuzzy",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Shadow Palette"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/1338/0845/files/01WarmAndFuzzy-Main-Stylized.jpg?v=1797881717"
+      }
+    ],
+    "emails": [],
+    "phones": [],
+    "socialLinks": {
+      "instagram": "https://instagram.com/colourpopcosmetics",
+      "tiktok": "https://www.tiktok.com/@colourpopco",
+      "facebook": null,
+      "twitter": "https://x.com/colourpopco",
+      "youtube": "https://www.youtube.com/colourpopcosmetics",
+      "pinterest": null,
+      "linkedin": null
+    },
+    "estimatedStoreTier": "Mid-Market",
+    "adReadinessScore": 50,
+    "opportunityFlags": [
+      "No Subscription app detected",
+      "No Loyalty/Referral program detected",
+      "No Meta or TikTok paid social pixel detected"
+    ],
+    "error": null,
+    "scrapedAt": "2026-12-30T15:09:51.546Z"
+  },
+  {
+    "inputUrl": "https://mejuri.com",
+    "domain": "mejuri.com",
+    "finalUrl": "https://mejuri.com/",
+    "httpStatus": 200,
+    "isEcommerce": true,
+    "platform": "Shopify",
+    "platformSignals": [
+      "Shopify: cdn.shopify.com",
+      "Shopify: myshopify.com"
+    ],
+    "cms": "Shopify",
+    "siteName": "Fine Jewelry For Every Day",
+    "description": "Shop All Jewelry – Solid Gold, Silver, Diamonds & More. Fine Jewelry That You Can Wear Every Single Day. Defined By Quality. Sourced With Intention. Crafted By Hand.",
+    "currency": null,
+    "language": "en",
+    "appsDetected": [
+      "Postscript",
+      "Yotpo Reviews",
+      "Gorgias",
+      "Klarna"
+    ],
+    "appCount": 4,
+    "appsByCategory": {
+      "emailSms": [
+        "Postscript"
+      ],
+      "reviews": [
+        "Yotpo Reviews"
+      ],
+      "subscriptions": [],
+      "helpdesk": [
+        "Gorgias"
+      ],
+      "analytics": [],
+      "paymentsBnpl": [
+        "Klarna"
+      ],
+      "loyaltyReferral": [],
+      "upsellConversion": [],
+      "shippingReturns": [],
+      "pageBuilder": [],
+      "searchMerchandising": [],
+      "other": []
+    },
+    "wordpressPlugins": [],
+    "pixels": {
+      "metaPixel": false,
+      "metaPixelIds": [],
+      "tiktokPixel": false,
+      "tiktokPixelIds": [],
+      "googleTagManager": true,
+      "gtmIds": [
+        "GTM-TTJFZG"
+      ],
+      "googleAnalytics4": false,
+      "ga4Ids": [],
+      "googleAds": false,
+      "pinterestTag": false,
+      "snapchatPixel": false,
+      "bingUet": false,
+      "linkedinInsight": false,
+      "redditPixel": false,
+      "xPixel": false,
+      "activePixelCount": 1
+    },
+    "catalogSource": "none",
+    "productCountSampled": 0,
+    "priceStats": null,
+    "topCategories": [],
+    "avgProductRating": null,
+    "totalProductReviews": null,
+    "sampleProducts": [],
+    "emails": [
+      "contact@mejuri.com"
+    ],
+    "phones": [],
+    "socialLinks": {
+      "instagram": "https://www.instagram.com/mejuri",
+      "tiktok": null,
+      "facebook": "https://www.facebook.com/mejuri",
+      "twitter": null,
+      "youtube": null,
+      "pinterest": "https://www.pinterest.com/mejuri",
+      "linkedin": null
+    },
+    "estimatedStoreTier": "Starter",
+    "adReadinessScore": 20,
+    "opportunityFlags": [
+      "No Subscription app detected",
+      "No Loyalty/Referral program detected",
+      "No Meta or TikTok paid social pixel detected"
+    ],
+    "error": null,
+    "scrapedAt": "2026-12-30T15:09:51.548Z"
+  },
+  {
+    "inputUrl": "https://www.rockler.com",
+    "domain": "rockler.com",
+    "finalUrl": "https://www.rockler.com/",
+    "httpStatus": 200,
+    "isEcommerce": true,
+    "platform": "Magento",
+    "platformSignals": [
+      "Magento: Magento static assets",
+      "Magento: x-magento-init",
+      "Magento: Magento_Ui"
+    ],
+    "cms": null,
+    "siteName": "https://www.rockler.com/",
+    "description": "Your best source for high quality & innovative woodworking tools, finishing supplies, hardware, lumber & know-how. Find everything you need to make your next project a success. Family-owned since 1954.",
+    "currency": null,
+    "language": "en",
+    "appsDetected": [
+      "PayPal Express",
+      "Searchspring"
+    ],
+    "appCount": 2,
+    "appsByCategory": {
+      "emailSms": [],
+      "reviews": [],
+      "subscriptions": [],
+      "helpdesk": [],
+      "analytics": [],
+      "paymentsBnpl": [
+        "PayPal Express"
+      ],
+      "loyaltyReferral": [],
+      "upsellConversion": [],
+      "shippingReturns": [],
+      "pageBuilder": [],
+      "searchMerchandising": [
+        "Searchspring"
+      ],
+      "other": []
+    },
+    "wordpressPlugins": [],
+    "pixels": {
+      "metaPixel": false,
+      "metaPixelIds": [],
+      "tiktokPixel": false,
+      "tiktokPixelIds": [],
+      "googleTagManager": true,
+      "gtmIds": [
+        "GTM-K5NQFFK"
+      ],
+      "googleAnalytics4": false,
+      "ga4Ids": [],
+      "googleAds": false,
+      "pinterestTag": false,
+      "snapchatPixel": false,
+      "bingUet": false,
+      "linkedinInsight": false,
+      "redditPixel": false,
+      "xPixel": false,
+      "activePixelCount": 1
+    },
+    "catalogSource": "none",
+    "productCountSampled": 0,
+    "priceStats": null,
+    "topCategories": [],
+    "avgProductRating": null,
+    "totalProductReviews": null,
+    "sampleProducts": [],
+    "emails": [
+      "store57@rockler.com",
+      "store52@rockler.com"
+    ],
+    "phones": [
+      "1-800-279-4441",
+      "(602) 996-3488",
+      "(925) 521-1800",
+      "(714) 282-1157",
+      "(916) 259-7403"
+    ],
+    "socialLinks": {
+      "instagram": "https://instagram.com/rockler_woodworking",
+      "tiktok": null,
+      "facebook": "https://facebook.com/Rockler",
+      "twitter": null,
+      "youtube": "https://www.youtube.com/user/RocklerWoodworking",
+      "pinterest": "https://pinterest.com/Rockler",
+      "linkedin": null
+    },
+    "estimatedStoreTier": "Starter",
+    "adReadinessScore": 20,
+    "opportunityFlags": [
+      "No Reviews/UGC app detected",
+      "No Helpdesk or Live Chat app detected",
+      "No Subscription app detected",
+      "No Loyalty/Referral program detected",
+      "No Meta or TikTok paid social pixel detected"
+    ],
+    "error": null,
+    "scrapedAt": "2026-12-30T15:09:52.596Z"
+  },
+  {
+    "inputUrl": "https://www.brooklinen.com",
+    "domain": "brooklinen.com",
+    "finalUrl": "https://www.brooklinen.com/",
+    "httpStatus": 200,
+    "isEcommerce": true,
+    "platform": "Shopify",
+    "platformSignals": [
+      "Shopify: cdn.shopify.com",
+      "Shopify: Shopify.theme",
+      "Shopify: myshopify.com"
+    ],
+    "cms": "Shopify",
+    "siteName": "Brooklinen",
+    "description": "Discover Brooklinen’s premium bedding collection. Shop soft sheets, cozy comforters, and soft & firm supportive pillows designed for the best night’s sleep.",
+    "currency": "USD",
+    "language": "en",
+    "appsDetected": [
+      "Attentive",
+      "Yotpo Reviews",
+      "Gladly",
+      "Elevar",
+      "OneTrust"
+    ],
+    "appCount": 5,
+    "appsByCategory": {
+      "emailSms": [
+        "Attentive"
+      ],
+      "reviews": [
+        "Yotpo Reviews"
+      ],
+      "subscriptions": [],
+      "helpdesk": [
+        "Gladly"
+      ],
+      "analytics": [
+        "Elevar"
+      ],
+      "paymentsBnpl": [],
+      "loyaltyReferral": [],
+      "upsellConversion": [],
+      "shippingReturns": [],
+      "pageBuilder": [],
+      "searchMerchandising": [],
+      "other": [
+        "OneTrust"
+      ]
+    },
+    "wordpressPlugins": [],
+    "pixels": {
+      "metaPixel": false,
+      "metaPixelIds": [],
+      "tiktokPixel": false,
+      "tiktokPixelIds": [],
+      "googleTagManager": false,
+      "gtmIds": [],
+      "googleAnalytics4": true,
+      "ga4Ids": [
+        "G-DIFCDL14",
+        "G-80JGCF4NMJ"
+      ],
+      "googleAds": true,
+      "pinterestTag": false,
+      "snapchatPixel": false,
+      "bingUet": false,
+      "linkedinInsight": false,
+      "redditPixel": false,
+      "xPixel": false,
+      "activePixelCount": 2
+    },
+    "catalogSource": "shopify_products_json",
+    "productCountSampled": 100,
+    "priceStats": {
+      "currency": "USD",
+      "minPrice": 11.6,
+      "maxPrice": 278,
+      "avgPrice": 102.91,
+      "medianPrice": 69,
+      "onSaleCount": 41,
+      "onSalePercent": 41,
+      "inStockCount": 97,
+      "inStockPercent": 97
+    },
+    "topCategories": [
+      "Content",
+      "Sheets",
+      "Towels",
+      "Robes",
+      "Shams"
+    ],
+    "avgProductRating": null,
+    "totalProductReviews": null,
+    "sampleProducts": [
+      {
+        "id": "15682752217178",
+        "title": "Content: Jan 2027 Best Sheets Ever",
+        "url": "https://www.brooklinen.com/products/content-jan-2027-best-sheets-ever",
+        "price": null,
+        "regularPrice": null,
+        "onSale": false,
+        "currency": "USD",
+        "inStock": true,
+        "sku": null,
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Content"
+        ],
+        "imageUrl": null
+      },
+      {
+        "id": "15624312291418",
+        "title": "Pride Stripe Beach Towel - Last Call",
+        "url": "https://www.brooklinen.com/products/pride-stripe-beach-towel-last-call",
+        "price": 41.4,
+        "regularPrice": 69,
+        "onSale": true,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "BCH-32",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Towels"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0951/7126/files/BKL_24-02_Bath_BeachTowels_LE_Pride_Flatlay_1_V2x_WOgrey_bd7a3665-2315-4796-a1af-0f47648645d6.jpg?v=1797372709"
+      },
+      {
+        "id": "15624312258650",
+        "title": "Multi Stripe Knit Throw - Last Call",
+        "url": "https://www.brooklinen.com/products/multi-stripe-knit-throw-last-call",
+        "price": 113.4,
+        "regularPrice": 189,
+        "onSale": true,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "THRW-4SK",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Blankets"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0951/7126/files/BKL_26-06_Bedding_Blanket_MultiStripeKnit_CreamStripe_1x_PDP_WOgrey_aa147600-77c5-4c49-b473-ed2c3dee4fa2.jpg?v=1797372711"
+      },
+      {
+        "id": "15624312225882",
+        "title": "Dandelion Lumbar Pillow Cover - Last Call",
+        "url": "https://www.brooklinen.com/products/dandelion-lumbar-pillow-cover-last-call",
+        "price": 53.4,
+        "regularPrice": 89,
+        "onSale": true,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "PC-DL1",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Pillow Covers"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0951/7126/files/BKL_24-05_Bedding_Dandelion_Cream_Lumbar_1x_PDP_WOgrey_8dd9e8d3-6071-4fb5-87f4-f22df7675b53.jpg?v=1797372713"
+      },
+      {
+        "id": "15603663011930",
+        "title": "Pop Check Sham Set - Last Call",
+        "url": "https://www.brooklinen.com/products/pop-check-sham-set-last-call",
+        "price": 22.25,
+        "regularPrice": 99,
+        "onSale": true,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "SH-S4PC",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Shams"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0951/7126/files/BKL_26-07_Bedding_PopCheck_Umber_PC_2x_PDP_WOgrey_e2be35c1-773e-4d4b-997f-4b71acc7e06a.jpg?v=1796842853"
+      }
+    ],
+    "emails": [],
+    "phones": [],
+    "socialLinks": {
+      "instagram": "https://www.instagram.com/brooklinen",
+      "tiktok": null,
+      "facebook": "https://www.facebook.com/Brooklinen",
+      "twitter": "https://x.com/brooklinen",
+      "youtube": null,
+      "pinterest": "https://www.pinterest.com/brooklinen",
+      "linkedin": null
+    },
+    "estimatedStoreTier": "Mid-Market",
+    "adReadinessScore": 50,
+    "opportunityFlags": [
+      "No Subscription app detected",
+      "No Loyalty/Referral program detected",
+      "No Meta or TikTok paid social pixel detected"
+    ],
+    "error": null,
+    "scrapedAt": "2026-12-30T15:09:51.550Z"
+  },
+  {
+    "inputUrl": "https://www.camelbak.com",
+    "domain": "camelbak.com",
+    "finalUrl": "https://www.camelbak.com/",
+    "httpStatus": 200,
+    "isEcommerce": true,
+    "platform": "Salesforce Commerce Cloud",
+    "platformSignals": [
+      "Salesforce Commerce Cloud: demandware"
+    ],
+    "cms": null,
+    "siteName": "CamelBak®",
+    "description": "CamelBak manufactures hydration packs, water bottles, reservoirs, & more fit for any adventure. All with our Got Your Bak Warranty. Shop Now.",
+    "currency": "USD",
+    "language": "en",
+    "appsDetected": [
+      "Klaviyo",
+      "Yotpo Reviews",
+      "OneTrust"
+    ],
+    "appCount": 3,
+    "appsByCategory": {
+      "emailSms": [
+        "Klaviyo"
+      ],
+      "reviews": [
+        "Yotpo Reviews"
+      ],
+      "subscriptions": [],
+      "helpdesk": [],
+      "analytics": [],
+      "paymentsBnpl": [],
+      "loyaltyReferral": [],
+      "upsellConversion": [],
+      "shippingReturns": [],
+      "pageBuilder": [],
+      "searchMerchandising": [],
+      "other": [
+        "OneTrust"
+      ]
+    },
+    "wordpressPlugins": [],
+    "pixels": {
+      "metaPixel": false,
+      "metaPixelIds": [],
+      "tiktokPixel": false,
+      "tiktokPixelIds": [],
+      "googleTagManager": true,
+      "gtmIds": [
+        "GTM-W5BW6VN"
+      ],
+      "googleAnalytics4": false,
+      "ga4Ids": [],
+      "googleAds": false,
+      "pinterestTag": false,
+      "snapchatPixel": false,
+      "bingUet": false,
+      "linkedinInsight": false,
+      "redditPixel": false,
+      "xPixel": false,
+      "activePixelCount": 1
+    },
+    "catalogSource": "none",
+    "productCountSampled": 0,
+    "priceStats": null,
+    "topCategories": [],
+    "avgProductRating": null,
+    "totalProductReviews": null,
+    "sampleProducts": [],
+    "emails": [],
+    "phones": [],
+    "socialLinks": {
+      "instagram": "https://www.instagram.com/camelbak",
+      "tiktok": null,
+      "facebook": "https://www.facebook.com/CamelBak",
+      "twitter": null,
+      "youtube": "https://www.youtube.com/camelbak",
+      "pinterest": null,
+      "linkedin": null
+    },
+    "estimatedStoreTier": "Growth",
+    "adReadinessScore": 20,
+    "opportunityFlags": [
+      "No Helpdesk or Live Chat app detected",
+      "No Subscription app detected",
+      "No Loyalty/Referral program detected",
+      "No Meta or TikTok paid social pixel detected"
+    ],
+    "error": null,
+    "scrapedAt": "2026-12-30T15:09:53.121Z"
+  },
+  {
+    "inputUrl": "https://www.skullcandy.com",
+    "domain": "skullcandy.com",
+    "finalUrl": "https://www.skullcandy.com/",
+    "httpStatus": 200,
+    "isEcommerce": true,
+    "platform": "Shopify",
+    "platformSignals": [
+      "Shopify: cdn.shopify.com",
+      "Shopify: Shopify.theme",
+      "Shopify: myshopify.com"
+    ],
+    "cms": "Shopify",
+    "siteName": "Skullcandy",
+    "description": "We Are Skullcandy. We don&#39;t want you to just listen to music, we want you to feel it. Shop our selection of headphones, earbuds, gaming headsets, speakers, and accessories.",
+    "currency": "USD",
+    "language": "en",
+    "appsDetected": [
+      "Klaviyo",
+      "Yotpo Reviews",
+      "Elevar",
+      "Afterpay",
+      "Klarna",
+      "Yotpo Loyalty",
+      "AccessiBe"
+    ],
+    "appCount": 7,
+    "appsByCategory": {
+      "emailSms": [
+        "Klaviyo"
+      ],
+      "reviews": [
+        "Yotpo Reviews"
+      ],
+      "subscriptions": [],
+      "helpdesk": [],
+      "analytics": [
+        "Elevar"
+      ],
+      "paymentsBnpl": [
+        "Afterpay",
+        "Klarna"
+      ],
+      "loyaltyReferral": [
+        "Yotpo Loyalty"
+      ],
+      "upsellConversion": [],
+      "shippingReturns": [],
+      "pageBuilder": [],
+      "searchMerchandising": [],
+      "other": [
+        "AccessiBe"
+      ]
+    },
+    "wordpressPlugins": [],
+    "pixels": {
+      "metaPixel": false,
+      "metaPixelIds": [],
+      "tiktokPixel": false,
+      "tiktokPixelIds": [],
+      "googleTagManager": false,
+      "gtmIds": [],
+      "googleAnalytics4": true,
+      "ga4Ids": [
+        "G-COLLECTION"
+      ],
+      "googleAds": false,
+      "pinterestTag": false,
+      "snapchatPixel": false,
+      "bingUet": false,
+      "linkedinInsight": false,
+      "redditPixel": false,
+      "xPixel": false,
+      "activePixelCount": 1
+    },
+    "catalogSource": "shopify_products_json",
+    "productCountSampled": 41,
+    "priceStats": {
+      "currency": "USD",
+      "minPrice": 14.99,
+      "maxPrice": 299.99,
+      "avgPrice": 92.56,
+      "medianPrice": 64.99,
+      "onSaleCount": 8,
+      "onSalePercent": 19.5,
+      "inStockCount": 33,
+      "inStockPercent": 80.5
+    },
+    "topCategories": [
+      "Earbuds",
+      "Headphones",
+      "Accessories",
+      "Speakers",
+      "Gaming"
+    ],
+    "avgProductRating": null,
+    "totalProductReviews": null,
+    "sampleProducts": [
+      {
+        "id": "10433154187321",
+        "title": "Method® 360 ANC Set",
+        "url": "https://www.skullcandy.com/products/method-r-set",
+        "price": null,
+        "regularPrice": null,
+        "onSale": false,
+        "currency": "USD",
+        "inStock": false,
+        "sku": null,
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0635/5114/3993/files/2xMethod_500739b1-d4e2-468e-831e-63266913b6aa.png?v=1794338859"
+      },
+      {
+        "id": "10407511097401",
+        "title": "Bud Bundle",
+        "url": "https://www.skullcandy.com/products/bud-bundle",
+        "price": null,
+        "regularPrice": null,
+        "onSale": false,
+        "currency": "USD",
+        "inStock": false,
+        "sku": null,
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0635/5114/3993/files/Earbud_Earbud.png?v=1793302288"
+      },
+      {
+        "id": "7390752505913",
+        "title": "SLYR® Pro Wireless",
+        "url": "https://www.skullcandy.com/products/slyr-pro-multi-platform-wireless-gaming-headset",
+        "price": 124.99,
+        "regularPrice": 124.99,
+        "onSale": false,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "S6SCY-R116",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Gaming"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0635/5114/3993/files/slyr_pro_wireless_buy_box_PS_1.png?v=1714155834"
+      },
+      {
+        "id": "8368230989881",
+        "title": "Session® 900",
+        "url": "https://www.skullcandy.com/products/session-900",
+        "price": 149.99,
+        "regularPrice": 149.99,
+        "onSale": false,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "S8SNS-U993",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Speakers"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0635/5114/3993/files/Session900_Primer_1.png?v=1786034682"
+      },
+      {
+        "id": "8306538676281",
+        "title": "Session® 540",
+        "url": "https://www.skullcandy.com/products/session-540",
+        "price": 69.99,
+        "regularPrice": 69.99,
+        "onSale": false,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "S8SFS-U995",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Speakers"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0635/5114/3993/files/Session540_Black_1.png?v=1782254585"
+      }
+    ],
+    "emails": [],
+    "phones": [],
+    "socialLinks": {
+      "instagram": "https://www.instagram.com/skullcandy",
+      "tiktok": "https://www.tiktok.com/@skullcandy",
+      "facebook": "https://www.facebook.com/skullcandy",
+      "twitter": "https://twitter.com/skullcandy",
+      "youtube": "https://www.youtube.com/@Skullcandy",
+      "pinterest": null,
+      "linkedin": null
+    },
+    "estimatedStoreTier": "Growth",
+    "adReadinessScore": 35,
+    "opportunityFlags": [
+      "No Helpdesk or Live Chat app detected",
+      "No Subscription app detected",
+      "No Meta or TikTok paid social pixel detected"
+    ],
+    "error": null,
+    "scrapedAt": "2026-12-30T15:09:53.120Z"
+  },
+  {
+    "inputUrl": "https://www.burrow.com",
+    "domain": "burrow.com",
+    "finalUrl": "https://burrow.com/",
+    "httpStatus": 200,
+    "isEcommerce": true,
+    "platform": "Shopify",
+    "platformSignals": [
+      "Shopify: cdn.shopify.com",
+      "Shopify: myshopify.com"
+    ],
+    "cms": "Shopify",
+    "siteName": "Burrow",
+    "description": "Shop modular furniture designed for modern living: customizable sofas, sectionals, and storage with tool-free assembly and performance fabrics.",
+    "currency": null,
+    "language": "en",
+    "appsDetected": [
+      "Shop Pay"
+    ],
+    "appCount": 1,
+    "appsByCategory": {
+      "emailSms": [],
+      "reviews": [],
+      "subscriptions": [],
+      "helpdesk": [],
+      "analytics": [],
+      "paymentsBnpl": [
+        "Shop Pay"
+      ],
+      "loyaltyReferral": [],
+      "upsellConversion": [],
+      "shippingReturns": [],
+      "pageBuilder": [],
+      "searchMerchandising": [],
+      "other": []
+    },
+    "wordpressPlugins": [],
+    "pixels": {
+      "metaPixel": false,
+      "metaPixelIds": [],
+      "tiktokPixel": false,
+      "tiktokPixelIds": [],
+      "googleTagManager": false,
+      "gtmIds": [],
+      "googleAnalytics4": false,
+      "ga4Ids": [],
+      "googleAds": false,
+      "pinterestTag": false,
+      "snapchatPixel": false,
+      "bingUet": false,
+      "linkedinInsight": false,
+      "redditPixel": false,
+      "xPixel": false,
+      "activePixelCount": 0
+    },
+    "catalogSource": "none",
+    "productCountSampled": 0,
+    "priceStats": null,
+    "topCategories": [],
+    "avgProductRating": null,
+    "totalProductReviews": null,
+    "sampleProducts": [],
+    "emails": [
+      "support@burrow.com"
+    ],
+    "phones": [],
+    "socialLinks": {
+      "instagram": "https://www.instagram.com/burrow",
+      "tiktok": "https://www.tiktok.com/@burrow",
+      "facebook": "https://www.facebook.com/burrow",
+      "twitter": null,
+      "youtube": null,
+      "pinterest": null,
+      "linkedin": null
+    },
+    "estimatedStoreTier": "Starter",
+    "adReadinessScore": 0,
+    "opportunityFlags": [
+      "No Reviews/UGC app detected",
+      "No Helpdesk or Live Chat app detected",
+      "No Subscription app detected",
+      "No Loyalty/Referral program detected",
+      "No Meta or TikTok paid social pixel detected",
+      "No Google Tag Manager or GA4 detected"
+    ],
+    "error": null,
+    "scrapedAt": "2026-12-30T15:09:53.378Z"
+  },
+  {
+    "inputUrl": "https://www.nike.com",
+    "domain": "nike.com",
+    "finalUrl": "https://www.nike.com/",
+    "httpStatus": 200,
+    "isEcommerce": false,
+    "platform": "Unknown",
+    "platformSignals": [],
+    "cms": null,
+    "siteName": "Nike.com",
+    "description": "Shop the latest Nike shoes, clothing and gear for men, women, and kids. Discover new arrivals, iconic styles and performance essentials. Just Do It.",
+    "currency": "USD",
+    "language": "en-US",
+    "appsDetected": [],
+    "appCount": 0,
+    "appsByCategory": {
+      "emailSms": [],
+      "reviews": [],
+      "subscriptions": [],
+      "helpdesk": [],
+      "analytics": [],
+      "paymentsBnpl": [],
+      "loyaltyReferral": [],
+      "upsellConversion": [],
+      "shippingReturns": [],
+      "pageBuilder": [],
+      "searchMerchandising": [],
+      "other": []
+    },
+    "wordpressPlugins": [],
+    "pixels": {
+      "metaPixel": false,
+      "metaPixelIds": [],
+      "tiktokPixel": false,
+      "tiktokPixelIds": [],
+      "googleTagManager": false,
+      "gtmIds": [],
+      "googleAnalytics4": false,
+      "ga4Ids": [],
+      "googleAds": false,
+      "pinterestTag": false,
+      "snapchatPixel": false,
+      "bingUet": false,
+      "linkedinInsight": false,
+      "redditPixel": false,
+      "xPixel": false,
+      "activePixelCount": 0
+    },
+    "catalogSource": "none",
+    "productCountSampled": 0,
+    "priceStats": null,
+    "topCategories": [],
+    "avgProductRating": null,
+    "totalProductReviews": null,
+    "sampleProducts": [],
+    "emails": [],
+    "phones": [
+      "+1-800-806-6453",
+      "400-880-6453",
+      "800-820-8865",
+      "+1-844-430-6453",
+      "800 100 9538"
+    ],
+    "socialLinks": {
+      "instagram": "https://www.instagram.com/nike",
+      "tiktok": null,
+      "facebook": "https://www.facebook.com/nike",
+      "twitter": "https://twitter.com/nike",
+      "youtube": "https://www.youtube.com/user/nike",
+      "pinterest": null,
+      "linkedin": "https://www.linkedin.com/company/nike"
+    },
+    "estimatedStoreTier": "Unknown",
+    "adReadinessScore": 0,
+    "opportunityFlags": [],
+    "error": null,
+    "scrapedAt": "2026-12-30T15:09:53.455Z"
+  },
+  {
+    "inputUrl": "https://www.patagonia.com",
+    "domain": "patagonia.com",
+    "finalUrl": "https://www.patagonia.com/",
+    "httpStatus": 200,
+    "isEcommerce": false,
+    "platform": "Unknown",
+    "platformSignals": [],
+    "cms": null,
+    "siteName": "Patagonia Outdoor Clothing & Gear",
+    "description": "We're working on it. System maintenance is in progress.",
+    "currency": null,
+    "language": null,
+    "appsDetected": [],
+    "appCount": 0,
+    "appsByCategory": {
+      "emailSms": [],
+      "reviews": [],
+      "subscriptions": [],
+      "helpdesk": [],
+      "analytics": [],
+      "paymentsBnpl": [],
+      "loyaltyReferral": [],
+      "upsellConversion": [],
+      "shippingReturns": [],
+      "pageBuilder": [],
+      "searchMerchandising": [],
+      "other": []
+    },
+    "wordpressPlugins": [],
+    "pixels": {
+      "metaPixel": false,
+      "metaPixelIds": [],
+      "tiktokPixel": false,
+      "tiktokPixelIds": [],
+      "googleTagManager": false,
+      "gtmIds": [],
+      "googleAnalytics4": false,
+      "ga4Ids": [],
+      "googleAds": false,
+      "pinterestTag": false,
+      "snapchatPixel": false,
+      "bingUet": false,
+      "linkedinInsight": false,
+      "redditPixel": false,
+      "xPixel": false,
+      "activePixelCount": 0
+    },
+    "catalogSource": "none",
+    "productCountSampled": 0,
+    "priceStats": null,
+    "topCategories": [],
+    "avgProductRating": null,
+    "totalProductReviews": null,
+    "sampleProducts": [],
+    "emails": [
+      "customerservice.europe@patagonia.com"
+    ],
+    "phones": [
+      "203 636 9222"
+    ],
+    "socialLinks": {
+      "instagram": null,
+      "tiktok": null,
+      "facebook": null,
+      "twitter": null,
+      "youtube": null,
+      "pinterest": null,
+      "linkedin": null
+    },
+    "estimatedStoreTier": "Unknown",
+    "adReadinessScore": 0,
+    "opportunityFlags": [],
+    "error": null,
+    "scrapedAt": "2026-12-30T15:09:54.292Z"
+  },
+  {
+    "inputUrl": "https://www.sephora.com",
+    "domain": "sephora.com",
+    "finalUrl": "https://www.sephora.com/",
+    "httpStatus": 200,
+    "isEcommerce": false,
+    "platform": "Unknown",
+    "platformSignals": [],
+    "cms": null,
+    "siteName": "Sephora",
+    "description": "Discover the latest in beauty at Sephora! Explore an unrivaled selection of makeup, skincare, hair, fragrance & more from classic & emerging brands.",
+    "currency": null,
+    "language": "en",
+    "appsDetected": [],
+    "appCount": 0,
+    "appsByCategory": {
+      "emailSms": [],
+      "reviews": [],
+      "subscriptions": [],
+      "helpdesk": [],
+      "analytics": [],
+      "paymentsBnpl": [],
+      "loyaltyReferral": [],
+      "upsellConversion": [],
+      "shippingReturns": [],
+      "pageBuilder": [],
+      "searchMerchandising": [],
+      "other": []
+    },
+    "wordpressPlugins": [],
+    "pixels": {
+      "metaPixel": false,
+      "metaPixelIds": [],
+      "tiktokPixel": false,
+      "tiktokPixelIds": [],
+      "googleTagManager": false,
+      "gtmIds": [],
+      "googleAnalytics4": false,
+      "ga4Ids": [],
+      "googleAds": false,
+      "pinterestTag": false,
+      "snapchatPixel": false,
+      "bingUet": false,
+      "linkedinInsight": false,
+      "redditPixel": false,
+      "xPixel": false,
+      "activePixelCount": 0
+    },
+    "catalogSource": "none",
+    "productCountSampled": 0,
+    "priceStats": null,
+    "topCategories": [],
+    "avgProductRating": null,
+    "totalProductReviews": null,
+    "sampleProducts": [],
+    "emails": [
+      "emaildistributionlist-canada.compliance@sephora.com",
+      "dotcomprod@sephora.com",
+      "canadacompliancereportfromemail-catalogmaster_reporting@pxm.sephora.com",
+      "customerservice@sephora.com"
+    ],
+    "phones": [
+      "877-737-4672"
+    ],
+    "socialLinks": {
+      "instagram": "https://www.instagram.com/sephora",
+      "tiktok": "https://www.tiktok.com/@sephora",
+      "facebook": "https://www.facebook.com/sephora",
+      "twitter": "https://twitter.com/sephora",
+      "youtube": "https://www.youtube.com/user/sephora/tutorials",
+      "pinterest": "https://www.pinterest.com/sephora",
+      "linkedin": "https://www.linkedin.com/company/sephora"
+    },
+    "estimatedStoreTier": "Unknown",
+    "adReadinessScore": 0,
+    "opportunityFlags": [],
+    "error": null,
+    "scrapedAt": "2026-12-30T15:09:54.294Z"
+  },
+  {
+    "inputUrl": "https://shop.lululemon.com",
+    "domain": "shop.lululemon.com",
+    "finalUrl": "https://shop.lululemon.com/",
+    "httpStatus": 200,
+    "isEcommerce": true,
+    "platform": "Salesforce Commerce Cloud",
+    "platformSignals": [
+      "Salesforce Commerce Cloud: demandware"
+    ],
+    "cms": null,
+    "siteName": "Lululemon",
+    "description": "lululemon activewear, loungewear and footwear for all the ways you love to move. Sweat, grow & connect in performance apparel.",
+    "currency": null,
+    "language": "en-us",
+    "appsDetected": [],
+    "appCount": 0,
+    "appsByCategory": {
+      "emailSms": [],
+      "reviews": [],
+      "subscriptions": [],
+      "helpdesk": [],
+      "analytics": [],
+      "paymentsBnpl": [],
+      "loyaltyReferral": [],
+      "upsellConversion": [],
+      "shippingReturns": [],
+      "pageBuilder": [],
+      "searchMerchandising": [],
+      "other": []
+    },
+    "wordpressPlugins": [],
+    "pixels": {
+      "metaPixel": false,
+      "metaPixelIds": [],
+      "tiktokPixel": false,
+      "tiktokPixelIds": [],
+      "googleTagManager": false,
+      "gtmIds": [],
+      "googleAnalytics4": false,
+      "ga4Ids": [],
+      "googleAds": false,
+      "pinterestTag": false,
+      "snapchatPixel": false,
+      "bingUet": false,
+      "linkedinInsight": false,
+      "redditPixel": false,
+      "xPixel": false,
+      "activePixelCount": 0
+    },
+    "catalogSource": "none",
+    "productCountSampled": 0,
+    "priceStats": null,
+    "topCategories": [],
+    "avgProductRating": null,
+    "totalProductReviews": null,
+    "sampleProducts": [],
+    "emails": [
+      "coco@lululemon.com",
+      "gatedexperiences@lululemon.com",
+      "xxx@yyy.zzz"
+    ],
+    "phones": [],
+    "socialLinks": {
+      "instagram": "https://instagram.com/lululemon",
+      "tiktok": "https://www.tiktok.com/@lululemon",
+      "facebook": "https://www.facebook.com/lululemon",
+      "twitter": "https://x.com/lululemon",
+      "youtube": "https://www.youtube.com/user/lululemon",
+      "pinterest": "https://pinterest.com/lululemon",
+      "linkedin": "https://www.linkedin.com/company/lululemon"
+    },
+    "estimatedStoreTier": "Growth",
+    "adReadinessScore": 0,
+    "opportunityFlags": [
+      "No Reviews/UGC app detected",
+      "No Helpdesk or Live Chat app detected",
+      "No Subscription app detected",
+      "No Loyalty/Referral program detected",
+      "No Meta or TikTok paid social pixel detected",
+      "No Google Tag Manager or GA4 detected"
+    ],
+    "error": null,
+    "scrapedAt": "2026-12-30T15:09:54.011Z"
+  },
+  {
+    "inputUrl": "https://www.adidas.com",
+    "domain": "adidas.com",
+    "finalUrl": "https://www.adidas.com/",
+    "httpStatus": 403,
+    "isEcommerce": false,
+    "platform": "Unknown",
+    "platformSignals": [],
+    "cms": null,
+    "siteName": null,
+    "description": null,
+    "currency": null,
+    "language": null,
+    "appsDetected": [],
+    "appCount": 0,
+    "appsByCategory": {
+      "emailSms": [],
+      "reviews": [],
+      "subscriptions": [],
+      "helpdesk": [],
+      "analytics": [],
+      "paymentsBnpl": [],
+      "loyaltyReferral": [],
+      "upsellConversion": [],
+      "shippingReturns": [],
+      "pageBuilder": [],
+      "searchMerchandising": [],
+      "other": []
+    },
+    "wordpressPlugins": [],
+    "pixels": {
+      "metaPixel": false,
+      "metaPixelIds": [],
+      "tiktokPixel": false,
+      "tiktokPixelIds": [],
+      "googleTagManager": false,
+      "gtmIds": [],
+      "googleAnalytics4": false,
+      "ga4Ids": [],
+      "googleAds": false,
+      "pinterestTag": false,
+      "snapchatPixel": false,
+      "bingUet": false,
+      "linkedinInsight": false,
+      "redditPixel": false,
+      "xPixel": false,
+      "activePixelCount": 0
+    },
+    "catalogSource": "none",
+    "productCountSampled": 0,
+    "priceStats": null,
+    "topCategories": [],
+    "avgProductRating": null,
+    "totalProductReviews": null,
+    "sampleProducts": [],
+    "emails": [],
+    "phones": [],
+    "socialLinks": {
+      "instagram": null,
+      "tiktok": null,
+      "facebook": null,
+      "twitter": null,
+      "youtube": null,
+      "pinterest": null,
+      "linkedin": null
+    },
+    "estimatedStoreTier": "Unknown",
+    "adReadinessScore": 0,
+    "opportunityFlags": [],
+    "error": "HTTP 403 fetching homepage",
+    "scrapedAt": "2026-12-30T15:09:53.465Z"
+  },
+  {
+    "inputUrl": "https://www.lego.com",
+    "domain": "lego.com",
+    "finalUrl": "https://www.lego.com/",
+    "httpStatus": 403,
+    "isEcommerce": false,
+    "platform": "Unknown",
+    "platformSignals": [],
+    "cms": null,
+    "siteName": null,
+    "description": null,
+    "currency": null,
+    "language": null,
+    "appsDetected": [],
+    "appCount": 0,
+    "appsByCategory": {
+      "emailSms": [],
+      "reviews": [],
+      "subscriptions": [],
+      "helpdesk": [],
+      "analytics": [],
+      "paymentsBnpl": [],
+      "loyaltyReferral": [],
+      "upsellConversion": [],
+      "shippingReturns": [],
+      "pageBuilder": [],
+      "searchMerchandising": [],
+      "other": []
+    },
+    "wordpressPlugins": [],
+    "pixels": {
+      "metaPixel": false,
+      "metaPixelIds": [],
+      "tiktokPixel": false,
+      "tiktokPixelIds": [],
+      "googleTagManager": false,
+      "gtmIds": [],
+      "googleAnalytics4": false,
+      "ga4Ids": [],
+      "googleAds": false,
+      "pinterestTag": false,
+      "snapchatPixel": false,
+      "bingUet": false,
+      "linkedinInsight": false,
+      "redditPixel": false,
+      "xPixel": false,
+      "activePixelCount": 0
+    },
+    "catalogSource": "none",
+    "productCountSampled": 0,
+    "priceStats": null,
+    "topCategories": [],
+    "avgProductRating": null,
+    "totalProductReviews": null,
+    "sampleProducts": [],
+    "emails": [],
+    "phones": [],
+    "socialLinks": {
+      "instagram": null,
+      "tiktok": null,
+      "facebook": null,
+      "twitter": null,
+      "youtube": null,
+      "pinterest": null,
+      "linkedin": null
+    },
+    "estimatedStoreTier": "Unknown",
+    "adReadinessScore": 0,
+    "opportunityFlags": [],
+    "error": "HTTP 403 fetching homepage",
+    "scrapedAt": "2026-12-30T15:09:54.812Z"
+  },
+  {
+    "inputUrl": "https://www.warbyparker.com",
+    "domain": "warbyparker.com",
+    "finalUrl": "https://www.warbyparker.com/",
+    "httpStatus": 403,
+    "isEcommerce": false,
+    "platform": "Unknown",
+    "platformSignals": [],
+    "cms": null,
+    "siteName": null,
+    "description": null,
+    "currency": null,
+    "language": null,
+    "appsDetected": [],
+    "appCount": 0,
+    "appsByCategory": {
+      "emailSms": [],
+      "reviews": [],
+      "subscriptions": [],
+      "helpdesk": [],
+      "analytics": [],
+      "paymentsBnpl": [],
+      "loyaltyReferral": [],
+      "upsellConversion": [],
+      "shippingReturns": [],
+      "pageBuilder": [],
+      "searchMerchandising": [],
+      "other": []
+    },
+    "wordpressPlugins": [],
+    "pixels": {
+      "metaPixel": false,
+      "metaPixelIds": [],
+      "tiktokPixel": false,
+      "tiktokPixelIds": [],
+      "googleTagManager": false,
+      "gtmIds": [],
+      "googleAnalytics4": false,
+      "ga4Ids": [],
+      "googleAds": false,
+      "pinterestTag": false,
+      "snapchatPixel": false,
+      "bingUet": false,
+      "linkedinInsight": false,
+      "redditPixel": false,
+      "xPixel": false,
+      "activePixelCount": 0
+    },
+    "catalogSource": "none",
+    "productCountSampled": 0,
+    "priceStats": null,
+    "topCategories": [],
+    "avgProductRating": null,
+    "totalProductReviews": null,
+    "sampleProducts": [],
+    "emails": [],
+    "phones": [],
+    "socialLinks": {
+      "instagram": null,
+      "tiktok": null,
+      "facebook": null,
+      "twitter": null,
+      "youtube": null,
+      "pinterest": null,
+      "linkedin": null
+    },
+    "estimatedStoreTier": "Unknown",
+    "adReadinessScore": 0,
+    "opportunityFlags": [],
+    "error": "HTTP 403 fetching homepage",
+    "scrapedAt": "2026-12-30T15:09:54.831Z"
+  },
+  {
+    "inputUrl": "https://www.jellybelly.com",
+    "domain": "jellybelly.com",
+    "finalUrl": "https://www.jellybelly.com/us/en",
+    "httpStatus": 200,
+    "isEcommerce": false,
+    "platform": "Unknown",
+    "platformSignals": [],
+    "cms": "Drupal",
+    "siteName": "Home",
+    "description": null,
+    "currency": null,
+    "language": "en",
+    "appsDetected": [
+      "OneTrust"
+    ],
+    "appCount": 1,
+    "appsByCategory": {
+      "emailSms": [],
+      "reviews": [],
+      "subscriptions": [],
+      "helpdesk": [],
+      "analytics": [],
+      "paymentsBnpl": [],
+      "loyaltyReferral": [],
+      "upsellConversion": [],
+      "shippingReturns": [],
+      "pageBuilder": [],
+      "searchMerchandising": [],
+      "other": [
+        "OneTrust"
+      ]
+    },
+    "wordpressPlugins": [],
+    "pixels": {
+      "metaPixel": false,
+      "metaPixelIds": [],
+      "tiktokPixel": false,
+      "tiktokPixelIds": [],
+      "googleTagManager": false,
+      "gtmIds": [],
+      "googleAnalytics4": true,
+      "ga4Ids": [
+        "G-3N1JLHRN0D"
+      ],
+      "googleAds": false,
+      "pinterestTag": false,
+      "snapchatPixel": false,
+      "bingUet": false,
+      "linkedinInsight": false,
+      "redditPixel": false,
+      "xPixel": false,
+      "activePixelCount": 1
+    },
+    "catalogSource": "none",
+    "productCountSampled": 0,
+    "priceStats": null,
+    "topCategories": [],
+    "avgProductRating": null,
+    "totalProductReviews": null,
+    "sampleProducts": [],
+    "emails": [],
+    "phones": [],
+    "socialLinks": {
+      "instagram": "https://www.instagram.com/jellybellycandyco",
+      "tiktok": null,
+      "facebook": "https://www.facebook.com/JellyBelly",
+      "twitter": null,
+      "youtube": null,
+      "pinterest": "https://www.pinterest.com/jellybelly",
+      "linkedin": "https://www.linkedin.com/company/jelly-belly-candy-company"
+    },
+    "estimatedStoreTier": "Unknown",
+    "adReadinessScore": 0,
+    "opportunityFlags": [],
+    "error": null,
+    "scrapedAt": "2026-12-30T15:09:55.046Z"
+  },
+  {
+    "inputUrl": "https://casper.com",
+    "domain": "casper.com",
+    "finalUrl": "https://casper.com/",
+    "httpStatus": 200,
+    "isEcommerce": true,
+    "platform": "Shopify",
+    "platformSignals": [
+      "Shopify: cdn.shopify.com",
+      "Shopify: Shopify.theme",
+      "Shopify: myshopify.com"
+    ],
+    "cms": "Shopify",
+    "siteName": "Casper Sleep",
+    "description": "Discover award-winning mattresses built for cooler, deeper sleep and lasting support. Shop Casper with free shipping & returns.",
+    "currency": "USD",
+    "language": "en",
+    "appsDetected": [
+      "Attentive",
+      "Yotpo Reviews",
+      "Elevar",
+      "Shop Pay",
+      "Affirm"
+    ],
+    "appCount": 5,
+    "appsByCategory": {
+      "emailSms": [
+        "Attentive"
+      ],
+      "reviews": [
+        "Yotpo Reviews"
+      ],
+      "subscriptions": [],
+      "helpdesk": [],
+      "analytics": [
+        "Elevar"
+      ],
+      "paymentsBnpl": [
+        "Shop Pay",
+        "Affirm"
+      ],
+      "loyaltyReferral": [],
+      "upsellConversion": [],
+      "shippingReturns": [],
+      "pageBuilder": [],
+      "searchMerchandising": [],
+      "other": []
+    },
+    "wordpressPlugins": [],
+    "pixels": {
+      "metaPixel": false,
+      "metaPixelIds": [],
+      "tiktokPixel": false,
+      "tiktokPixelIds": [],
+      "googleTagManager": false,
+      "gtmIds": [],
+      "googleAnalytics4": false,
+      "ga4Ids": [],
+      "googleAds": false,
+      "pinterestTag": false,
+      "snapchatPixel": false,
+      "bingUet": false,
+      "linkedinInsight": false,
+      "redditPixel": false,
+      "xPixel": false,
+      "activePixelCount": 0
+    },
+    "catalogSource": "shopify_products_json",
+    "productCountSampled": 100,
+    "priceStats": {
+      "currency": "USD",
+      "minPrice": 1.94,
+      "maxPrice": 6256,
+      "avgPrice": 1124.04,
+      "medianPrice": 359,
+      "onSaleCount": 0,
+      "onSalePercent": 0,
+      "inStockCount": 77,
+      "inStockPercent": 77
+    },
+    "topCategories": [
+      "Bundles",
+      "Mattress",
+      "Clearance",
+      "Sheets",
+      "Pillows"
+    ],
+    "avgProductRating": null,
+    "totalProductReviews": null,
+    "sampleProducts": [
+      {
+        "id": "7625082011729",
+        "title": "Bold Plaid Throw",
+        "url": "https://casper.com/products/bold-plaid-throw",
+        "price": 129,
+        "regularPrice": 129,
+        "onSale": false,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "BLDPLAIDTHROWAU",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Clearance"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0608/2268/3729/files/Front_stack_Bold_Plaid_Throw_Bla.jpg?v=1727120988"
+      },
+      {
+        "id": "7625078472785",
+        "title": "Pinstripe Plaid Throw",
+        "url": "https://casper.com/products/pinstripe-plaid-throw",
+        "price": 129,
+        "regularPrice": 129,
+        "onSale": false,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "PINPLAIDTHROWCH",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Clearance"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0608/2268/3729/files/Individual_Folded_Cozy_Woven_Bla_1.jpg?v=1733496303"
+      },
+      {
+        "id": "15432522662254",
+        "title": "Metal Bed Frame",
+        "url": "https://casper.com/products/metal-bed-frame-v2",
+        "price": 149,
+        "regularPrice": 149,
+        "onSale": false,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "METALBEDFRAMEOS",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Furniture"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0608/2268/3729/files/Metal-Bed-Frame-V2-PDP-hero.png?v=1798151362"
+      },
+      {
+        "id": "15246007370094",
+        "title": "Sateen Pillowcase Set",
+        "url": "https://casper.com/products/sateen-pillowcase-set-v2",
+        "price": 69,
+        "regularPrice": 69,
+        "onSale": false,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "PILLOWCSDECPSAT2",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Sheets"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0608/2268/3729/files/Sateen-Pillowcase-Set-PDP-hero-Eucalyptus.jpg?v=1791408653"
+      },
+      {
+        "id": "15246005862766",
+        "title": "Sateen Duvet Cover",
+        "url": "https://casper.com/products/sateen-duvet-cover-v2",
+        "price": 149,
+        "regularPrice": 149,
+        "onSale": false,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "DUVETECPQUSAT2",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Sheets"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0608/2268/3729/files/Sateen-Duvet-Cover-PDP-hero-Eucalyptus.jpg?v=1791407986"
+      }
+    ],
+    "emails": [
+      "support@casper.com"
+    ],
+    "phones": [
+      "+1-888-498-0003"
+    ],
+    "socialLinks": {
+      "instagram": "https://www.instagram.com/casper",
+      "tiktok": null,
+      "facebook": "https://www.facebook.com/Casper",
+      "twitter": "https://x.com/casper",
+      "youtube": "https://www.youtube.com/channel/UCvjxT5R3HviugBbIJQNkToQ",
+      "pinterest": "https://www.pinterest.com/caspersleep",
+      "linkedin": "https://www.linkedin.com/company/casper"
+    },
+    "estimatedStoreTier": "Growth",
+    "adReadinessScore": 15,
+    "opportunityFlags": [
+      "No Helpdesk or Live Chat app detected",
+      "No Subscription app detected",
+      "No Loyalty/Referral program detected",
+      "No Meta or TikTok paid social pixel detected",
+      "No Google Tag Manager or GA4 detected"
+    ],
+    "error": null,
+    "scrapedAt": "2026-12-30T15:09:54.901Z"
+  },
+  {
+    "inputUrl": "https://www.yeti.com",
+    "domain": "yeti.com",
+    "finalUrl": "https://www.yeti.com/",
+    "httpStatus": 403,
+    "isEcommerce": false,
+    "platform": "Unknown",
+    "platformSignals": [],
+    "cms": null,
+    "siteName": null,
+    "description": null,
+    "currency": null,
+    "language": null,
+    "appsDetected": [],
+    "appCount": 0,
+    "appsByCategory": {
+      "emailSms": [],
+      "reviews": [],
+      "subscriptions": [],
+      "helpdesk": [],
+      "analytics": [],
+      "paymentsBnpl": [],
+      "loyaltyReferral": [],
+      "upsellConversion": [],
+      "shippingReturns": [],
+      "pageBuilder": [],
+      "searchMerchandising": [],
+      "other": []
+    },
+    "wordpressPlugins": [],
+    "pixels": {
+      "metaPixel": false,
+      "metaPixelIds": [],
+      "tiktokPixel": false,
+      "tiktokPixelIds": [],
+      "googleTagManager": false,
+      "gtmIds": [],
+      "googleAnalytics4": false,
+      "ga4Ids": [],
+      "googleAds": false,
+      "pinterestTag": false,
+      "snapchatPixel": false,
+      "bingUet": false,
+      "linkedinInsight": false,
+      "redditPixel": false,
+      "xPixel": false,
+      "activePixelCount": 0
+    },
+    "catalogSource": "none",
+    "productCountSampled": 0,
+    "priceStats": null,
+    "topCategories": [],
+    "avgProductRating": null,
+    "totalProductReviews": null,
+    "sampleProducts": [],
+    "emails": [],
+    "phones": [],
+    "socialLinks": {
+      "instagram": null,
+      "tiktok": null,
+      "facebook": null,
+      "twitter": null,
+      "youtube": null,
+      "pinterest": null,
+      "linkedin": null
+    },
+    "estimatedStoreTier": "Unknown",
+    "adReadinessScore": 0,
+    "opportunityFlags": [],
+    "error": "HTTP 403 fetching homepage",
+    "scrapedAt": "2026-12-30T15:09:55.479Z"
+  },
+  {
+    "inputUrl": "https://www.hydroflask.com",
+    "domain": "hydroflask.com",
+    "finalUrl": "https://www.hydroflask.com/",
+    "httpStatus": 403,
+    "isEcommerce": false,
+    "platform": "Unknown",
+    "platformSignals": [],
+    "cms": null,
+    "siteName": null,
+    "description": null,
+    "currency": null,
+    "language": null,
+    "appsDetected": [],
+    "appCount": 0,
+    "appsByCategory": {
+      "emailSms": [],
+      "reviews": [],
+      "subscriptions": [],
+      "helpdesk": [],
+      "analytics": [],
+      "paymentsBnpl": [],
+      "loyaltyReferral": [],
+      "upsellConversion": [],
+      "shippingReturns": [],
+      "pageBuilder": [],
+      "searchMerchandising": [],
+      "other": []
+    },
+    "wordpressPlugins": [],
+    "pixels": {
+      "metaPixel": false,
+      "metaPixelIds": [],
+      "tiktokPixel": false,
+      "tiktokPixelIds": [],
+      "googleTagManager": false,
+      "gtmIds": [],
+      "googleAnalytics4": false,
+      "ga4Ids": [],
+      "googleAds": false,
+      "pinterestTag": false,
+      "snapchatPixel": false,
+      "bingUet": false,
+      "linkedinInsight": false,
+      "redditPixel": false,
+      "xPixel": false,
+      "activePixelCount": 0
+    },
+    "catalogSource": "none",
+    "productCountSampled": 0,
+    "priceStats": null,
+    "topCategories": [],
+    "avgProductRating": null,
+    "totalProductReviews": null,
+    "sampleProducts": [],
+    "emails": [],
+    "phones": [],
+    "socialLinks": {
+      "instagram": null,
+      "tiktok": null,
+      "facebook": null,
+      "twitter": null,
+      "youtube": null,
+      "pinterest": null,
+      "linkedin": null
+    },
+    "estimatedStoreTier": "Unknown",
+    "adReadinessScore": 0,
+    "opportunityFlags": [],
+    "error": "HTTP 403 fetching homepage",
+    "scrapedAt": "2026-12-30T15:09:55.659Z"
+  },
+  {
+    "inputUrl": "https://www.vans.com",
+    "domain": "vans.com",
+    "finalUrl": "https://www.vans.com/en-us",
+    "httpStatus": 200,
+    "isEcommerce": true,
+    "platform": "Unknown",
+    "platformSignals": [
+      "Generic: product/add-to-cart markup"
+    ],
+    "cms": null,
+    "siteName": "vans-us",
+    "description": "Vans is the original skate fashion icon. From skate shoes to checkerboard patterns to snowboard boots, get streetwear that’s truly Off the Wall.",
+    "currency": null,
+    "language": "en-us",
+    "appsDetected": [
+      "Bazaarvoice",
+      "Optimizely",
+      "Narvar"
+    ],
+    "appCount": 3,
+    "appsByCategory": {
+      "emailSms": [],
+      "reviews": [
+        "Bazaarvoice"
+      ],
+      "subscriptions": [],
+      "helpdesk": [],
+      "analytics": [
+        "Optimizely"
+      ],
+      "paymentsBnpl": [],
+      "loyaltyReferral": [],
+      "upsellConversion": [],
+      "shippingReturns": [
+        "Narvar"
+      ],
+      "pageBuilder": [],
+      "searchMerchandising": [],
+      "other": []
+    },
+    "wordpressPlugins": [],
+    "pixels": {
+      "metaPixel": false,
+      "metaPixelIds": [],
+      "tiktokPixel": false,
+      "tiktokPixelIds": [],
+      "googleTagManager": true,
+      "gtmIds": [
+        "GTM-WKSLCVCL"
+      ],
+      "googleAnalytics4": false,
+      "ga4Ids": [],
+      "googleAds": false,
+      "pinterestTag": false,
+      "snapchatPixel": false,
+      "bingUet": false,
+      "linkedinInsight": false,
+      "redditPixel": false,
+      "xPixel": false,
+      "activePixelCount": 1
+    },
+    "catalogSource": "none",
+    "productCountSampled": 0,
+    "priceStats": null,
+    "topCategories": [],
+    "avgProductRating": null,
+    "totalProductReviews": null,
+    "sampleProducts": [],
+    "emails": [],
+    "phones": [
+      "(888) 863-1968",
+      "1-855-500-8639"
+    ],
+    "socialLinks": {
+      "instagram": "https://www.instagram.com/vans",
+      "tiktok": "https://www.tiktok.com/@vans",
+      "facebook": "https://www.facebook.com/VANS",
+      "twitter": "https://twitter.com/Vans",
+      "youtube": "https://www.youtube.com/user/VansShoes66",
+      "pinterest": "https://www.pinterest.com/vans",
+      "linkedin": null
+    },
+    "estimatedStoreTier": "Starter",
+    "adReadinessScore": 35,
+    "opportunityFlags": [
+      "No Helpdesk or Live Chat app detected",
+      "No Subscription app detected",
+      "No Loyalty/Referral program detected",
+      "No Meta or TikTok paid social pixel detected"
+    ],
+    "error": null,
+    "scrapedAt": "2026-12-30T15:09:55.855Z"
+  },
+  {
+    "inputUrl": "https://www.crocs.com",
+    "domain": "crocs.com",
+    "finalUrl": "https://www.crocs.com/",
+    "httpStatus": 200,
+    "isEcommerce": true,
+    "platform": "Unknown",
+    "platformSignals": [
+      "Generic: product/add-to-cart markup"
+    ],
+    "cms": null,
+    "siteName": "Crocs",
+    "description": "Shop Crocs official site for clogs, sandals, slides, and more.",
+    "currency": null,
+    "language": "en-US",
+    "appsDetected": [
+      "Algolia",
+      "OneTrust"
+    ],
+    "appCount": 2,
+    "appsByCategory": {
+      "emailSms": [],
+      "reviews": [],
+      "subscriptions": [],
+      "helpdesk": [],
+      "analytics": [],
+      "paymentsBnpl": [],
+      "loyaltyReferral": [],
+      "upsellConversion": [],
+      "shippingReturns": [],
+      "pageBuilder": [],
+      "searchMerchandising": [
+        "Algolia"
+      ],
+      "other": [
+        "OneTrust"
+      ]
+    },
+    "wordpressPlugins": [],
+    "pixels": {
+      "metaPixel": false,
+      "metaPixelIds": [],
+      "tiktokPixel": false,
+      "tiktokPixelIds": [],
+      "googleTagManager": false,
+      "gtmIds": [],
+      "googleAnalytics4": false,
+      "ga4Ids": [],
+      "googleAds": false,
+      "pinterestTag": false,
+      "snapchatPixel": false,
+      "bingUet": false,
+      "linkedinInsight": false,
+      "redditPixel": false,
+      "xPixel": false,
+      "activePixelCount": 0
+    },
+    "catalogSource": "none",
+    "productCountSampled": 0,
+    "priceStats": null,
+    "topCategories": [],
+    "avgProductRating": null,
+    "totalProductReviews": null,
+    "sampleProducts": [],
+    "emails": [
+      "collabs@crocs.com"
+    ],
+    "phones": [
+      "(999) 999-9999",
+      "+1 866 306 3179"
+    ],
+    "socialLinks": {
+      "instagram": "https://www.instagram.com/crocs",
+      "tiktok": "https://www.tiktok.com/@crocs",
+      "facebook": "https://www.facebook.com/Crocs",
+      "twitter": "https://wwws-usa2.givex.com/cws4.0/crocs/e-gifts",
+      "youtube": "https://www.youtube.com/crocs",
+      "pinterest": "https://www.pinterest.com/crocs",
+      "linkedin": null
+    },
+    "estimatedStoreTier": "Starter",
+    "adReadinessScore": 0,
+    "opportunityFlags": [
+      "No Reviews/UGC app detected",
+      "No Helpdesk or Live Chat app detected",
+      "No Subscription app detected",
+      "No Loyalty/Referral program detected",
+      "No Meta or TikTok paid social pixel detected",
+      "No Google Tag Manager or GA4 detected"
+    ],
+    "error": null,
+    "scrapedAt": "2026-12-30T15:09:55.670Z"
+  },
+  {
+    "inputUrl": "https://www.etsy.com",
+    "domain": "etsy.com",
+    "finalUrl": "https://www.etsy.com/",
+    "httpStatus": 200,
+    "isEcommerce": false,
+    "platform": "Unknown",
+    "platformSignals": [],
+    "cms": null,
+    "siteName": "Etsy",
+    "description": "Find the perfect handmade gift, vintage & on-trend clothes, unique jewelry, and more… lots more.",
+    "currency": null,
+    "language": "en-US",
+    "appsDetected": [],
+    "appCount": 0,
+    "appsByCategory": {
+      "emailSms": [],
+      "reviews": [],
+      "subscriptions": [],
+      "helpdesk": [],
+      "analytics": [],
+      "paymentsBnpl": [],
+      "loyaltyReferral": [],
+      "upsellConversion": [],
+      "shippingReturns": [],
+      "pageBuilder": [],
+      "searchMerchandising": [],
+      "other": []
+    },
+    "wordpressPlugins": [],
+    "pixels": {
+      "metaPixel": false,
+      "metaPixelIds": [],
+      "tiktokPixel": false,
+      "tiktokPixelIds": [],
+      "googleTagManager": true,
+      "gtmIds": [
+        "GTM-KWW5SS"
+      ],
+      "googleAnalytics4": false,
+      "ga4Ids": [],
+      "googleAds": false,
+      "pinterestTag": false,
+      "snapchatPixel": false,
+      "bingUet": false,
+      "linkedinInsight": false,
+      "redditPixel": false,
+      "xPixel": false,
+      "activePixelCount": 1
+    },
+    "catalogSource": "none",
+    "productCountSampled": 0,
+    "priceStats": null,
+    "topCategories": [],
+    "avgProductRating": null,
+    "totalProductReviews": null,
+    "sampleProducts": [],
+    "emails": [],
+    "phones": [],
+    "socialLinks": {
+      "instagram": "https://www.instagram.com/etsy",
+      "tiktok": "https://www.tiktok.com/@etsy",
+      "facebook": "https://www.facebook.com/Etsy",
+      "twitter": "https://x.com/etsy",
+      "youtube": "https://www.youtube.com/@Etsy",
+      "pinterest": "https://www.pinterest.com/etsy",
+      "linkedin": "https://www.linkedin.com/company/etsy"
+    },
+    "estimatedStoreTier": "Unknown",
+    "adReadinessScore": 0,
+    "opportunityFlags": [],
+    "error": null,
+    "scrapedAt": "2026-12-30T15:09:56.425Z"
+  },
+  {
+    "inputUrl": "https://www.awaytravel.com",
+    "domain": "awaytravel.com",
+    "finalUrl": "https://www.awaytravel.com/",
+    "httpStatus": 200,
+    "isEcommerce": true,
+    "platform": "Shopify",
+    "platformSignals": [
+      "Shopify: cdn.shopify.com",
+      "Shopify: Shopify.theme",
+      "Shopify: myshopify.com"
+    ],
+    "cms": "Shopify",
+    "siteName": "Away: Built for modern travel",
+    "description": "Thoughtfully designed travel essentials that make every journey more seamless. Shop luggage, bags, and accessories built for modern travel.",
+    "currency": "USD",
+    "language": "en",
+    "appsDetected": [
+      "Klaviyo",
+      "Bazaarvoice",
+      "Elevar",
+      "Friendbuy",
+      "Shopify Markets"
+    ],
+    "appCount": 5,
+    "appsByCategory": {
+      "emailSms": [
+        "Klaviyo"
+      ],
+      "reviews": [
+        "Bazaarvoice"
+      ],
+      "subscriptions": [],
+      "helpdesk": [],
+      "analytics": [
+        "Elevar"
+      ],
+      "paymentsBnpl": [],
+      "loyaltyReferral": [
+        "Friendbuy"
+      ],
+      "upsellConversion": [],
+      "shippingReturns": [],
+      "pageBuilder": [],
+      "searchMerchandising": [],
+      "other": [
+        "Shopify Markets"
+      ]
+    },
+    "wordpressPlugins": [],
+    "pixels": {
+      "metaPixel": false,
+      "metaPixelIds": [],
+      "tiktokPixel": false,
+      "tiktokPixelIds": [],
+      "googleTagManager": false,
+      "gtmIds": [],
+      "googleAnalytics4": true,
+      "ga4Ids": [
+        "G-F6S0LVSC74"
+      ],
+      "googleAds": true,
+      "pinterestTag": false,
+      "snapchatPixel": false,
+      "bingUet": false,
+      "linkedinInsight": false,
+      "redditPixel": false,
+      "xPixel": false,
+      "activePixelCount": 2
+    },
+    "catalogSource": "shopify_products_json",
+    "productCountSampled": 100,
+    "priceStats": {
+      "currency": "USD",
+      "minPrice": 22,
+      "maxPrice": 954,
+      "avgPrice": 221.8,
+      "medianPrice": 135,
+      "onSaleCount": 42,
+      "onSalePercent": 42,
+      "inStockCount": 58,
+      "inStockPercent": 58
+    },
+    "topCategories": [
+      "Luggage",
+      "Accessories",
+      "Bundle",
+      "Bags",
+      "Parts"
+    ],
+    "avgProductRating": null,
+    "totalProductReviews": null,
+    "sampleProducts": [
+      {
+        "id": "10362655408312",
+        "title": "All Sorted Set",
+        "url": "https://www.awaytravel.com/products/all-sorted-set",
+        "price": 300,
+        "regularPrice": 300,
+        "onSale": false,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "ALL-SORTED-SET",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Bundle"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0664/7418/0792/files/Holiday26-KidsSet-6x5.jpg?v=1794591404"
+      },
+      {
+        "id": "10645836005560",
+        "title": "Perfect Pairing Bundle",
+        "url": "https://www.awaytravel.com/products/perfect-pairing-bundle",
+        "price": 523,
+        "regularPrice": 573,
+        "onSale": true,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "PERFECT-PAIRING-BUNDLE",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Bundle"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0664/7418/0792/files/Holiday26-Long_Haul_Bundle-6x5_52296790-4af9-4dd2-a490-5f88d1ebb916.jpg?v=1793748460"
+      },
+      {
+        "id": "10645836300472",
+        "title": "Long Haul Bundle",
+        "url": "https://www.awaytravel.com/products/long-haul-bundle",
+        "price": 623,
+        "regularPrice": 673,
+        "onSale": true,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "LONG-HAUL-BUNDLE",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Bundle"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0664/7418/0792/files/Holiday26-Perfect_Pairing_Bundle-6x5_1.jpg?v=1793748461"
+      },
+      {
+        "id": "10645835940024",
+        "title": "Weekend Traveler Bundle",
+        "url": "https://www.awaytravel.com/products/weekend-traveler-bundle",
+        "price": 493,
+        "regularPrice": 543,
+        "onSale": true,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "WEEKEND-TRAVELER-BUNDLE",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Bundle"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0664/7418/0792/files/Holiday26-Weekend_Traveler_Bundle-6x5.jpg?v=1793748461"
+      },
+      {
+        "id": "10396278030520",
+        "title": "Packed to Impress Bundle",
+        "url": "https://www.awaytravel.com/products/packed-to-impress-set",
+        "price": 711,
+        "regularPrice": 761,
+        "onSale": true,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "PACKED-TO-IMPRESS-BUNDLE",
+        "averageRating": null,
+        "reviewCount": null,
+        "categories": [
+          "Bundle"
+        ],
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0664/7418/0792/files/Holiday26-Packed_to_Impress_Bundle-6x5.jpg?v=1796172253"
+      }
+    ],
+    "emails": [
+      "hello@awaytravel.com"
+    ],
+    "phones": [
+      "(512) 814-1255",
+      "(857) 328-0662",
+      "(312) 517-0099",
+      "(469) 620-0875",
+      "(202) 978-2604"
+    ],
+    "socialLinks": {
+      "instagram": "https://www.instagram.com/away",
+      "tiktok": "https://www.tiktok.com/@away",
+      "facebook": "https://www.facebook.com/away",
+      "twitter": null,
+      "youtube": "https://www.youtube.com/@away-travel",
+      "pinterest": null,
+      "linkedin": null
+    },
+    "estimatedStoreTier": "Mid-Market",
+    "adReadinessScore": 50,
+    "opportunityFlags": [
+      "No Helpdesk or Live Chat app detected",
+      "No Subscription app detected",
+      "No Meta or TikTok paid social pixel detected"
+    ],
+    "error": null,
+    "scrapedAt": "2026-12-30T15:09:54.927Z"
+  },
+  {
+    "inputUrl": "https://www.chewy.com",
+    "domain": "chewy.com",
+    "finalUrl": "https://www.chewy.com/",
+    "httpStatus": 429,
+    "isEcommerce": false,
+    "platform": "Unknown",
+    "platformSignals": [],
+    "cms": null,
+    "siteName": null,
+    "description": null,
+    "currency": null,
+    "language": null,
+    "appsDetected": [],
+    "appCount": 0,
+    "appsByCategory": {
+      "emailSms": [],
+      "reviews": [],
+      "subscriptions": [],
+      "helpdesk": [],
+      "analytics": [],
+      "paymentsBnpl": [],
+      "loyaltyReferral": [],
+      "upsellConversion": [],
+      "shippingReturns": [],
+      "pageBuilder": [],
+      "searchMerchandising": [],
+      "other": []
+    },
+    "wordpressPlugins": [],
+    "pixels": {
+      "metaPixel": false,
+      "metaPixelIds": [],
+      "tiktokPixel": false,
+      "tiktokPixelIds": [],
+      "googleTagManager": false,
+      "gtmIds": [],
+      "googleAnalytics4": false,
+      "ga4Ids": [],
+      "googleAds": false,
+      "pinterestTag": false,
+      "snapchatPixel": false,
+      "bingUet": false,
+      "linkedinInsight": false,
+      "redditPixel": false,
+      "xPixel": false,
+      "activePixelCount": 0
+    },
+    "catalogSource": "none",
+    "productCountSampled": 0,
+    "priceStats": null,
+    "topCategories": [],
+    "avgProductRating": null,
+    "totalProductReviews": null,
+    "sampleProducts": [],
+    "emails": [],
+    "phones": [],
+    "socialLinks": {
+      "instagram": null,
+      "tiktok": null,
+      "facebook": null,
+      "twitter": null,
+      "youtube": null,
+      "pinterest": null,
+      "linkedin": null
+    },
+    "estimatedStoreTier": "Unknown",
+    "adReadinessScore": 0,
+    "opportunityFlags": [],
+    "error": "HTTP 429 fetching homepage",
+    "scrapedAt": "2026-12-30T15:09:55.027Z"
+  },
+  {
+    "inputUrl": "https://www.nutribullet.com",
+    "domain": "nutribullet.com",
+    "finalUrl": "https://www.nutribullet.com/",
+    "httpStatus": 200,
+    "isEcommerce": true,
+    "platform": "WooCommerce",
+    "platformSignals": [
+      "WooCommerce: woocommerce plugin assets",
+      "WooCommerce: woocommerce body class",
+      "WooCommerce: wc-blocks"
+    ],
+    "cms": "WordPress",
+    "siteName": "nutribullet",
+    "description": "Shop nutribullet personal and Full-Sized blenders, discover new smoothie recipes and read the latest health blogs.",
+    "currency": "USD",
+    "language": "en-US",
+    "appsDetected": [
+      "Hotjar",
+      "WooCommerce Payments",
+      "Facebook for WooCommerce",
+      "Jetpack"
+    ],
+    "appCount": 4,
+    "appsByCategory": {
+      "emailSms": [],
+      "reviews": [],
+      "subscriptions": [],
+      "helpdesk": [],
+      "analytics": [
+        "Hotjar",
+        "Facebook for WooCommerce"
+      ],
+      "paymentsBnpl": [
+        "WooCommerce Payments"
+      ],
+      "loyaltyReferral": [],
+      "upsellConversion": [],
+      "shippingReturns": [],
+      "pageBuilder": [],
+      "searchMerchandising": [],
+      "other": [
+        "Jetpack"
+      ]
+    },
+    "wordpressPlugins": [
+      "duracelltomi-google-tag-manager",
+      "elasticpress",
+      "facebook-for-woocommerce",
+      "jetpack",
+      "post-views-counter",
+      "woocommerce",
+      "woocommerce-avatax",
+      "woocommerce-gateway-paypal-express-checkout",
+      "woocommerce-payments"
+    ],
+    "pixels": {
+      "metaPixel": true,
+      "metaPixelIds": [
+        "726898530764642"
+      ],
+      "tiktokPixel": true,
+      "tiktokPixelIds": [
+        "C74VDH1F70C5QR0RQ9S0"
+      ],
+      "googleTagManager": true,
+      "gtmIds": [
+        "GTM-TPGHSHF"
+      ],
+      "googleAnalytics4": true,
+      "ga4Ids": [
+        "G-4HZ3DDJW60"
+      ],
+      "googleAds": true,
+      "pinterestTag": false,
+      "snapchatPixel": false,
+      "bingUet": false,
+      "linkedinInsight": false,
+      "redditPixel": false,
+      "xPixel": false,
+      "activePixelCount": 5
+    },
+    "catalogSource": "woocommerce_store_api",
+    "productCountSampled": 100,
+    "priceStats": {
+      "currency": "USD",
+      "minPrice": 5.99,
+      "maxPrice": 224.99,
+      "avgPrice": 42.62,
+      "medianPrice": 24.99,
+      "onSaleCount": 2,
+      "onSalePercent": 2,
+      "inStockCount": 92,
+      "inStockPercent": 92
+    },
+    "topCategories": [
+      "Accessories",
+      "Warranty",
+      "Blenders",
+      "Kitchen Systems",
+      "Bundles"
+    ],
+    "avgProductRating": null,
+    "totalProductReviews": 0,
+    "sampleProducts": [
+      {
+        "id": "1041360",
+        "title": "nutribullet Power Core Blender Combo – Extended warranty",
+        "url": "https://www.nutribullet.com/shop/warranty/nutribullet-power-core-blender-combo-extended-warranty/",
+        "price": 29.99,
+        "regularPrice": 29.99,
+        "onSale": false,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "ECOM01736",
+        "averageRating": null,
+        "reviewCount": 0,
+        "categories": [
+          "Warranty"
+        ],
+        "imageUrl": "https://nbmedia.imgix.net/nb-extended-warranty-icon-rgb-382x382-1.png?auto=compress%2Cformat&ixlib=php-3.3.0"
+      },
+      {
+        "id": "1039545",
+        "title": "nutribullet Cold Press Juicer – Extended warranty",
+        "url": "https://www.nutribullet.com/shop/warranty/nutribullet-cold-press-juicer-extended-warranty/",
+        "price": 35.99,
+        "regularPrice": 35.99,
+        "onSale": false,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "ECOM01732",
+        "averageRating": null,
+        "reviewCount": 0,
+        "categories": [
+          "Warranty"
+        ],
+        "imageUrl": "https://nbmedia.imgix.net/nb-extended-warranty-icon-rgb-382x382-1.png?auto=compress%2Cformat&ixlib=php-3.3.0"
+      },
+      {
+        "id": "1038957",
+        "title": "nutribullet Cold Press Juicer",
+        "url": "https://www.nutribullet.com/shop/juicers/cold-press-juicer/",
+        "price": 149.99,
+        "regularPrice": 149.99,
+        "onSale": false,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "ECOM01731",
+        "averageRating": null,
+        "reviewCount": 0,
+        "categories": [
+          "Juicers"
+        ],
+        "imageUrl": "https://nbmedia.imgix.net/NBJ50500AK_NB-Cold-Press-Juicer_Ecomm_PDP-1_Config_1500x1201.jpg?auto=compress%2Cformat&ixlib=php-3.3.0"
+      },
+      {
+        "id": "1037584",
+        "title": "Turbo & Chill Bundle",
+        "url": "https://www.nutribullet.com/shop/bundles/nutribullet-turbo-chill-bundle/",
+        "price": 224.99,
+        "regularPrice": 299.98,
+        "onSale": true,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "ECOM01684-PDP",
+        "averageRating": null,
+        "reviewCount": 0,
+        "categories": [
+          "Bundles"
+        ],
+        "imageUrl": "https://nbmedia.imgix.net/FwKE4J1f-NBA30350AMZ_CrispLite-Vision-Air-Fryer_Black_Ecomm_PDP-1_Config_1500x1201.jpg?auto=compress%2Cformat&ixlib=php-3.3.0"
+      },
+      {
+        "id": "1032067",
+        "title": "nutribullet Personal Blender – Extended warranty",
+        "url": "https://www.nutribullet.com/shop/warranty/nutribullet-700w-blender-extended-warranty/",
+        "price": 14.99,
+        "regularPrice": 14.99,
+        "onSale": false,
+        "currency": "USD",
+        "inStock": true,
+        "sku": "ECOM01657",
+        "averageRating": null,
+        "reviewCount": 0,
+        "categories": [
+          "Warranty"
+        ],
+        "imageUrl": "https://nbmedia.imgix.net/nb-extended-warranty-icon-rgb-382x382-1.png?auto=compress%2Cformat&ixlib=php-3.3.0"
+      }
+    ],
+    "emails": [],
+    "phones": [],
+    "socialLinks": {
+      "instagram": "https://www.instagram.com/nutribullet",
+      "tiktok": "https://www.tiktok.com/@nutribullet",
+      "facebook": "https://www.facebook.com/nutribullet",
+      "twitter": "https://x.com/nutribullet",
+      "youtube": "https://www.youtube.com/channel/UCMgVCjF3vO3AmtrbdF1tHaA",
+      "pinterest": "https://www.pinterest.com/nutribullet",
+      "linkedin": null
+    },
+    "estimatedStoreTier": "Mid-Market",
+    "adReadinessScore": 90,
+    "opportunityFlags": [
+      "Running paid ad pixels without a detected Email/SMS retention tool",
+      "No Reviews/UGC app detected",
+      "No Helpdesk or Live Chat app detected",
+      "No Subscription app detected",
+      "No Loyalty/Referral program detected",
+      "WooCommerce store without a detected caching/performance plugin"
+    ],
+    "error": null,
+    "scrapedAt": "2026-12-30T15:09:53.094Z"
+  },
+  {
+    "inputUrl": "https://www.rei.com",
+    "domain": "rei.com",
+    "finalUrl": "https://www.rei.com/",
+    "httpStatus": 200,
+    "isEcommerce": false,
+    "platform": "Unknown",
+    "platformSignals": [],
+    "cms": null,
+    "siteName": "REI",
+    "description": "Top-brand gear, clothing—and outdoor adventures! Plus rentals, classes, events, expert advice and more. Visit REI Co-op online and in-store.",
+    "currency": null,
+    "language": "en-US",
+    "appsDetected": [
+      "Bazaarvoice"
+    ],
+    "appCount": 1,
+    "appsByCategory": {
+      "emailSms": [],
+      "reviews": [
+        "Bazaarvoice"
+      ],
+      "subscriptions": [],
+      "helpdesk": [],
+      "analytics": [],
+      "paymentsBnpl": [],
+      "loyaltyReferral": [],
+      "upsellConversion": [],
+      "shippingReturns": [],
+      "pageBuilder": [],
+      "searchMerchandising": [],
+      "other": []
+    },
+    "wordpressPlugins": [],
+    "pixels": {
+      "metaPixel": false,
+      "metaPixelIds": [],
+      "tiktokPixel": false,
+      "tiktokPixelIds": [],
+      "googleTagManager": false,
+      "gtmIds": [],
+      "googleAnalytics4": false,
+      "ga4Ids": [],
+      "googleAds": false,
+      "pinterestTag": false,
+      "snapchatPixel": false,
+      "bingUet": false,
+      "linkedinInsight": false,
+      "redditPixel": false,
+      "xPixel": false,
+      "activePixelCount": 0
+    },
+    "catalogSource": "none",
+    "productCountSampled": 0,
+    "priceStats": null,
+    "topCategories": [],
+    "avgProductRating": null,
+    "totalProductReviews": null,
+    "sampleProducts": [],
+    "emails": [],
+    "phones": [
+      "1-800-426-4840"
+    ],
+    "socialLinks": {
+      "instagram": "https://www.instagram.com/rei",
+      "tiktok": "https://www.tiktok.com/@rei",
+      "facebook": "https://www.facebook.com/REI",
+      "twitter": null,
+      "youtube": "https://www.youtube.com/user/reifindout",
+      "pinterest": "https://www.pinterest.com/reicoop",
+      "linkedin": "https://www.linkedin.com/company/rei"
+    },
+    "estimatedStoreTier": "Unknown",
+    "adReadinessScore": 0,
+    "opportunityFlags": [],
+    "error": null,
+    "scrapedAt": "2026-12-30T15:09:54.350Z"
+  }
+]

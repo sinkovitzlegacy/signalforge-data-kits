@@ -18,6 +18,8 @@ Pricing is pay-per-event: you pay only for successfully analyzed results. Apify 
 
 ## Live benchmark report and free dataset
 
+- [Ecommerce ad pixel benchmark, December 30, 2026](https://sinkovitzlegacy.github.io/signalforge-data-kits/reports/ecommerce-ad-pixel-benchmark-2026.html) — real output from one live run of Ecommerce Tech Stack & Ad Pixel Auditor (Any Platform) on 28 public storefronts (22 pages loaded, 16 classified as ecommerce).
+- [Free ecommerce ad pixel snapshot dataset](datasets/ecommerce-ad-pixel-benchmark-2026-12/) — CSV, JSON, and methodology for that run.
 - [DTC Shopify tech-stack benchmark, December 27, 2026](https://sinkovitzlegacy.github.io/signalforge-data-kits/reports/dtc-shopify-tech-stack-benchmark-2026.html) — real output from one live run of Shopify Store Intelligence on 28 public DTC storefronts (23 confirmed Shopify).
 - [Free snapshot dataset](datasets/dtc-shopify-benchmark-2026-12/) — CSV, JSON, and methodology for that run.
 
